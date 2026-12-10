@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, jjaro, weapon, trilogy, m2, infinity]
 source-count: 7
-mentioned-by: 9
+mentioned-by: 7
 appears-in: [m2, infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Trih Xeem
+
+<!-- COLDOPEN:START -->
+> [!tip] What an early nova means for a planet
+> The name *trih xeem* translates roughly as “early nova.” In the terminals it is the name of a device the Pfhor can use to make a star erupt.[^5][^6] Tfear’s account asks what happens to a commander who expects that decision to end a war.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A Jjaro-built stellar weapon capable of forcing a star into early nova; acquired and deployed by the Pfhor as a weapon of last resort against rebellious client races and uncontrollable threats.
 
@@ -68,12 +75,6 @@ last-updated: 2026-07-05
 
 [[Jjaro]] · [[W'rkncacnter]] · [[Lh'owon]] · [[Pfhor]] · [[S'pht'Kr]] · [[Nakh]] · [[Durandal]] · [[Tfear]] · [[Drinniol]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Drinniol]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Nakh]], [[Pfhor]], [[Tfear]], [[W'rkncacnter]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -85,6 +86,20 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-infinity/envy/you-think-youre-big-time-youre-gonna-die-big-time|envy · you-think-youre-big-time-youre-gonna-die-big-time]]
 - [[Mirror/archive/marathon-infinity/introduction|marathon-infinity · introduction]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Tfear|Tfear]] — Read the commander’s account of the decision at Lh'owon.
+- [[Brane/Factions/Nakh|Nakh]] — Trace the memory of an earlier revolt in the description of the device.
+- [[Brane/Concepts/W'rkncacnter|W'rkncacnter]] — Read the legends that make Lh'owon’s sun a particularly dangerous target.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[Drinniol]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Marathon Infinity]], [[Nakh]], [[Pfhor]], [[Tfear]], [[W'rkncacnter]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

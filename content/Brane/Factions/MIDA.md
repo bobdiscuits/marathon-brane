@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, insurgent, m2026, mida]
 source-count: 34
-mentioned-by: 13
+mentioned-by: 9
 appears-in: [m1, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # MIDA
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> MIDA began as a political movement on Mars. A historical terminal describes the deaths during its brief rule, while a much later guide introduces a new generation fighting Earth’s government and corporate control of Mars.[^2][^1] Those two accounts put different faces on the name a Runner hears on Tau Ceti.[^1][^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Anti-authority revolutionary collective with roots in Martian political radicalism, active across Sol and Tau Ceti in the present day; adversary of the UESC and corporate power; operator of the VANDAL shell and "truthworm" information-release campaigns; PYROCLAST-targeting UESC Captain Orion; classified by the UESC as a primary threat actor in the present-day Marathon investigation.
 
@@ -122,13 +129,7 @@ members: []
 
 ## Cross-references
 
-[[Cerberus]] · [[UESC Marathon]] · [[Traxus OffWorld Industries]] · [[Arachne]] · [[The Anomaly]] · [[New Cascadia]] · [[Sekiguchi Genetics]] · [[Captain Orion]] · [[VANDAL]] · [[Joy (AI)]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arachne]], [[Captain Orion]], [[Cerberus]], [[Luca Caruso]], [[Marathon 2026]], [[New Cascadia]], [[Project Goliath]], [[Runners]], [[Sekiguchi Genetics]]
-<!-- BACKLINKS:END -->
+[[Cerberus]] · [[UESC Marathon]] · [[Traxus|Traxus OffWorld Industries]] · [[Arachne]] · [[The Anomaly]] · [[New Cascadia]] · [[Sekiguchi Genetics]] · [[Captain Orion]] · [[Mirror/codex/runner/vandal|VANDAL]] · [[Joy|Joy (AI)]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -149,6 +150,19 @@ members: []
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Leela/Marathon 1/the-rose/Public Access Terminal 23-f|The Martian history terminal]] — Read the older account of the coup and its victims.
+- [[Brane/Threads/Project Goliath|Project Goliath]] — See how Earth’s officials talk about MIDA when drafting a response to the loss of colony contact.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Captain Orion]], [[Cerberus]], [[Factions]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[Marathon 2026]], [[New Cascadia]], [[Project Goliath]], [[Brane/Factions/Runners|Runners]], [[Sekiguchi Genetics]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/faction-mida/MIDA Overview|MIDA Overview]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/comms#h.s9aqmszcd7k3)
@@ -167,10 +181,10 @@ members: []
 [^14]: [[Leela/Marathon 2026/faction-mida/MIDA Manifesto|MIDA Manifesto]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.dekuucgbz5en)
 [^15]: [[Leela/Marathon 2026/outpost/TRUTHworm.0152|TRUTHworm.0152]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.v9da886rxk02)
 [^16]: [[Leela/Marathon 2026/outpost/TRUTHworm.0834|TRUTHworm.0834]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.wh5b938vnhnw)
-[^17]: [[Leela/Marathon 2026/intercepts-mida/-somewhereintheheavens|#somewhereintheheavens]] · [src ↗](https://marathon.karnemir.com/intercepts/mida/media#h.l481jaz5osc4)
-[^18]: [[Leela/Marathon 2026/intercepts-mida/-theythoughtweweregone,theywerewrong|#theythoughtweweregone,theywerewrong]] · [src ↗](https://marathon.karnemir.com/intercepts/mida/media#h.advitk11q3vs)
+[^17]: [`#somewhereintheheavens`](../../Leela/Marathon%202026/intercepts-mida/-somewhereintheheavens.md) · [src ↗](https://marathon.karnemir.com/intercepts/mida/media#h.l481jaz5osc4)
+[^18]: [`#theythoughtweweregone,theywerewrong`](../../Leela/Marathon%202026/intercepts-mida/-theythoughtweweregone,theywerewrong.md) · [src ↗](https://marathon.karnemir.com/intercepts/mida/media#h.advitk11q3vs)
 [^19]: [[Leela/Marathon 2026/faction-mida/Personnel File- -Orion-|Personnel File: "Orion"]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.hivvxqv0w3hd)
-[^20]: [Message: Orion [2]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.1436ndxtxfzu)
+[^20]: [Message: Orion [2]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.1436ndxtxfzu) · [local copy](../../Leela/Marathon%202026/faction-mida/Message-%20Orion%20-%5B2-%5D.md)
 [^21]: [[Leela/Marathon 2026/runners/Vandal Shell|Vandal Shell]] · [src ↗](https://marathon.karnemir.com/codex/runner/vandal#h.427qf7oz6bq9)
 [^22]: [[Leela/Marathon 2026/runners/Amplify|Amplify]] · [src ↗](https://marathon.karnemir.com/codex/runner/vandal#h.aovk8aqi20q4)
 [^23]: [[Leela/Marathon 2026/cryo-archive/Luca Caruso|Luca Caruso]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.u7nzc8n685hx)

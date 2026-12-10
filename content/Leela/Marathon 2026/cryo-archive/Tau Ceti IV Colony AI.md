@@ -106,5 +106,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arthur]] · [[Bastion]] · [[Darius]] · [[Gabriel]] · [[Hermes Suite]] · [[Icarus (colony AI)]] · [[Joy]] · [[Lilith]] · [[Naraah]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Traxus]] · [[UESC Marathon]]
+[[Arthur]] · [[Bastion]] · [[Darius]] · [[Gabriel]] · [[Hermes Suite]] · [[Icarus (colony AI)]] · [[Joy]] · [[Lilith]] · [[Marathon 2026]] · [[Naraah]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Rhea Suite]] · [[Traxus]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

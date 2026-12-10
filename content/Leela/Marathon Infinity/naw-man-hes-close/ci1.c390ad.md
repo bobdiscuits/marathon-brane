@@ -81,5 +81,5 @@ Destroy them.  Then find a terminal and I will transport you deeper within the 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Rampancy]] · [[S'pht]] · [[The Eternal Cycle]] · [[Tycho]]
+[[Durandal]] · [[Rampancy]] · [[S'pht]] · [[Security Officer]] · [[The Eternal Cycle]] · [[Tycho]]
 <!-- CITEDBY:END -->

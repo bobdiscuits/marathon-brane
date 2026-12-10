@@ -54,5 +54,5 @@ TYPE: TEXT [—]; AUDIO [—]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[S'pht]]
+[[Lh'owon]] · [[S'pht]]
 <!-- CITEDBY:END -->

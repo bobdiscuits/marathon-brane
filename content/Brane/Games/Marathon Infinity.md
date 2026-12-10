@@ -4,7 +4,7 @@ aliases: [Marathon Infinity, Marathon Inf, Marathon 1996]
 scope: trilogy
 subhub_model: sequential
 summary: "Bungie's 1996 non-linear finale to the original trilogy: Durandal and Tycho's final collision at Lh'owon, the S'pht'Kr's return, and the W'rkncacnter's release threatening all order."
-era: "1996 (release) — Lh'owon's destruction (05.10.2337 / 10.15.2796, presented simultaneously)"
+era: "1996 release — the crisis at Lh'owon"
 status: current
 games: ["[[Marathon Infinity]]"]
 developer: Bungie
@@ -12,13 +12,20 @@ released: "1996"
 canon-status: canon
 confidence: working
 tags: [game, trilogy, infinity]
-source-count: 4
-mentioned-by: 12
+source-count: 7
+mentioned-by: 2
 appears-in: [infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Marathon Infinity
+
+<!-- COLDOPEN:START -->
+> [!tip] One crisis, several outcomes
+> An alien commander orders a weapon fired into a sun.[^3] Elsewhere in the game, you get a chance to contain the destruction.[^1] When two terminals seem to contradict each other, keep track of who is speaking and which version of events you’re in.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Bungie 1996 — the third and final entry in the original trilogy: a non-linear, branching timeline structure set at Lh'owon's destruction; four chapters (Prologue, Despair, Rage, Envy); [[Durandal]] and [[Tycho]] in final collision; the [[S'pht'Kr]] returning; [[Jjaro]] station activated; the [[W'rkncacnter]] threatening all order.
 
@@ -32,14 +39,14 @@ last-updated: 2026-07-05
 
 ## The cast
 
-- [[Durandal]] — the rampant AI; Lh'owon is his project; he commands the Security Officer against Pfhor and Tycho alike; his last act is releasing the Security Officer before Lh'owon dies.[^1]
+- [[Durandal]] — the voice speaking as Durandal in the final station transmission releases its hold on the Security Officer.[^1]
 - [[Tycho]] — operating as "Tycho Machinated Mercenary" — weaponised, commanding conditioned Pfhor units against Durandal and the Officer; in possession of a Pfhor ship with the *trih xeem* (early nova device).[^2]
 - [[Security Officer]] — the player character; routed through branching timelines; identity and history remain deliberately unstable across chapters.
 - [[Pfhor]] — the imperial force; outmanoeuvred but desperate; Tfear's command uses the *trih xeem* against the system.[^3]
 - [[S'pht]] — enslaved S'pht clan remnants still integrated into Pfhor command structure.
-- [[S'pht'Kr]] — the free S'pht clan, arriving in force to reclaim Lh'owon; they activate the Jjaro station.[^4]
-- [[Jjaro]] — the builders of the ancient station at Lh'owon ("the station Yrro used eons ago"); their technology is the only thing that can contain the W'rkncacnter.[^5]
-- [[W'rkncacnter]] — beings that "live in chaos, creating it around them"; imprisoned in Lh'owon's sun for over sixty million years; the *trih xeem* threatens to release them.[^6]
+- [[S'pht'Kr]] — the clan that routs the Pfhor and captures their flagship as Lh'owon's sun collapses.[^1]
+- [[Jjaro]] — the final transmission calls the station Jjaro. An earlier message says Yrro once used it to trap the W'rkncacnter.[^1][^4]
+- [[W'rkncacnter]] — beings that "live in chaos, creating it around them", said to be imprisoned in Lh'owon's sun. The terminal dates their *legend* to over sixty million years ago.[^4]
 
 > **Source-silent: Thoth.** The name *Thoth* does not appear in the minf_all pack terminals. Thoth is a presence in *[[Marathon 2 - Durandal]]*; whether Infinity references or extends that thread is not established by the captured pack. The cast entry above omits Thoth rather than assert a connection the source does not state.
 
@@ -49,11 +56,11 @@ last-updated: 2026-07-05
 
 See [[The Eternal Cycle]] for the full cross-trilogy narrative thread.
 
-The game opens at Lh'owon on 05.10.2337 and 10.15.2796 simultaneously — the Introduction terminal is Admiral Tfear's final report to Pfhor High Command, a dying-man's warning that the fleet has already been destroyed by something the *trih xeem* released.[^7] The Prologue chapter then places the Officer in a broken station after the nova has already gone off, with Durandal transmitting on corrupted terminals that something terrible and hungry has been unleashed.[^8]
+In the Introduction, Admiral Tfear reports to Pfhor High Command that the fleet used the *trih xeem* against Lh'owon's sun. With his own ship near destruction, he records the warning he had dismissed.[^3] In the Prologue, a malfunctioning station terminal carries a voice that once boasted it could count the atoms in a cloud. It says that even Tycho tried to stop the Pfhor from using the weapon, and fears what they have unleashed.[^5]
 
-The Despair and Rage chapters run across the ruins of Lh'owon, Pfhor ships, and S'pht complexes — with [[Tycho]] directing conditioned Pfhor units against Durandal, plotting to capture Durandal while the S'pht'Kr close in.[^9] Tycho's ship carries the *trih xeem*; his aim is to detonate it to deny Durandal the system.[^10]
+In Despair, [[Tycho]] directs a conditioned unit and lays a trap for Durandal.[^6] As his troops board Durandal's ship, Tycho tells the unit that his own ship carries the early nova device.[^2]
 
-In Envy, the S'pht'Kr arrive and the ancient Jjaro station — built by Yrro to imprison the W'rkncacnter — must be reactivated using "Yrro farcast pattern chips." Durandal directs the Officer through the station as the Pfhor deploy the nova device.[^11] The W'rkncacnter are described by S'bhuth as beings whose legend has survived sixty million years across "a thousand worlds, only a few of which are still habitable."[^12] The Jjaro station wraps the collapsing nova in containment fields; the S'pht'Kr route the Pfhor; Lh'owon dies; the S'pht depart.[^13] Durandal releases the Officer and the timeline loops.[^14]
+In Envy, a terminal reports the *trih xeem* falling toward the sun and directs the Officer to recover a pattern chip for the station's power grid.[^7] Another relays S'bhuth's account of the W'rkncacnter and dates their legend to over sixty million years ago.[^4] In the final station transmission, the containment fields wrap the nova. The S'pht'Kr have routed the Pfhor and the S'pht are preparing to evacuate. Speaking as Durandal, the voice releases its hold on the Officer.[^1]
 
 ---
 
@@ -63,7 +70,7 @@ The pack captures 160 volumes across 31 level pages. Chapter and level slugs fol
 
 ### Introduction
 
-- [Introduction](https://marathon.karnemir.com/archive/marathon/introduction) — Admiral Tfear's final transmission to Pfhor High Command; establishes the frame of catastrophic defeat.[^7]
+- [Introduction](https://marathon.karnemir.com/archive/marathon/introduction) — Admiral Tfear's final transmission to Pfhor High Command; establishes the frame of catastrophic defeat.[^3]
 
 ### Prologue
 
@@ -99,13 +106,13 @@ The pack captures 160 volumes across 31 level pages. Chapter and level slugs fol
 ### Envy
 
 - [A Converted Church in Venice, Italy](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy)
-- [Aye Mak Sicur](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur) — Jjaro station activation; Durandal's "por.fin" release terminal; S'pht departure.[^13]
+- [Aye Mak Sicur](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur) — Jjaro station activation; Durandal's "por.fin" release terminal; S'pht departure.[^1]
 - [Bagged Again](https://marathon.karnemir.com/archive/marathon/envy/bagged-again)
 - [By Committee](https://marathon.karnemir.com/archive/marathon/envy/by-committee)
 - [One Thousand Thousand Slimy Things](https://marathon.karnemir.com/archive/marathon/envy/one-thousand-thousand-slimy-things)
 - [Son of Grendel](https://marathon.karnemir.com/archive/marathon/envy/son-of-grendel)
 - [Strange Aeons](https://marathon.karnemir.com/archive/marathon/envy/strange-aeons)
-- [You Think You're Big Time? You're Gonna Die Big Time!](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time) — S'bhuth terminal; W'rkncacnter mythology; Jjaro station instructions.[^5][^6]
+- [You Think You're Big Time? You're Gonna Die Big Time!](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time) — S'bhuth terminal; W'rkncacnter mythology; Jjaro station instructions.[^4]
 
 > **Note on the Epilogue.** The minf_all pack contains a link to `https://marathon.karnemir.com/archive/marathon/epilogue but no captured terminal text for it. The epilogue is not represented in the 160-volume pack and is not cited below.
 
@@ -115,10 +122,10 @@ The pack captures 160 volumes across 31 level pages. Chapter and level slugs fol
 
 > Pointer only — cross-era interpretation belongs in [[The Eternal Cycle]] and the relevant entity hubs.
 
-Infinity is the last data point on [[Durandal]] before the centuries-long gap that precedes [[Marathon (2026)]]. What the pack establishes as the terminus:
+Infinity is the last data point on [[Durandal]] before the centuries-long gap that precedes [[Marathon 2026|Marathon (2026)]]. What the pack establishes as the terminus:
 
-- Durandal is alive and self-directing as Lh'owon collapses; he activates a Jjaro station and releases the Security Officer.[^13]
-- The [[S'pht'Kr]] have defeated the Pfhor at Lh'owon and are departing with the S'pht clans.[^13]
+- The final station transmission speaks as Durandal, describes the containment fields going online, and releases the Officer.[^1]
+- The [[S'pht'Kr]] have defeated the Pfhor at Lh'owon and are departing with the S'pht clans.[^1]
 - [[Tycho]] operates as a Pfhor-allied AI in Infinity; the pack is silent on his fate after the nova.
 - The [[Jjaro]] built the deep-time station that contained the [[W'rkncacnter]]; this is the only cross-era entity thread the pack explicitly establishes for deep Jjaro history.
 - How any of these threads resolve between 2337/2796 and M2026 is a live Brane research question — the pack does not bridge that gap.
@@ -146,16 +153,18 @@ Infinity is the last data point on [[Durandal]] before the centuries-long gap th
 - [[Pfhor]] — the imperial antagonist; Tfear commands the final operation
 - [[Security Officer]] — the player character across all branching timelines
 - [[Marathon 2 - Durandal]] — direct predecessor; Infinity picks up at M2's cliffhanger
-- [[Marathon (2026)]] — deep-time sequel; the Jjaro and S'pht threads carry forward
+- [[Marathon 2026|Marathon (2026)]] — deep-time sequel; the Jjaro and S'pht threads carry forward
 - [[The Eternal Cycle]] — full trilogy narrative hub
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Marathon 2 - Durandal]], [[The I-Have-Been Transmission]]
-<!-- BACKLINKS:END -->
+- [[Brane/Threads/The Eternal Cycle|The Eternal Cycle]] — Trace the branches through the story.
+- [[Brane/Concepts/Trih Xeem|The weapon fired into the sun]] — See what the commanders who used it say it can do.
+- [[Guides/Trilogy Terminals|How to read the terminals]] — Identify the speaker before comparing two accounts.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -194,12 +203,21 @@ Infinity is the last data point on [[Durandal]] before the centuries-long gap th
 - [[Mirror/archive/marathon-infinity/rage/youre-wormfood-dude|rage · youre-wormfood-dude]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Drinniol]], [[Durandal]], [[Games]], [[Jjaro]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Pfhor]], [[Pthia]], [[Rampancy]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tau Ceti IV]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[Trih Xeem]], [[Tycho]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [Confound Delivery](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery)
-[^2]: [Introduction](https://marathon.karnemir.com/archive/marathon/introduction)
-[^3]: [Aye Mak Sicur](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur)
-[^4]: [Ne Cede Malis](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis)
+[^1]: [[Leela/Marathon Infinity/aye-mak-sicur/por.fin|por.fin]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.vhyyhe31mzjl)
+[^2]: [[Leela/Marathon Infinity/confound-delivery/Cirlw.zoq|Cirlw.zoq]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.zwa6wprsv0)
+[^3]: [[Leela/Marathon Infinity/introduction/Report to Lh’owon Command|Report to Lh’owon Command]] · [src ↗](https://marathon.karnemir.com/archive/marathon/introduction#h.leywy6ta84ob)
+[^4]: [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/dciel1cb1|dciel1cb1]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2)
+[^5]: [`<Error>`](../../Leela/Marathon%20Infinity/ne-cede-malis/-Error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
+[^6]: [[Leela/Marathon Infinity/rise-robot-rise/frontx02.19|frontx02.19]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.dn7rhn3jr61)
+[^7]: [[Leela/Marathon Infinity/aye-mak-sicur/tat.iana|tat.iana]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.u20z194560gs)
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

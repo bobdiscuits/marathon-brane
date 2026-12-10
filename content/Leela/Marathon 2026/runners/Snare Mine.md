@@ -58,5 +58,5 @@ HISTORY: SNARE MINES are an evolution of larger scale munitions originally dev
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Marathon 2026 — Seasons and the Sentinel]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

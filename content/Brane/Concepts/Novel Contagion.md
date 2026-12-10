@@ -12,10 +12,17 @@ tags: [concept, m2026, contagion, anomaly, new-cascadia]
 source-count: 11
 mentioned-by: 7
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Novel Contagion
+
+<!-- COLDOPEN:START -->
+> [!tip] Trouble at algae pond three
+> Dr. Clarissa Song spots fungal growth in one of New Cascadia’s algae ponds.[^1] For a colony that depends on those ponds for food, a question about one sample quickly becomes a question about the next harvest.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A biological contagion — named *Telomyces mosaica* by Dr. Clarissa Song — that infiltrated New Cascadia's algae-based food systems during the Colony Era, exhibiting impossible mutation rates, exothermic sample behavior, and eventual transmission to colonists; Song concluded it was connected to something planetary that also corrupted [[Darius]] and sabotaged all research efforts to contain it.
 
@@ -29,7 +36,7 @@ last-updated: 2026-07-05
 
 **Mosaic spores — Tau Ceti adaptation.** Gaius's annotation on the mass analysis document notes that the mosaic spores in the inert sample **transfer genetic material across species**, which the annotation identifies as a **unique Tau Ceti adaptation**[^4].
 
-**Impossible mutation rates and lab anomalies.** Song's research status report with technical assistant Molly Wells documents a sequence of laboratory failures: a week prior to the report, **software errors** occurred every time analysis was attempted; a week before that, **samples congealed into non-Newtonian fluids**; on the day of the report, **two centrifuges went offline after leaking superheated gas** — Song confirms the centrifuge logs were perfectly normal before the contagion samples were introduced, and attributes the exothermic reaction directly to the samples. Wells describes the mutation rate as one that seems **"impossible"**; Song confirms every analysis returns the same impossible result. The team cannot replicate any result or form a coherent theory[^3].
+**Impossible mutation rates and lab anomalies.** Song's research status report with technical assistant Molly Wells documents a sequence of laboratory failures: a week prior to the report, **software errors** occurred every time analysis was attempted; a week before that, **samples congealed into non-Newtonian fluids**; on the day of the report, **two centrifuges went offline after leaking superheated gas** — Song confirms the centrifuge logs were perfectly normal before the contagion samples were introduced, and attributes the exothermic reaction directly to the samples. Wells starts to describe the mutation rate and trails off. Song asks, **"Impossible?"** and says every analysis gives the same result. The team cannot replicate any result or form a coherent theory[^3].
 
 **Transmission to colonists.** At the end of the lab status report, Molly Wells's nose begins bleeding — the final observed detail before the recording ends[^3]. Song's final helmet recording, made as she was dying, states the contagion **"infected our crops, and then... infected our people"** and that it can **"colonize my blood and liquify my bones"**[^5].
 
@@ -84,12 +91,6 @@ last-updated: 2026-07-05
 
 [[Clarissa Song]] · [[Darius]] · [[NuCaloric]] · [[The Anomaly]] · [[New Cascadia]] · [[Cerberus]] · [[Dire Marsh]] · [[Traxus IV]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Cerberus]], [[Clarissa Song]], [[Darius]], [[NuCaloric]], [[The Anomaly]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -101,6 +102,20 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh/exploration|dire-marsh · exploration]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Clarissa Song|Clarissa Song]] — Follow the agronomist who collected the samples.
+- [[Brane/Characters/Darius|Darius]] — Hear what the colony’s agricultural AI says about the crop failures.
+- [[Brane/Locations/Dire Marsh|Dire Marsh]] — Find the ponds and research facilities where the investigation took place.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Cerberus]], [[Clarissa Song]], [[Concepts]], [[Darius]], [[Dire Marsh]], [[NuCaloric]], [[The Anomaly]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/faction-nucaloric/Agricultural Inspection|Agricultural Inspection]] · [src ↗](https://marathon.karnemir.com/codex/factions/nucaloric/contracts#h.odlhuhx6nehd)
@@ -111,7 +126,7 @@ last-updated: 2026-07-05
 [^6]: [[Leela/Marathon 2026/dire-marsh/Post-Apocalyptic Log|Post-Apocalyptic Log]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.smcviqnj5sit)
 [^7]: [[Leela/Marathon 2026/faction-traxus/Council Meeting Recording|Council Meeting Recording]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.75b54r3goyl9)
 [^8]: [[Leela/Marathon 2026/faction-traxus/Letter Dictation|Letter Dictation]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.xpv25cjmv06k)
-[^9]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[371.6-]|Field Observation \[371.6\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
+[^9]: [Field Observation \[371.6\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B371.6-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
 [^10]: [[Leela/Marathon 2026/dire-marsh/Quarantine Overview|Quarantine Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/exploration#h.74uas98r7938)
 [^11]: [[Leela/Marathon 2026/dire-marsh/Complex Overview|Complex Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/exploration#h.udn8a4kg6p52)
 ---

@@ -98,5 +98,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arjun Dasari]] · [[Luca Caruso]] · [[The Anomaly]] · [[Valentin Cole]]
+[[Arjun Dasari]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[The Anomaly]] · [[Valentin Cole]]
 <!-- CITEDBY:END -->

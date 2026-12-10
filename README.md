@@ -1,15 +1,15 @@
 # The Marathon Brane
 
-A community research vault for the lore of **Marathon** — Bungie's 1994 original, *Marathon 2: Durandal* (1995), *Marathon Infinity* (1996), and **Marathon (2026)**, Seasons 1–2.
+A community research archive for Bungie’s *Marathon* trilogy and *Marathon* (2026). Start with [the reader edition](https://bobdiscuits.github.io/marathon-brane/) or [the new-player overview](https://bobdiscuits.github.io/marathon-brane/Brane/Games/Marathon-2026).
 
-Built as a **twin**: a word-for-word **Mirror** of the primary source text (every terminal, codex entry, and intercept — frozen, verbatim, headed per-terminal and per-entry), and a **Brane** of analysis hubs — characters, factions, places, concepts, threads — where **every factual claim is footnoted to that source**. Where the games stay silent, the pages say so plainly rather than guessing. Rich frontmatter on every hub (era, status, affiliation, scope, source counts) drives the type landings and the graph.
+[Who kept finding mold in Perimeter’s engines?](https://bobdiscuits.github.io/marathon-brane/Guides/Symbiosis-field-notes) follows one colony worker through three grievance records. The field note includes a captioned one-minute film, the original complaints and Bungie’s December briefing. To suggest a correction or another source, [send a source lead](https://bobdiscuits.github.io/marathon-brane/Guides/Send-a-source-lead).
 
-- **Browse:** start at the site's front door and follow the threads — the graph is the table of contents.
-- **Take it with you:** `console.html` — the entire vault (all pages, search, and the 2,137-edge graph) in one offline HTML file.
-- **Method:** the Twin-Vault Method — 1:1 capture → verify → segment → footnoted analysis under the "1:1 Guard" → machine-checked citation integrity (0 invalid citations vault-wide).
+## What's in the archive
 
-## Rights
+The Mirror preserves a June 22, 2026 capture of Karnemir’s archive. Leela gives individual records their own pages. Brane hubs and Threads interpret those records, with links back to the evidence. Later field notes date and cite their additional sources. The [offline reader](https://bobdiscuits.github.io/marathon-brane/static/console.html) contains the searchable text edition. The [Obsidian download](https://bobdiscuits.github.io/marathon-brane/static/marathon-brane-vault.zip) opens as a local vault after extraction.
 
-Vault analysis is © the maintainer, shared under **CC BY 4.0**. In-game writing is reproduced verbatim for transformative research and community purposes; **Bungie retains all rights** to *Marathon* and its content. Source capture mirrors the archive at marathon.karnemir.com. See `CONTENT-LICENSE.md`. Site machinery is Quartz v4 (MIT, see `LICENSE.txt`).
+## Credits
 
-Maintained by **Bob Discuits** · bobdiscuits@gmail.com
+[Bungie](https://www.bungie.net/) owns the games and in-game writing. [Karnemir](https://marathon.karnemir.com/) compiled the source archive. The Brane’s analysis is shared under CC BY 4.0. See [content rights](CONTENT-LICENSE.md) and the [Quartz license](LICENSE.txt).
+
+For local builds and publishing, see [the release guide](PUBLISH.md).

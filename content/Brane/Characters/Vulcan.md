@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, traxus, m2026, brane-hub]
 source-count: 7
-mentioned-by: 4
+mentioned-by: 2
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Vulcan
+
+<!-- COLDOPEN:START -->
+> [!tip] Who has the right to salvage a colony?
+> Vulcan speaks for Traxus OffWorld Industries.[^1] In a recorded exchange with a UESC admiral, she negotiates the terms of salvage at Tau Ceti. The admiral claims sole jurisdiction for the military. Vulcan disputes that claim on behalf of the company.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Traxus OffWorld Industries' AI agent — serving as the corporation's named representative in external negotiations, the compiler of field-intelligence reports, and an internal security and analytics system operating across the Traxus global network.
 
@@ -64,13 +71,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Traxus]] · [[The Anomaly]] · [[Tau Ceti IV]] · [[UESC]]
+[[Traxus]] · [[The Anomaly]] · [[Tau Ceti IV]] · UESC
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Nona]], [[Traxus]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/Traxus|Traxus]] — Trace the company’s connection to the Marathon back to its construction.
+- [[Brane/Factions/Runners|Runners]] — Meet the independent operatives who recover material on Tau Ceti.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -83,6 +91,12 @@ last-updated: 2026-07-05
 - [[Mirror/intercepts/sekiguchi/emails|sekiguchi · emails]]
 - [[Mirror/intercepts/traxus/chats|traxus · chats]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Nona]], [[Traxus]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

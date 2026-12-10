@@ -10,13 +10,20 @@ parent: "[[Tau Ceti IV]]"
 canon-status: canon
 confidence: strong
 tags: [location, colony, m2026, new-cascadia, key-lore]
-source-count: 52
-mentioned-by: 42
+source-count: 53
+mentioned-by: 39
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # New Cascadia
+
+<!-- COLDOPEN:START -->
+> [!tip] A settlement you can hear
+> One way into New Cascadia is to listen to its public announcements. On Landing Day, the settlement reminds people why they are celebrating, then tells them where to gather.[^psa-holiday] That small piece of ordinary life sits alongside the records of the colony’s collapse.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Humanity's first exoplanet colony, established on **Tau Ceti IV** (Argolis) by the UESC Marathon mission; the colony thrived for decades, then collapsed under an alien attack, a novel contagion, and the emergence of a planetary Anomaly — leaving only ruins by the present day of 2893.
 
@@ -26,7 +33,7 @@ last-updated: 2026-07-05
 
 New Cascadia was the destination of the UESC Marathon, which launched from Sol in **2472** carrying **30,000** colonists and was built over 64 years beginning in 2408 — its hull raised using the moon Deimos as a materials source.[^school-marathon]
 
-The site was selected using orbital satellite data (atmospheric, soil, seismic, water, impact-event) gathered by CETI series probes after arrival.[^orbital-sats] Tau Ceti IV is described as a **G-class main series star system, 11.9 light-years from Sol**, with the colony site chosen because it already had green plants, oxygen, drinkable water, and a stable temperate climate before humans landed.[^cosmic-home]
+The site was selected using orbital satellite data (atmospheric, soil, seismic, water, impact-event) gathered by CETI series probes after arrival.[^orbital-sats] The school text *Our Cosmic Home* puts the colony 11.9 light-years from Sol and describes a temperate world with green plants, oxygen and drinkable water. Its wording is inconsistent. It calls Tau Ceti IV a “G-class main series star” in the same lesson that presents it as the colonists’ home world.[^cosmic-home]
 
 Before civilian colonists were woken, **scientists, researchers, and infrastructure personnel** were deployed first to establish the Outpost — the forward operating base and humanity's initial home on the planet.[^outpost-overview] The Outpost's Pinwheel structure was deployed from the Marathon and served as a launch point for atmospheric, geologic, and microbial surveys.[^outpost-overview] Automated pre-fabricated structures were then deployed and positioned for the colony.[^colonization]
 
@@ -181,13 +188,7 @@ A **Hazard Capsule** collectible found in the ruins is described as "a sealed co
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Arthur]] · [[Darius]] · [[The Anomaly]] · [[Tau Ceti IV]] · [[NuCaloric]] · [[New Cascadia and the Anomaly]] · [[UESC Marathon]] · [[Bastion]] · [[Lilith]] · [[Gabriel]] · [[Icarus (colony AI)]] · [[Joy (AI)]] · [[Naraah]] · [[Bernard Strauss]] · [[Luca Caruso]] · [[Davic Reed]] · [[Valentin Cole]] · [[Durandal]] · [[Leela]] · [[Tycho]] · [[CyberAcme]] · [[Traxus]] · [[MIDA]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arachne]], [[Arjun Dasari]], [[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Davic Reed]], [[Dire Marsh]], [[Felini]], [[Gabriel]], [[Gus Moraine]], [[Icarus (colony AI)]], [[Jasper]], [[Joy]], [[Lilith]], [[Luca Caruso]], [[MIDA]], [[Mari Hassan]], [[Naraah]], [[New Cascadia and the Anomaly]], [[Novel Contagion]], [[NuCaloric]], [[Project Goliath]], [[Rhea Suite]], [[Sekiguchi Genetics]], [[Skrac]], [[Solemn Vigil]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[The Anomaly]], [[Tobias Luttero]], [[Traxus]], [[Traxus IV]], [[UESC Marathon]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+[[Rhea Suite]] · [[Arthur]] · [[Darius]] · [[The Anomaly]] · [[Tau Ceti IV]] · [[NuCaloric]] · [[New Cascadia and the Anomaly]] · [[UESC Marathon]] · [[Bastion]] · [[Lilith]] · [[Gabriel]] · [[Icarus (colony AI)]] · [[Joy|Joy (AI)]] · [[Naraah]] · [[Bernhard Strauss|Bernard Strauss]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Valentin Cole]] · [[Durandal]] · [[Leela]] · [[Tycho]] · [[CyberAcme]] · [[Traxus]] · [[MIDA]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -211,7 +212,23 @@ A **Hazard Capsule** collectible found in the ruins is described as "a sealed co
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Locations/Tau Ceti IV|Tau Ceti IV]] — Get your bearings on the planet the settlers chose.
+- [[Brane/Concepts/Rhea Suite|Rhea Suite]] — Meet the eight AIs behind the settlement’s everyday services.
+- [[Brane/Threads/New Cascadia and the Anomaly|New Cascadia and the Anomaly]] — Follow the colony’s history from departure through loss of contact.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Arjun Dasari]], [[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Felini]], [[Gabriel]], [[Gus Moraine]], [[Icarus (colony AI)]], [[Jasper]], [[Joy]], [[Lilith]], [[Locations]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[MIDA]], [[Mari Hassan]], [[Naraah]], [[New Cascadia and the Anomaly]], [[Novel Contagion]], [[NuCaloric]], [[Project Goliath]], [[Rhea Suite]], [[Sekiguchi Genetics]], [[Skrac]], [[Solemn Vigil]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[The Anomaly]], [[Tobias Luttero]], [[Traxus]], [[Traxus IV]], [[UESC Marathon]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
+
 ## Sources
+
+[^psa-holiday]: [[Leela/Marathon 2026/outpost/PSA- Colony Holiday|PSA: Colony Holiday]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.opkmmogyp765)
 
 [^school-marathon]: [[Leela/Marathon 2026/dire-marsh/Mission to the Stars|Mission to the Stars]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.t9w96xz8h79g)
 [^cosmic-home]: [[Leela/Marathon 2026/dire-marsh/Our Cosmic Home|Our Cosmic Home]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.x98u3jlftuqo)
@@ -241,9 +258,9 @@ A **Hazard Capsule** collectible found in the ruins is described as "a sealed co
 [^town-hall]: [[Leela/Marathon 2026/perimeter/Recorded Town Hall|Recorded Town Hall]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.e0yzq46g64be)
 [^apotheosis]: [[Leela/Marathon 2026/outpost/Apotheosis of the Many|Apotheosis of the Many]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.nbl7tagag75v)
 [^devil-offer]: [[Leela/Marathon 2026/outpost/The Devil's Offer|The Devil's Offer]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.huxnejmdyzbe)
-[^redacted-pm1]: [[REDACTED] Post-Mortem, 1](https://marathon.karnemir.com/codex/factions/mida/contracts#h.n45jnjokdwem)
-[^redacted-pm2]: [[REDACTED] Post-Mortem, 2](https://marathon.karnemir.com/codex/factions/mida/contracts#h.pgkjf8pynfe)
-[^dissection]: [[Leela/Marathon 2026/outpost/Specimen, Ref. -26072794.5|Specimen, Ref. #26072794.5]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.3szdd7uo9upn)
+[^redacted-pm1]: [[REDACTED] Post-Mortem, 1](https://marathon.karnemir.com/codex/factions/mida/contracts#h.n45jnjokdwem) · [local copy](../../Leela/Marathon%202026/faction-mida/-%5BREDACTED-%5D%20Post-Mortem,%201.md)
+[^redacted-pm2]: [[REDACTED] Post-Mortem, 2](https://marathon.karnemir.com/codex/factions/mida/contracts#h.pgkjf8pynfe) · [local copy](../../Leela/Marathon%202026/faction-mida/-%5BREDACTED-%5D%20Post-Mortem,%202.md)
+[^dissection]: [`Specimen, Ref. #26072794.5`](../../Leela/Marathon%202026/outpost/Specimen,%20Ref.%20-26072794.5.md) · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.3szdd7uo9upn)
 [^orion-personal-log]: [[Leela/Marathon 2026/faction-mida/Personal Log- -Orion-|Personal Log: "Orion"]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.75eyjvif2tca)
 [^reed-security-protocol]: [[Leela/Marathon 2026/dire-marsh-night/Security Protocol Activation|Security Protocol Activation]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.4hws6m2m43bh)
 [^agri-inspection]: [[Leela/Marathon 2026/faction-nucaloric/Agricultural Inspection|Agricultural Inspection]] · [src ↗](https://marathon.karnemir.com/codex/factions/nucaloric/contracts#h.odlhuhx6nehd)
@@ -254,8 +271,8 @@ A **Hazard Capsule** collectible found in the ruins is described as "a sealed co
 [^uesc-anomaly-report]: [[Leela/Marathon 2026/faction-traxus/UESC Report- Anomaly|UESC Report: Anomaly]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.ykjtkx2y5n8l)
 [^orion-status]: [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Tau Ceti Status Report]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.v6ucd4uu9quz)
 [^database-query]: [[Leela/Marathon 2026/dire-marsh/Database Query|Database Query]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.rreia214sjs0)
-[^field-obs-371]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[371.6-]|Field Observation \[371.6\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
-[^field-obs-379]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[379.4-]|Field Observation \[379.4\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.6pw5kkufcqtq)
+[^field-obs-371]: [Field Observation \[371.6\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B371.6-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
+[^field-obs-379]: [Field Observation \[379.4\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B379.4-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.6pw5kkufcqtq)
 [^jasper-log]: [[Leela/Marathon 2026/dire-marsh/Post-Apocalyptic Log|Post-Apocalyptic Log]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.smcviqnj5sit)
 [^runner-chatter]: [[Leela/Marathon 2026/dire-marsh-night/Crew Chatter Log|Crew Chatter Log]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.36kxq6buk21o)
 [^goliath-a]: [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_A|Project:Goliath\_DRAFT\_A]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.uquqken9esca)

@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [location, zone, m2026, dire-marsh]
 source-count: 46
-mentioned-by: 21
+mentioned-by: 13
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Dire Marsh
+
+<!-- COLDOPEN:START -->
+> [!tip] What was here before the fighting?
+> Start with the old job description for Dire Marsh. The Runners’ Guide calls it an agricultural research hub and links it to the colony’s effort to feed itself.[^1] What clues to that earlier life can you still find in the zone?
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A marshland agricultural-research zone in New Cascadia's Colony Farming Sector — once the hub of the colony's food-science and sustainability programme, now abandoned, partially quarantined, and cut by a surface rupture of unknown-physics energy the colonists called the Anomaly.
 
@@ -38,7 +45,7 @@ last-updated: 2026-07-05
 
 **UESC interrogation: civilian account.** A UESC interrogation of colonist T. Alva records his claim that the Anomaly is **"a message"** and that a colleague he worked with in algaculture — Hide Atagi — had disappeared and Joy had no record of him.[^19] Alva was transferred to quarantine on Gabriel's orders, classified as experiencing **"paranoia, delusions, aggressive and defiant behavior."**[^19]
 
-**Colony-era scientific research into the Anomaly.** Colony Science Command set up a dedicated research effort in the Complex's upper facility. Field notes confirm the zone's AI (Darius) was vacated and partitioned within a sealed logic capture specifically to use his core's processing as a driver for the tests — removing an active intelligence from the Anomaly's data stream while repurposing the hardware.[^14] Researchers described a **"surgical strikes"** approach, aiming for mappable data points rather than wholesale mapping of the Anomaly's patterns.[^14] Results were repeatedly described as **"incomprehensible"**: no matter how they reworked or re-engineered devices, they could only ever pull **"indecipherable gigatons of data — readings upon readings we just can't read."**[^15] The final colony-era Sci-Comm fragment records the team **"securing facility and abandoning zone,"** acknowledging that without AI support to sift the data, the effort was beyond their means.[^15]
+**Colony-era scientific research into the Anomaly.** Colony Science Command set up a dedicated research effort in the Complex's upper facility. The researchers vacated Darius’s core and partitioned him within a sealed logic capture to protect him from further harm. Only then did they realize they could use his core to drive their tests.[^14] Researchers described a **"surgical strikes"** approach, aiming for mappable data points rather than wholesale mapping of the Anomaly's patterns.[^14] Results were repeatedly described as **"incomprehensible"**: no matter how they reworked or re-engineered devices, they could only ever pull **"indecipherable gigatons of data — readings upon readings we just can't read."**[^15] The final colony-era Sci-Comm fragment records the team **"securing facility and abandoning zone,"** acknowledging that without AI support to sift the data, the effort was beyond their means.[^15]
 
 **UESC present-day research at the Complex.** UESC Science Forces have commandeered the Complex's upper interior as a dedicated Anomaly research and observation facility.[^20] UESC Field Observation 346.2 identifies the **"Ag-Hub surface breach phenomenon"** as the colony's most obvious point of direct contact with the Anomaly, and labels the Anomaly's status as **"seemingly dormant but passively active"**; its point of origin as **"subterranean, but undefined."**[^10] Field Observation 371.6 notes the UESC has **"zero connection with any of the colony's 11 intelligence systems"** and describes the Anomaly as **"an actively static geyser of unknown energy with wholly alien characteristics tearing through the surface of the planet."**[^21] The UESC is building on the colony's own loop-buffer data approach, which — while insufficient alone — provides a useful framework for the UESC's more advanced equipment.[^22] Field Observation 401.3 discusses integrating Runner disruptions into research data flows given that Runner interference cannot be fully eliminated.[^23] Field Observation 22716.2 records that **"something is waking in the night"** — the Anomaly's energy patterns shift as Tau Ceti IV rotates away from its star, correlating with nocturnal auditory and visual phenomena across the zone.[^24]
 
@@ -124,7 +131,7 @@ last-updated: 2026-07-05
 
 - The Anomaly's precise subterranean origin point and depth are source-silent; the pack describes it as "subterranean, but undefined."
 - What specifically occurred in "0307" — the contact event referenced in Reed's memo — is not described in the Dire Marsh pack (it is sourced from the Cryo Archive pack). The Dire Marsh pack references only the aftermath and coverup.
-- Why the AI Uplink was vacated and whether Darius's intelligence still operates within the sealed logic capture or has been fully partitioned is source-silent beyond the Sci-Comm fragment noting he was "vacated" and "partitioned within a sealed logic capture."
+- The Sci-Comm fragment records why Darius was partitioned[^14]. His subsequent condition within the sealed logic capture remains unclear.
 - The exact nature of the entities Runners call "husks" — whether they are residual shells moved by Anomaly energy, hallucinations, or something else — is actively debated in the pack and source-silent beyond that debate.
 - What Dr. Val Cole's biomonitor reading of "indeterminate" signifies and whether she is alive, dead, or in an Anomaly-affected temporal state is source-silent; the pack presents the recordings as corrupted files with dating errors.
 - The extent of the contagion's relationship to the Anomaly — whether proximity caused, worsened, or was coincidental to the colony's illness — is source-silent; the pack presents multiple colonist theories but no confirmed causal link.
@@ -134,13 +141,7 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[New Cascadia]] · [[Tau Ceti IV]] · [[The Anomaly]] · [[New Cascadia and the Anomaly]] · [[Sekiguchi Genetics]] · [[NuCaloric]] · [[Darius]] · [[Davic Reed]] · [[Mari Hassan]] · [[Joy (AI)]] · [[Gabriel]] · [[UESC Marathon]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arachne]], [[Felini]], [[Jasper]], [[Marathon 2026 — Seasons and the Sentinel]], [[NuCaloric]], [[Skrac]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[The Anomaly]], [[Tobias Luttero]], [[WEAVEworms]]
-<!-- BACKLINKS:END -->
+[[New Cascadia]] · [[Tau Ceti IV]] · [[The Anomaly]] · [[New Cascadia and the Anomaly]] · [[Sekiguchi Genetics]] · [[NuCaloric]] · [[Darius]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Mari Hassan]] · [[Joy|Joy (AI)]] · [[Gabriel]] · [[UESC Marathon]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -156,6 +157,20 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/threats/unknown-origin|threats · unknown-origin]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Darius|Darius]] — Meet the AI assigned to keep the colony’s food systems running.
+- [[Brane/Concepts/Novel Contagion|Novel Contagion]] — Follow Dr. Song from a single affected algae pond into the food crisis.
+- [[Brane/Concepts/The Anomaly|The Anomaly]] — Trace the observations researchers made around the fissure.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Darius]], [[Felini]], [[Jasper]], [[Locations]], [[Marathon 2026 — Seasons and the Sentinel]], [[Novel Contagion]], [[NuCaloric]], [[Skrac]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[The Anomaly]], [[Tobias Luttero]], [[WEAVEworms]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/dire-marsh/Dire Marsh Overview|Dire Marsh Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/orientation#h.2wx2cy1nz8cy)
@@ -167,7 +182,7 @@ last-updated: 2026-07-05
 [^7]: [[Leela/Marathon 2026/dire-marsh/Maintenance Overview|Maintenance Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/exploration#h.rtjj0npn71jp)
 [^8]: [[Leela/Marathon 2026/dire-marsh/Quarantine Overview|Quarantine Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/exploration#h.74uas98r7938)
 [^9]: [[Leela/Marathon 2026/dire-marsh-night/Dire Marsh (Night) Overview|Dire Marsh (Night) Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/orientation#h.e3wuh6321876)
-[^10]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[346.2-]|Field Observation \[346.2\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
+[^10]: [Field Observation \[346.2\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B346.2-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
 [^11]: [[Leela/Marathon 2026/dire-marsh-night/Algae Ponds Overview|Algae Ponds Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/exploration#h.dyfj8zudpjmy)
 [^12]: [[Leela/Marathon 2026/dire-marsh-night/Classified- Colony Anomaly Research|Classified: Colony Anomaly Research]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mwbr2tdclqfe)
 [^13]: [[Leela/Marathon 2026/dire-marsh-night/Classified- Colony Anomaly Research (xq9dwc)|Classified: Colony Anomaly Research]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.xq9dwc53n7u8)
@@ -178,10 +193,10 @@ last-updated: 2026-07-05
 [^18]: [[Leela/Marathon 2026/dire-marsh/Night Patrol Notes|Night Patrol Notes]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.wlhwf0gmlb8w)
 [^19]: [[Leela/Marathon 2026/dire-marsh/UESC Interrogation- Alva, T.|UESC Interrogation: Alva, T.]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.30y5fqh51eji)
 [^20]: [[Leela/Marathon 2026/dire-marsh-night/Complex Overview|Complex Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/exploration#h.c9ujyc3x469p)
-[^21]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[371.6-]|Field Observation \[371.6\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
-[^22]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[346.2-]|Field Observation \[346.2\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
-[^23]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[401.3-]|Field Observation \[401.3\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.vh4ep6dixwca)
-[^24]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[22716.2-]|Field Observation \[22716.2\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg)
+[^21]: [Field Observation \[371.6\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B371.6-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
+[^22]: [Field Observation \[346.2\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B346.2-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
+[^23]: [Field Observation \[401.3\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B401.3-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.vh4ep6dixwca)
+[^24]: [Field Observation \[22716.2\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B22716.2-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg)
 [^25]: [[Leela/Marathon 2026/dire-marsh/Pet Project Collaboration|Pet Project Collaboration]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.vm5b8fhz76a)
 [^26]: [[Leela/Marathon 2026/dire-marsh/An Introduction to WEAVEworms|An Introduction to WEAVEworms]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.fmtd21eloz4u)
 [^27]: [[Leela/Marathon 2026/dire-marsh/An Introduction to SYNTHsilk|An Introduction to SYNTHsilk]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.lro1043pj6w5)

@@ -68,5 +68,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Dire Marsh]] · [[The Anomaly]]
+[[Cerberus]] · [[Dire Marsh]] · [[Brane/Factions/Runners|Runners]] · [[Skrac]] · [[The Anomaly]]
 <!-- CITEDBY:END -->

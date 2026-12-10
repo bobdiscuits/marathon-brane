@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, ai, cyberacme, m2026, runners]
 source-count: 9
-mentioned-by: 5
+mentioned-by: 3
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # ONI
+
+<!-- COLDOPEN:START -->
+> [!tip] Who is writing the notes?
+> ONI stands for Onboard Navigational Intelligence. CyberAcme lists it as its agent, and the company says most modern Runner Shells carry a version of it.[^1] Watch for ONI’s name on the notes attached to recovered records.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > CyberAcme's Onboard Navigational Intelligence — a proprietary AI system embedded in Runner Shells, and the named annotator of intelligence and diagnostic reports delivered to Runners.
 
@@ -23,7 +30,7 @@ last-updated: 2026-07-05
 
 **ONI is CyberAcme's official agent and the system embedded in Runner Shells.** In the CyberAcme faction overview, ONI is listed under the AGENT field — the named representative of CyAcme in the Runners' Guide framework[^1]. The same volume states that **"most modern RUNNER SHELLS include a version of one of CYAC's Onboard Navigational Intelligence [ONI] systems"**, and that this gives CyAcme **"a unique advantage in CYAC's ability to create personal connections to the RUNNERS with boots-on-ground across TAU CETI IV's active ZONES"**[^1]. The system name is spelled out in full as **Onboard Navigational Intelligence**, abbreviated ONI.
 
-**ONI has direct access to Shell systems and the CRADLE.** A technical volume on the CRADLE — the bio-cybernetic shell augmentation co-developed by Sekiguchi Genetics and CyberAcme — states that CyberAcme sub-systems and neural support links provide **"a RUNNER's ONI with direct access to not only the CRADLE's proprietary systems, but also to opportunities for unique jailbreaking of a CRADLE's functions"**[^4]. A separate CRADLE entry establishes that **"a RUNNER's ONI, as approved by CYBERACME, can provide that RUNNER's CRADLE with energy upon successful completion of CONTRACTS"**[^5]. Both volumes tie ONI's authority over CRADLE function to CyberAcme approval.
+**ONI has direct access to Shell systems and the CRADLE.** A technical volume on the CRADLE — the bio-cybernetic shell augmentation co-developed by Sekiguchi Genetics and CyberAcme — states that CyberAcme sub-systems and neural support links provide **"a RUNNER's ONI with direct access to not only the CRADLE's proprietary systems, but also to opportunities for unique jailbreaking of a CRADLE's functions"**[^4]. A separate CRADLE entry establishes that **"a RUNNER's ONI, as approved by CYBERACME, can provide that RUNNER's CRADLE with energy upon successful completion of CONTRACTS"**[^5]. The technical entry says reprogramming voids the warranty and describes CyberAcme’s control over Runner access to CRADLEs[^4]. The approval condition in the second entry applies to contract-earned energy[^5].
 
 **ONI annotates intelligence and diagnostic reports delivered to Runners.** The source uses ONI in two additional roles beyond the Shell-embedded system:
 
@@ -70,13 +77,7 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[CyberAcme]] · [[Runners]] · [[Rampancy]] · [[Darius]] · [[Joy]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[CyberAcme]], [[Nona]]
-<!-- BACKLINKS:END -->
+[[CyberAcme]] · [[Brane/Factions/Runners|Runners]] · [[Rampancy]] · [[Darius]] · [[Joy]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -89,6 +90,19 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Factions/CyberAcme|CyberAcme]] — Meet the corporation behind the intelligence inside the Shell.
+- [[Brane/Characters/Darius|Darius]] — Read a case where ONI assesses an AI against the historical rampancy model.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[CyberAcme]], [[Nona]], [[WEAVEworms]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

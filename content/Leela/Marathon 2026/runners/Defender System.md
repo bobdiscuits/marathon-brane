@@ -52,5 +52,5 @@ HISTORY: DEFENDER SYSTEMS are military-grade tech kit-based by RUNNERS to expa
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Marathon 2026 — Seasons and the Sentinel]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

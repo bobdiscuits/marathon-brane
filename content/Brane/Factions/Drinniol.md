@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, species, trilogy, pfhor, drinniol]
 source-count: 4
-mentioned-by: 4
+mentioned-by: 2
 appears-in: [m1, m2, infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # Drinniol
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> When the colony ship Marathon comes under attack, a crew member reports hearing one of the enormous boarding creatures point to itself and say “Drinniol.” The ship’s AI Leela records the encounter while trying to piece together which species the invading Pfhor have enslaved.[^1] Later, a Pfhor admiral remembers the Drinniol for a rebellion that forced his empire to use a weapon capable of forcing a star into a nova.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > An enormous, physically powerful enslaved client race of the Pfhor — known to humans as "the Hulk" — who at some point before the Marathon incident staged the most terrible and destructive slave revolt in Pfhor history after a Jjaro cybernetic junction was implanted in one of their kind; their rebellion established the precedent for Pfhor use of the trih xeem against threats they cannot control.
 
@@ -69,12 +76,6 @@ members: []
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Jjaro]], [[Trih Xeem]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -84,6 +85,19 @@ members: []
 - [[Mirror/archive/marathon-infinity/introduction|marathon-infinity · introduction]]
 - [[Mirror/archive/marathon-infinity/rage/thing-what-kicks|rage · thing-what-kicks]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Leela/Marathon 1/defend-this/Defense Security Access 23-e|Leela’s science report]] — Read what the crew actually observed during first contact.
+- [[Brane/Concepts/Trih Xeem|Trih Xeem]] — Find the admiral’s account of the weapon used against the rebellion.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Factions]], [[Jjaro]], [[Trih Xeem]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

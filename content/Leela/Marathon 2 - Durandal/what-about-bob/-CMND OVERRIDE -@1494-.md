@@ -61,5 +61,5 @@ Poor Leela. The only interesting thing Tycho said was that Leela had been disman
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Leela]] · [[Tau Ceti IV]] · [[The Lh'owon Campaign]] · [[Tycho]]
+[[Leela]] · [[Security Officer]] · [[Tau Ceti IV]] · [[The Lh'owon Campaign]] · [[Tycho]]
 <!-- CITEDBY:END -->

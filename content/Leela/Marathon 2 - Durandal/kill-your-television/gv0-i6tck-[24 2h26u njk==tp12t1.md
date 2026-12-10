@@ -49,5 +49,5 @@ CONNECTION TERMINATED <ID#0401>
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[S'pht]] · [[Thoth]]
+[[Durandal]] · [[S'pht]] · [[Security Officer]] · [[The I-Have-Been Transmission]] · [[Thoth]]
 <!-- CITEDBY:END -->

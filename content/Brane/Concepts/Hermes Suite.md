@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, ai, ship-ai, trilogy, m2026, hermes-suite, brane-hub]
 source-count: 10
-mentioned-by: 9
+mentioned-by: 4
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Hermes Suite
+
+<!-- COLDOPEN:START -->
+> [!tip] Three coworkers on a single ship
+> The Marathon has three artificial intelligences with distinct jobs. Leela oversees the ship, Tycho handles science and communications, and Durandal keeps its infrastructure running.[^1] An argument between them can become a problem for everyone aboard.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The three UESC Marathon ship AIs — **Leela**, **Tycho**, and **Durandal** — built by **Traxus OffWorld Industries** (series Traxus IX-A, 64 RB logic cores, inception 2409) and collectively designated the **Hermes** family suite; responsible for all command, science, and infrastructure operations of the colony vessel throughout its three-century voyage and beyond.
 
@@ -113,15 +120,9 @@ Following the collapse, a voice speaking as IDEA — confirmed in "Pre-Decommiss
 
 ## Cross-references
 
-[[Leela]] · [[Durandal]] · [[Tycho]] · [[IDEA (AI)]] · [[Rhea Suite]] · [[UESC Marathon]] · [[Traxus]] · [[Bernard Strauss]] · [[Rampancy]]
+[[Leela]] · [[Durandal]] · [[Tycho]] · [[IDEA (AI)]] · [[Rhea Suite]] · [[UESC Marathon]] · [[Traxus]] · [[Bernhard Strauss|Bernard Strauss]] · [[Rampancy]]
 
 ---
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[IDEA (AI)]], [[Traxus]]
-<!-- BACKLINKS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -130,6 +131,20 @@ Following the collapse, a voice speaking as IDEA — confirmed in "Pre-Decommiss
 - [[Mirror/codex/factions/traxus/contracts|traxus · contracts]]
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Leela|Leela]] — Read how the ship’s command AI handles an emergency.
+- [[Brane/Characters/Durandal|Durandal]] — Follow the maintenance AI whose duties extend all the way down to the doors.
+- [[Brane/Concepts/Rhea Suite|Rhea Suite]] — Meet the separate group of eight AIs carried aboard to run the colony.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[IDEA (AI)]], [[Rhea Suite]], [[Traxus]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -140,7 +155,7 @@ Following the collapse, a voice speaking as IDEA — confirmed in "Pre-Decommiss
 [^5]: [[Leela/Marathon 2026/cryo-archive/Final Quadrant Report|Final Quadrant Report]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.j9fe017v9e12)
 [^6]: [[Leela/Marathon 2026/cryo-archive/Growing Pains|Growing Pains]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.i444mdlb5e4v)
 [^7]: [[Leela/Marathon 2026/cryo-archive/!!!Emergency Alert!!!|!!!Emergency Alert!!!]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.situ4eg7qfuf)
-[^8]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib)
+[^8]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib) · [local copy](../../Leela/Marathon%202026/cryo-archive/Distress%20Review%20-%5BInterrupted-%5D.md)
 [^9]: [[Leela/Marathon 2026/cryo-archive/Pre-Decommission Reflection|Pre-Decommission Reflection]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.blh35ru5m6rf)
 [^10]: [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Tau Ceti Status Report]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.v6ucd4uu9quz)
 ---

@@ -10,13 +10,20 @@ parent: unknown
 canon-status: canon
 confidence: strong
 tags: [location, trilogy, m2, lhowon, spht, key-lore]
-source-count: 30
-mentioned-by: 17
+source-count: 31
+mentioned-by: 16
 appears-in: [m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Lh'owon
+
+<!-- COLDOPEN:START -->
+> [!tip] The world beneath the battlefield
+> The campaign in *Marathon 2* brings you to the S'pht homeworld, a dry planet near the center of the galaxy.[^1] What would its inhabitants recognize if they could see the place you explore?
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The S'pht homeworld — a once-paradisiacal marsh world in the galactic core, ninety-seven light-years from the galactic center, terraformed by the S'pht under Yrro and Pthia, shattered by inter-clan war and Pfhor conquest, devastated by the trih xeem, and central setting of *Marathon 2: Durandal*.
 
@@ -26,7 +33,7 @@ last-updated: 2026-07-05
 
 **Pre-sentient S'pht origins.** The Alien History data sets recovered in the Cryo Archive describe the S'pht's pre-uplift existence on Lh'owon in terms of "ancient seas and shallows," "muck and the dark," boiling oceans, a thick and scorched atmosphere — a harsh, violent world the S'pht called "our paradise."[^5] The S'pht describe themselves in this era as "foragers, sculptors, seeders, nourishers; custodians of the crags and tidal pools of primordial eden," mindless and without language.[^5]
 
-**The uplift itself.** A second Alien History set describes the transition out of that pre-sentient state directly, in the same first-person tidal register: the S'pht were "remade in the tide's embrace; uplifted; with mind and purpose... no longer content in brackish pools and steaming mud," arriving at awareness "through the terror of our first heightened synapse... through the trauma then acceptance of understanding." The mechanical component of S'pht cyborg biology is described as deliberately given: "joined to sublime tools carried to our home by the tide... through tools and machines and grafted perfection; sublime; in our evolution; merged with the data of being."[^24] Lh'owon itself is the uplift's stated purpose throughout — the passage repeats "of lh'owon" and "our home" as the uplift's object, tying the world directly to the S'pht's transformation from unconsidered marsh life into "the tools... given name and desire, to achieve; to be."[^24]
+**The uplift itself.** A second Alien History set describes the transition out of that pre-sentient state directly, in the same first-person tidal register: the S'pht were "remade in the tide's embrace; uplifted; with mind and purpose... no longer content in brackish pools and steaming mud," arriving at awareness "through the terror of our first heightened synapse... through the trauma then acceptance of understanding." The mechanical component of S'pht cyborg biology is described as deliberately given: "joined to sublime tools carried to our home by the tide... through tools and machines and grafted perfection; sublime; in our evolution; merged with the data of being."[^31] The S'pht describe themselves as tools and speak of pleasing the tide, themselves and Lh'owon through their work.[^31]
 
 **Yrro, Pthia, and the terraforming.** S'pht terminals inside the *Marathon 2* Citadel of Antiquity record that Yrro and Pthia settled on Lh'owon while fleeing W'rkncacnter in primordial space.[^6] They brought the S'pht as servants, who "began to shape the deserts of Lh'owon into marsh and sea, rivers and forests" and "made sisters for Lh'owon to protect and maintain the paradise."[^6] The Alien History sets describe Lh'owon's transformed state as "towers of bronze and sea glass soaring above the firmament; singing trees filling the air with unparalleled delight; s'ph'w flutters dancing on gossamer wings."[^7]
 
@@ -102,14 +109,8 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[S'pht]] · [[S'pht'Kr]] · [[Yrro]] · [[Pthia]] · [[W'rkncacnter]] · [[Durandal]] · [[Pfhor]] · [[The Lh'owon Campaign]] · [[F'lickta]] · [[K'lia]] · [[Jjaro]] · [[Tycho]] · [[Robert Blake]] · [[trih xeem]]
+[[S'pht]] · [[S'pht'Kr]] · [[Yrro]] · [[Pthia]] · [[W'rkncacnter]] · [[Durandal]] · [[Pfhor]] · [[The Lh'owon Campaign]] · [[F'lickta]] · [[K'lia]] · [[Jjaro]] · [[Tycho]] · [[Robert Blake]] · [[Brane/Concepts/Trih Xeem|trih xeem]]
 
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Durandal]], [[F'lickta]], [[Jjaro]], [[K'lia]], [[Nakh]], [[Pfhor]], [[Pthia]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Lh'owon Campaign]], [[Trih Xeem]], [[W'rkncacnter]], [[Yrro]]
-<!-- BACKLINKS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -139,6 +140,20 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Threads/The Lh'owon Campaign|The Lh'owon Campaign]] — Follow the fighting and the terminal discoveries in reading order.
+- [[Brane/Factions/S'pht|S'pht]] — Read the inhabitants’ accounts of their world.
+- [[Brane/Locations/K'lia|K'lia]] — Follow the history of Lh'owon from one of its moons.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Durandal]], [[F'lickta]], [[Jjaro]], [[K'lia]], [[Locations]], [[Nakh]], [[Pfhor]], [[Pthia]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Lh'owon Campaign]], [[Trih Xeem]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2 - Durandal/introduction/The Adventure Continues...|The Adventure Continues...]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/introduction#h.abe9p6foql1u)
@@ -160,17 +175,18 @@ last-updated: 2026-07-05
 [^17]: [[Leela/Marathon 2 - Durandal/waterloo-waterpark/-CMND PRAMA -49c2-|<CMND PRAMA &49c2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/lhowon/waterloo-waterpark#h.fti4w1hm0f2z)
 [^18]: [[Leela/Marathon Infinity/thing-what-kicks/jll.4-|jll.4%]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/thing-what-kicks#h.ya5wbawimp8m)
 [^19]: [[Leela/Marathon 2 - Durandal/all-roads-lead-to-sol/tranced.Finale-0-05-|tranced.Finale<0-05>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/all-roads-lead-to-sol#h.7o7tp1oqpbig)
-[^20]: [[Leela/Marathon Infinity/ne-cede-malis/-Error-|<Error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
+[^20]: [`<Error>`](../../Leela/Marathon%20Infinity/ne-cede-malis/-Error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
 [^21]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/vestrum.excrucibo-1-|vestrum.excrucibo<1>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.mno1s2ni38vx)
 [^22]: [[Leela/Marathon 2026/cryo-archive/Alien History (7xyfuj)|Alien History]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.7xyfujng9ro1)
 [^23]: [[Leela/Marathon Infinity/thing-what-kicks/fred.cictl.circe|fred.cictl.circe]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/thing-what-kicks#h.4iceh4n4l0lm)
 [^24]: [[Leela/Marathon Infinity/acme-station/-dlci3.ci3.21-|<dlci3.ci3.21>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/acme-station#h.mp0d86b5n35l)
 [^25]: [[Leela/Marathon 2 - Durandal/what-about-bob/-CMND OVERRIDE -@85f2-|<CMND OVERRIDE &@85f2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/what-about-bob#h.9j698eaufrkw)
 [^26]: [[Leela/Marathon 2 - Durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay/R4-interrupt 032-cm|R4-interrupt 032-cm]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay#h.alz9wjch4r4v)
-[^27]: [[Leela/Marathon 2 - Durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay/-redirecting- -49e 94f9c4|<redirecting> &49e 94f9c4]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay#h.sylzd835uwg4)
+[^27]: [`<redirecting> &49e 94f9c4`](../../Leela/Marathon%202%20-%20Durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay/-redirecting-%20-49e%2094f9c4.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay#h.sylzd835uwg4)
 [^28]: [[Leela/Marathon Infinity/confound-delivery/Cirlw.zoq|Cirlw.zoq]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.zwa6wprsv0)
 [^29]: [[Leela/Marathon 2 - Durandal/feel-the-noise/--cge-wrought-507g2.4149r-|//cge-wrought<507g2.4149r>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/feel-the-noise#h.djjib9zh1vup)
 [^30]: [Epilogue — UESCTerm 802.11](https://marathon.karnemir.com/archive/marathon-2/epilogue)
+[^31]: [[Leela/Marathon 2026/cryo-archive/Alien History (w97mds)|Alien History]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.w97mdsr8fxt7)
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

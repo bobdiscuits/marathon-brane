@@ -104,5 +104,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[CyberAcme]] · [[Runners]]
+[[CyberAcme]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

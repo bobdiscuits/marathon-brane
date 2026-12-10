@@ -80,5 +80,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

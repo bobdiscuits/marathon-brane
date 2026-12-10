@@ -58,5 +58,5 @@ HISTORY: A ROOK frame is a scavenger's best friend. These base robotic frames ar
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

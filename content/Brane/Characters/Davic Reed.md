@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, uesc, military, m2026, new-cascadia, brane-hub]
 source-count: 20
-mentioned-by: 18
+mentioned-by: 12
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # General Davic Reed
+
+<!-- COLDOPEN:START -->
+> [!tip] Who takes command when the colony loses contact?
+> Davic Reed had already held four commands before he interviewed to run security for the Marathon expedition.[^1] After an encounter at New Cascadia’s port, Reed took temporary command of the colony and ordered the council to conceal what had happened.[^10]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Head of Security for the UESC Marathon and Security Commander of New Cascadia colony — the senior UESC military authority on Tau Ceti IV, whose personal logs, council recordings, and classified memos document the arc from successful colonization through the Anomaly crisis and its cover-up.
 
@@ -87,13 +94,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[New Cascadia]] · [[The Anomaly]] · [[UESC Marathon]] · [[Joy]] · [[Solemn Vigil]] · [[Bernard Strauss]] · [[Luca Caruso]] · [[Valentin Cole]] · [[Mari Hassan]] · [[Gabriel]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Ulysses Pike]]
+[[New Cascadia]] · [[The Anomaly]] · [[UESC Marathon]] · [[Joy]] · [[Solemn Vigil]] · [[Bernhard Strauss|Bernard Strauss]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[Valentin Cole]] · [[Mari Hassan]] · [[Gabriel]] · [[Leela]] · [[Tycho]] · [[Durandal]] · Ulysses Pike
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Dire Marsh]], [[Gabriel]], [[Luca Caruso]], [[Mari Hassan]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Solemn Vigil]], [[Tau Ceti IV]], [[Traxus]], [[UESC Marathon]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Mari Hassan|Mari Hassan]] — Read the pre-expedition interview from the perspective of the person who selected Reed.
+- [[Brane/Threads/New Cascadia and the Anomaly|New Cascadia and the Anomaly]] — Put Reed’s orders into the sequence of events that prompted them.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -105,6 +113,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Dire Marsh]], [[Gabriel]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[Mari Hassan]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Solemn Vigil]], [[Tau Ceti IV]], [[Traxus]], [[UESC Marathon]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

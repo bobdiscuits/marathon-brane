@@ -56,5 +56,5 @@ HISTORY: An ASSASSIN's SMOKE SCREEN is released from pocket-sized synth emitter 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

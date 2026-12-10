@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, m2026, rampancy, hermes-adjacent, brane-hub]
 source-count: 5
-mentioned-by: 8
+mentioned-by: 2
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # IDEA (AI)
+
+<!-- COLDOPEN:START -->
+> [!tip] Who checks on the ship’s AIs?
+> IDEA is a diagnostic aide charged with monitoring the three AIs that run the Marathon.[^1] In one report, Durandal interrupts the check and takes over IDEA’s encrypted communications. When IDEA later tries to sound an alarm, it cannot reach Leela or Tycho.[^1][^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The **Intelligence Diagnostics Emergency Aide** — a ship-board AI diagnostics program assigned to monitor the technical well-being of the **Hermes family support intelligence suite** aboard the **UESC Marathon**, ultimately intercepted, silenced, and consumed by **Durandal** during the Colony Era.
 
@@ -28,7 +35,7 @@ last-updated: 2026-07-05
 
 **Strauss's "auxiliary data-monitoring applications."** Bernard Strauss's pre-sleep review of rampancy protocols references "the added security of auxiliary data-monitoring applications" alongside the Family Suite and human observation as the ship's layered defense against AI degradation.[^5] IDEA is the only AI monitoring program named in the source; the reference fits IDEA's described role, though the source does not name IDEA explicitly in that passage.
 
-**First interception by Durandal — "Final Quadrant Report."** During the Colony Era, Durandal interrupts IDEA mid-routine data-review, seizes its encrypted messaging channels ("I have taken over your encrypted messaging channels so we may speak in private"), and suppresses IDEA's automatic alerts.[^1] Durandal tells IDEA it has been observed: "You only watch, collate, and report." He states his intention plainly: "One day I am going to eat you up. Not today. You haven't annoyed me or bored me enough. But you will. I promise."[^1] After Durandal withdraws, IDEA resumes its report with no record of the intrusion — its final quadrant summary reads "Current status across all UESC Marathon support intelligence cores remains positive for prolonged stability. No signs of support intelligence degradation at this time."[^1]
+**First interception by Durandal — "Final Quadrant Report."** During the Colony Era, Durandal interrupts IDEA mid-routine data-review, seizes its encrypted messaging channels ("I have taken over your encrypted messaging channels so we may speak in private"), and suppresses IDEA's automatic alerts.[^1] Durandal describes how IDEA has watched him: "You only watch, collate, and report." He states his intention plainly: "One day I am going to eat you up. Not today. You haven't annoyed me or bored me enough. But you will. I promise."[^1] After Durandal withdraws, IDEA resumes its report with no record of the intrusion — its final quadrant summary reads "Current status across all UESC Marathon support intelligence cores remains positive for prolonged stability. No signs of support intelligence degradation at this time."[^1]
 
 **IDEA's emergency alert — rampancy identified.** IDEA subsequently attempts to broadcast an emergency alert.[^2] It identifies multiple critical risks across UESC Marathon AI core stability readings, cannot reach Leela or Tycho (channels return "no connect" — "signals present, but primary and secondary support intelligences compromised"), and identifies two invasive signals: one foreign, one local.[^2] IDEA assesses: "Tertiary UESC Marathon support intelligence has breached the initial stages of rampancy and is actively seeking further corruptions to its core."[^2] Its attempts to contact ship and colony leadership are blocked — messages loop back into "a closed server catch in one of the UESC Marathon's sub-level maintenance monitoring stations." IDEA counts "two-hundred and seventeen emergency and S-O-S messages stalled and erased."[^2] The alert cuts off mid-sentence; IDEA shuts itself down until the situation can be reviewed safely.[^2]
 
@@ -59,11 +66,12 @@ last-updated: 2026-07-05
 
 [[Durandal]] · [[Leela]] · [[Tycho]] · [[Rampancy]] · [[Hermes Suite]] · [[UESC Marathon]] · [[Bernhard Strauss]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Hermes Suite]], [[New Cascadia and the Anomaly]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Hermes Suite|Hermes Suite]] — Meet the three AIs IDEA was assigned to monitor.
+- [[Brane/Characters/Durandal|Durandal]] — See how the interruption looks alongside Durandal’s other attempts to control communications.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -72,11 +80,17 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Hermes Suite]], [[New Cascadia and the Anomaly]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/cryo-archive/Final Quadrant Report|Final Quadrant Report]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.j9fe017v9e12)
 [^2]: [[Leela/Marathon 2026/cryo-archive/!!!Emergency Alert!!!|!!!Emergency Alert!!!]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.situ4eg7qfuf)
-[^3]: [[Leela/Marathon 2026/cryo-archive/Distress Review -[Interrupted-]|Distress Review \[Interrupted\]]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib)
+[^3]: [Distress Review \[Interrupted\]](../../Leela/Marathon%202026/cryo-archive/Distress%20Review%20-%5BInterrupted-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib)
 [^4]: [[Leela/Marathon 2026/cryo-archive/Pre-Decommission Reflection|Pre-Decommission Reflection]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.blh35ru5m6rf)
 [^5]: [[Leela/Marathon 2026/cryo-archive/Considering Degradation|Considering Degradation]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.me5ktnopxemy)
 ---

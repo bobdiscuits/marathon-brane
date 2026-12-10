@@ -88,5 +88,5 @@ REMARK: To pull this off, expect reinforcements. 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

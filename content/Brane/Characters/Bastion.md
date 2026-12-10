@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, colony-ai, rhea-suite, m2026, brane-hub]
 source-count: 11
-mentioned-by: 20
+mentioned-by: 15
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Bastion
+
+<!-- COLDOPEN:START -->
+> [!tip] Before there was a city
+> The colonization plan sends Bastion to the surface first, to a site called Javelin.[^2] He is the AI responsible for surveying the planet and supervising construction, including choosing where people can live and grow food.[^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of the eight New Cascadia colony AIs (family suite **Rhea**), responsible for **Colony Infrastructure Development and Expansion** — the first AI to reach Tau Ceti IV, with the widest planetary reach of any colony AI, and the one whose design explicitly permits resource-siphoning from other colony sectors in pursuit of expansion.
 
@@ -77,13 +84,14 @@ Bastion is one of **eight "Strong" colony support intelligences** built by **Tra
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Arthur]] · [[Icarus (colony AI)|Icarus]] · [[Naraah]] · [[Darius]] · [[The Anomaly]] · [[New Cascadia]] · [[Lilith]] · [[Gabriel]] · [[Joy (AI)|Joy]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[NuCaloric]] · [[Traxus]]
+[[Rhea Suite]] · [[Arthur]] · [[Icarus (colony AI)|Icarus]] · [[Naraah]] · [[Darius]] · [[The Anomaly]] · [[New Cascadia]] · [[Lilith]] · [[Gabriel]] · [[Joy]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[NuCaloric]] · [[Traxus]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arjun Dasari]], [[Arthur]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Tau Ceti IV]], [[The Anomaly]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Naraah|Naraah]] — Find out who was supposed to keep that settlement supplied with water.
+- [[Brane/Locations/New Cascadia|New Cascadia]] — See what became of the colony Bastion was sent to build.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -94,6 +102,12 @@ Bastion is one of **eight "Strong" colony support intelligences** built by **Tra
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arjun Dasari]], [[Arthur]], [[Characters]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Tau Ceti IV]], [[The Anomaly]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

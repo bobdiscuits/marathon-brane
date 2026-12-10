@@ -57,5 +57,5 @@ He's holed up in one of the S'pht ruins, where we detected signals that could be
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Pfhor]] · [[S'pht]] · [[The Eternal Cycle]] · [[Tycho]]
+[[Durandal]] · [[Marathon Infinity]] · [[Pfhor]] · [[S'pht]] · [[Security Officer]] · [[The Eternal Cycle]] · [[Tycho]]
 <!-- CITEDBY:END -->

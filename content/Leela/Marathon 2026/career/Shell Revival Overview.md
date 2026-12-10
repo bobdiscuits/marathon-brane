@@ -58,5 +58,5 @@ REMARK: Despite technological protections designed to support mental and emotion
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

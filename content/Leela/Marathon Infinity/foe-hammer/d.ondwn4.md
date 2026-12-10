@@ -61,5 +61,5 @@ Prepare to drink vacuum, fool.
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Rampancy]] · [[S'pht]] · [[Tycho]]
+[[Durandal]] · [[Rampancy]] · [[S'pht]] · [[Security Officer]] · [[Tycho]]
 <!-- CITEDBY:END -->

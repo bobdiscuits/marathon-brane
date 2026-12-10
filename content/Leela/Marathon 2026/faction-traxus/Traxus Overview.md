@@ -52,5 +52,5 @@ TRAXUS played a key role in the MARATHON ship's development, construction, and s
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Traxus]] · [[Vulcan]]
+[[Brane/Factions/Runners|Runners]] · [[Traxus]] · [[Vulcan]]
 <!-- CITEDBY:END -->

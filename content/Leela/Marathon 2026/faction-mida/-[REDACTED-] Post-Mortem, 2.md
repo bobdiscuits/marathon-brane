@@ -60,5 +60,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-*not yet cited by any hub*
+[[New Cascadia]]
 <!-- CITEDBY:END -->

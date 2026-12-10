@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 source-count: 57
 tags: [faction, species, trilogy, m1, m2, infinity, pfhor, trilogy-bridge]
-mentioned-by: 25
+mentioned-by: 23
 appears-in: [m1, m2, infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: ["[[Security Officer]]", "[[Tfear]]", "[[Tycho]]"]
 ---
 
 # Pfhor
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> The Pfhor are the alien invaders who board the human colony ship Marathon in the first game.[^1] When the crew examines the attackers, it finds several different species. Some of the beings fighting for the Pfhor were themselves conquered and enslaved.[^2][^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Slaveholding alien empire and dominant species; attackers of the UESC Marathon at Tau Ceti in 2794, occupiers of Lh'owon for over a millennium, and—through deployment of the trih xeem—the indirect releasers of the W'rkncacnter at the end of the Lh'owon campaign.
 
@@ -224,15 +231,17 @@ members: ["[[Security Officer]]", "[[Tfear]]", "[[Tycho]]"]
 
 ## Cross-references
 
-[[S'pht]] · [[S'pht'Kr]] · [[Jjaro]] · [[W'rkncacnter]] · [[Nakh]] · [[Durandal]] · [[Tycho]] · [[Leela]] · [[Tfear]] · [[UESC Marathon]] · [[Tau Ceti Colony]] · [[Lh'owon]] · [[Rampancy]] · [[Trih Xeem]] · [[Robert Blake]]
+[[S'pht]] · [[S'pht'Kr]] · [[Jjaro]] · [[W'rkncacnter]] · [[Nakh]] · [[Durandal]] · [[Tycho]] · [[Leela]] · [[Tfear]] · [[UESC Marathon]] · [[Tau Ceti IV|Tau Ceti Colony]] · [[Lh'owon]] · [[Rampancy]] · [[Trih Xeem]] · [[Robert Blake]]
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Drinniol]], [[Durandal]], [[Jjaro]], [[Leela]], [[Lh'owon]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Nakh]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Eternal Cycle]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[W'rkncacnter]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/S'pht|S’pht]] — Find out why the Pfhor need their captive computer specialists to keep their ship running.
+- [[Brane/Threads/The Lh'owon Campaign|The Lh’owon Campaign]] — See the occupation from the S’pht homeworld in the second game.
+- [[Brane/Concepts/Trih Xeem|Trih Xeem]] — Read what the empire keeps in reserve for a rebellion it cannot contain.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -284,11 +293,17 @@ members: ["[[Security Officer]]", "[[Tfear]]", "[[Tycho]]"]
 - [[Mirror/archive/marathon-infinity/rage/thing-what-kicks|rage · thing-what-kicks]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Drinniol]], [[Durandal]], [[F'lickta]], [[Factions]], [[Jjaro]], [[Leela]], [[Lh'owon]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Nakh]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Eternal Cycle]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[W'rkncacnter]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 1/defend-this/Defense Access 40-a|Defense Access 40-a]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/counterattack/defend-this#h.bs32wub3yi3y)
 [^2]: [[Leela/Marathon 1/defend-this/Defense Security Access 23-e|Defense Security Access 23-e]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/counterattack/defend-this#h.asrmlj01mw9)
-[^3]: [[Leela/Marathon 1/try-again/@collection-593!=394|@collection#593!=394]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/rebellion/try-again#h.jk2i06cu6pzf)
+[^3]: [`@collection#593!=394`](../../Leela/Marathon%201/try-again/@collection-593!=394.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-1/rebellion/try-again#h.jk2i06cu6pzf)
 [^4]: [Biobus Chip Enhancements — manifest](https://marathon.karnemir.com/archive/manifest#h.v5gowu5544u3)
 [^5]: [[Leela/Marathon 1/g4-sunbathing/Shell Terminal Access 5-b|Shell Terminal Access 5-b]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/counterattack/g4-sunbathing#h.z0d4foou4gv3)
 [^6]: [[Leela/Marathon 1/ingue-ferroque/Public Access Terminal 2-e|Public Access Terminal 2-e]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.3tdkkno96mx)
@@ -321,7 +336,7 @@ members: ["[[Security Officer]]", "[[Tfear]]", "[[Tycho]]"]
 [^33]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/traxIV-40c-40c- 48c-48c-|traxIV<40c<40c> 48c<48c>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.fu34bojncrux)
 [^34]: [[Leela/Marathon 2 - Durandal/were-everywhere/Contact 45-f-yb.34.81.qx-|Contact 45-f<yb.34.81.qx>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.cpbk655hpkka)
 [^35]: [[Leela/Marathon 2 - Durandal/come-and-take-your-medicine/Lhar 103-30|Lhar 103-30]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/come-and-take-your-medicine#h.s81at7ximd1v)
-[^36]: [[Leela/Marathon 2 - Durandal/were-everywhere/65124.134.12---CMND PRAMA -49c2-|65124.134.12##<CMND PRAMA &49c2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
+[^36]: [`65124.134.12##<CMND PRAMA &49c2>`](../../Leela/Marathon%202%20-%20Durandal/were-everywhere/65124.134.12---CMND%20PRAMA%20-49c2-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
 [^37]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/vestrum.excrucibo-1-|vestrum.excrucibo<1>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.mno1s2ni38vx)
 [^38]: [[Leela/Marathon Infinity/aye-mak-sicur/por.fin|por.fin]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.vhyyhe31mzjl)
 [^39]: [[Leela/Marathon 2 - Durandal/feel-the-noise/--cge-wrought-507g2.4149r-|//cge-wrought<507g2.4149r>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/feel-the-noise#h.djjib9zh1vup)
@@ -336,7 +351,7 @@ members: ["[[Security Officer]]", "[[Tfear]]", "[[Tycho]]"]
 [^48]: [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/dciel1cb1|dciel1cb1]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2)
 [^49]: [[Leela/Marathon Infinity/aye-mak-sicur/1023.poly.max|1023.poly.max]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.mcx7tleg7yz6)
 [^50]: [[Leela/Marathon Infinity/aye-mak-sicur/tat.iana|tat.iana]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.u20z194560gs)
-[^51]: [[Leela/Marathon Infinity/ne-cede-malis/-Error-|<Error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
+[^51]: [`<Error>`](../../Leela/Marathon%20Infinity/ne-cede-malis/-Error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
 [^52]: [[Leela/Marathon 2 - Durandal/curiouser-and-curiouser/Z-4 G-3 A-4c @394|Z-4 G-3 A-4c @394]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/garrison/curiouser-and-curiouser#h.c0r4myuqx26s)
 [^53]: [[Leela/Marathon Infinity/thing-what-kicks/fred.cictl.circe|fred.cictl.circe]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/thing-what-kicks#h.4iceh4n4l0lm)
 [^54]: [[Leela/Marathon Infinity/one-thousand-thousand-slimy-things/handl.remote|handl.remote]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/one-thousand-thousand-slimy-things#h.m6kc3pws4tzc)

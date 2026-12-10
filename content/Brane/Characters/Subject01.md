@@ -11,12 +11,19 @@ canon-status: canon
 confidence: working
 tags: [character, m2026, cryo-archive, uesc, key-lore]
 source-count: 5
-mentioned-by: 4
+mentioned-by: 2
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Subject01
+
+<!-- COLDOPEN:START -->
+> [!tip] Something in the archive is watching
+> Subject01 is the military designation for an entity inside Vault 7 of the Marathon’s Cryo Archive.[^1][^2] Captain Orion’s account of an attempted breach records that the subject was watching the soldiers as they watched it.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > An unidentified entity located inside Vault 7 / Archive 07 of the UESC Marathon's Cryo Archive (TCIV_M.CA); designated "Subject01" by UESC Security Forces; classified as connected to a "contact event"; described as an advanced, non-human species that repelled a fully-armed UESC assault team in under three minutes.
 
@@ -64,13 +71,14 @@ The assault failed immediately: **"Breach turned negative almost immediately."**
 
 ## Cross-references
 
-[[Cerberus]] · [[Orion (Captain)]] · [[UESC Marathon]] · [[The Anomaly]] · [[Cryo Archive]]
+[[Cerberus]] · [[Captain Orion|Orion (Captain)]] · [[UESC Marathon]] · [[The Anomaly]] · [[Leela/Marathon 2026/cryo-archive/cryo-archive|Cryo Archive]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-_No inbound links yet._
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Captain Orion|Captain Orion]] — Read the operation through the captain responsible for the after-action report.
+- [[Brane/Characters/Cerberus|Cerberus]] — Follow the military AI coordinating the archive operations.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -80,10 +88,16 @@ _No inbound links yet._
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Captain Orion]], [[Cerberus]], [[Characters]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/cryo-archive/Securing Cryo Deck|Securing Cryo Deck]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.k5q53mspykha)
-[^2]: [Engagement [Subject01]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.sttbwxtlq7jz)
+[^2]: [Engagement [Subject01]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.sttbwxtlq7jz) · [local copy](../../Leela/Marathon%202026/cryo-archive/Engagement%20-%5BSubject01-%5D.md)
 [^3]: [[Leela/Marathon 2026/faction-mida/Cerberus Code Fragment|Cerberus Code Fragment]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.urgoqgv23p0s)
 [^4]: [[Leela/Marathon 2026/cryo-archive/First Contact|First Contact]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.udaoflp8m081)
 [^5]: [[Leela/Marathon 2026/cryo-archive/Cryo Deck Exploration|Cryo Deck Exploration]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.b6tzxf3wczst)

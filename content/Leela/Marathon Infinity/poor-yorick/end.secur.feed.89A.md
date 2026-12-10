@@ -113,5 +113,5 @@ Durandal would be a messiah to the S'pht, but it's all a dream.  There's nothin
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[S'pht]] · [[Tycho]]
+[[Durandal]] · [[S'pht]] · [[Security Officer]] · [[Tycho]]
 <!-- CITEDBY:END -->

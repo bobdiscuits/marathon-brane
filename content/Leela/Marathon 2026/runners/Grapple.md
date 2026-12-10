@@ -62,5 +62,5 @@ HISTORY: The GRAPPLE DEVICE utilized by THIEF SHELLS is a tool used in a variety
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

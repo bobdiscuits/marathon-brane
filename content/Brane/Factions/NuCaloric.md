@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, corporation, m2026, nucaloric, agriculture]
 source-count: 22
-mentioned-by: 19
+mentioned-by: 18
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: ["[[Gus Moraine]]", "[[Tobias Luttero]]"]
 ---
 
 # NuCaloric
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> Long before it equipped a colony ship, NuCaloric helped feed Earth and Mars through a famine that devastated their grain crops.[^1][^7] Its later contract to supply civilian goods aboard the Marathon gave the company a legal stake in the colony, right down to the things people used every day.[^1][^11]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Philanthropically branded consumer megacorp that supplied the UESC Marathon's food and civilian goods, operates the colony's agricultural AI **Darius** and the **Dire Marsh** research hub, and holds contractual salvage rights over Tau Ceti IV's colonial goods — with a contested interest in NuCal-flagged **Cerberus** kill orders and active field intelligence via hired Runners.
 
@@ -51,7 +58,7 @@ members: ["[[Gus Moraine]]", "[[Tobias Luttero]]"]
 
 **UESC HQ catering.** NuCaloric Culinary Catering operates the cafeteria at UESC Headquarters, providing a full menu of products under the NuCaloric numbered food system (NuCaloric 12, 27, 42, 58, 73, 89, 95, 101, 110, 123)[^20].
 
-**Post-colony presence.** Post-colony survivor notes describe subsisting solely on crates of NuCal shelf-stable packages — the Drinkable Cheeseburger — as the only remaining Earth-origin food[^17]. The notes also mention "NuCal Non-Vanilla Pudding" as an approved colony potluck dish, while the original Drinkable Cheeseburger in packaging was rejected as insufficiently communal[^16]. Dr. Val Cole, during her Anomaly expedition, names a recording device using a NuCaloric product number before switching to a human name[^13].
+**Post-colony presence.** Post-colony survivor notes describe subsisting solely on crates of NuCal shelf-stable packages — the Drinkable Cheeseburger — as the only remaining Earth-origin food[^17]. The notes also mention "NuCal Non-Vanilla Pudding" as an approved colony potluck dish, while the original Drinkable Cheeseburger in packaging was rejected as insufficiently communal[^16]. Dr. Val Cole, during her Anomaly expedition, considers using a NuCaloric product number for her recording device. She chooses a person’s name, “Fermi”[^13].
 
 **Sekiguchi Genetics.** The pack does not contain a direct NuCal-Sekiguchi relationship. Source-silent on any formal affiliation.
 
@@ -68,7 +75,7 @@ members: ["[[Gus Moraine]]", "[[Tobias Luttero]]"]
 | A Watershed Famine | Dire Marsh · collectibles | Colony curriculum on NuCal's famine-response founding story |
 | Mission to the Stars | Dire Marsh · collectibles | NuCal's role as "survival basics" supplier for the Marathon build |
 | Dire Marsh Overview | Dire Marsh · orientation | Dire Marsh as NuCal/Colony Science Command co-designed AgResearch hub; quarantine |
-| Recording 1 | Dire Marsh Night · collectibles | Dr. Cole identifies recording device by NuCal product number mid-Anomaly expedition |
+| Recording 1 | Dire Marsh Night · collectibles | Dr. Cole considers a NuCal product number, then names her recording device Fermi |
 | Acceptance Notice | Dire Marsh Night · collectibles | NuCal Nourishment Assistance Division as Runner debt-holder purchased by CyberAcme |
 | UESC and NuCal Contract | Perimeter · collectibles | Exclusive supply contract; 600-year lease; NuCal Entity G; colonist non-recognition |
 | Exoplanet Candidates | Perimeter · collectibles | NuCal Agriculture panel's role in rejecting Enceladus; co-approving Tau Ceti IV |
@@ -96,13 +103,7 @@ members: ["[[Gus Moraine]]", "[[Tobias Luttero]]"]
 
 ## Cross-references
 
-[[Darius]] · [[Clarissa Song]] · [[Novel Contagion]] · [[Cerberus]] · [[New Cascadia]] · [[Sekiguchi Genetics]] · [[The Anomaly]] · [[Gus Moraine]] · [[Dire Marsh]] · [[UESC Marathon]] · [[Traxus OffWorld Industries]] · [[CyberAcme]] · [[Rhea Suite]] · [[David Manaea]] · [[Dr. Tobias Luttero]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Bastion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Dire Marsh]], [[Gabriel]], [[Gus Moraine]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Novel Contagion]], [[Rhea Suite]], [[Sekiguchi Genetics]], [[The Anomaly]], [[Tobias Luttero]], [[Traxus]]
-<!-- BACKLINKS:END -->
+[[Darius]] · [[Clarissa Song]] · [[Novel Contagion]] · [[Cerberus]] · [[New Cascadia]] · [[Sekiguchi Genetics]] · [[The Anomaly]] · [[Gus Moraine]] · [[Dire Marsh]] · [[UESC Marathon]] · [[Traxus|Traxus OffWorld Industries]] · [[CyberAcme]] · [[Rhea Suite]] · David Manaea · [[Tobias Luttero|Dr. Tobias Luttero]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -118,6 +119,19 @@ members: ["[[Gus Moraine]]", "[[Tobias Luttero]]"]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Gus Moraine|Gus Moraine]] — Read how the founder made public philanthropy part of the company’s identity.
+- [[Brane/Characters/Darius|Darius]] — Follow the colony’s agricultural AI into the records of its food supply.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bastion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Dire Marsh]], [[Factions]], [[Gabriel]], [[Gus Moraine]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Novel Contagion]], [[Rhea Suite]], [[Sekiguchi Genetics]], [[The Anomaly]], [[Tobias Luttero]], [[Traxus]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

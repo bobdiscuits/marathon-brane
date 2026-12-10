@@ -58,5 +58,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Joy]] · [[Luca Caruso]] · [[Mari Hassan]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Joy]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[Mari Hassan]]
 <!-- CITEDBY:END -->

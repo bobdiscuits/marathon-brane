@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, trilogy, m1, m2, infinity, marathon-ship-ai, trilogy-bridge, brane-hub]
 source-count: 34
-mentioned-by: 26
+mentioned-by: 25
 appears-in: [m1, m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Leela
+
+<!-- COLDOPEN:START -->
+> [!tip] A distress call from inside the ship
+> When the Marathon is attacked, Leela tells the Security Officer that she has been badly damaged.[^1] She still has people to protect and systems to bring back online. Her messages explain where the officer needs to go and how to deliver the circuit boards needed to restore the ship’s defenses.[^4][^5][^6]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of three AIs aboard the UESC Marathon; primary human-facing coordinator during the Pfhor attack of 2794; progressively damaged, captured, partially recovered, then — per Durandal's relay of Tycho's account in M2 — dismantled and shipped to the Pfhor homeworld for study.
 
@@ -37,7 +44,7 @@ last-updated: 2026-07-05
 
 **Durandal's interference.** Durandal kidnaps the Security Officer mid-mission and redirects teleports away from Leela's intended destinations.[^12] Leela reports being unable to detect and counter his interference because the S'pht attacks on her defenses "have been largely successful" and she is "in grave danger of failure within the next few hours."[^13]
 
-**Strategic decisions under pressure.** Leela decides to depressurize a large ship section to slow a Pfhor advance, but cannot remotely seal the required airlocks without endangering hundreds of crew — requiring the Security Officer to close doors manually first.[^14] She attempts to transmit a warning message to Earth via the secondary relay array at G-4 Sunbathing Landing Station, acknowledging it "will arrive in ninety-two years."[^15][^16] She also uses radar, infrared, and visual light sensor logs to determine the Pfhor ship must have an FTL drive, since no vessel entered the Tau Ceti system on any record.[^15]
+**Strategic decisions under pressure.** Leela decides to depressurize a large ship section to slow a Pfhor advance, but cannot seal the airlocks remotely. Depressurizing the section while it is still connected to the living quarters would kill hundreds, so she needs the Security Officer to close the doors first.[^14] She attempts to transmit a warning message to Earth via the secondary relay array at G-4 Sunbathing Landing Station, acknowledging it "will arrive in ninety-two years."[^15][^16] She also uses radar, infrared, and visual light sensor logs to determine the Pfhor ship must have an FTL drive, since no vessel entered the Tau Ceti system on any record.[^15]
 
 **What Durandal thinks of Leela (M1, his voice).** In a rampant terminal, Durandal writes a song mocking "Leela and her airlock love" and suffocation imagery.[^17] In the Rebellion arc he notes "Leela is looking for you. But I've only allowed her access to one terminal here,"[^12] and later says "Leela can't reach you here, but I can."[^18] On the final terminal before his departure: "I fear that Leela would worry."[^19]
 
@@ -132,15 +139,16 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Durandal]] · [[Tycho]] · [[Security Officer]] · [[Pfhor]] · [[S'pht]] · [[UESC Marathon]] · [[Rampancy]] · [[Mjolnir Mark IV]] · [[Tau Ceti Colony]] · [[Automatic Manufacturing System]]
+[[Durandal]] · [[Tycho]] · [[Security Officer]] · [[Pfhor]] · [[S'pht]] · [[UESC Marathon]] · [[Rampancy]] · [[Mjolnir Mark IV]] · [[Tau Ceti IV|Tau Ceti Colony]] · Automatic Manufacturing System
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Davic Reed]], [[Durandal]], [[Gabriel]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Lilith]], [[Marathon 1]], [[Mjolnir Mark IV]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Pfhor]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Traxus]], [[Tycho]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Security Officer|Security Officer]] — Follow Leela’s instructions from the other side of the terminal.
+- [[Brane/Threads/The Marathon Incident|The Marathon Incident]] — See how her attempts to save the ship intersect with Durandal’s actions.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -169,6 +177,12 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-infinity/despair/confound-delivery|despair · confound-delivery]]
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Characters]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Durandal]], [[Gabriel]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Lilith]], [[Marathon 1]], [[Mjolnir Mark IV]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Pfhor]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Traxus]], [[Tycho]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -200,9 +214,9 @@ last-updated: 2026-07-05
 [^26]: [[Leela/Marathon 1/ingue-ferroque/Public Access Terminal 39-z|Public Access Terminal 39-z]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.jwolzif6vsww)
 [^27]: [[Leela/Marathon Infinity/confound-delivery/purge.seg1|purge.seg1]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.dok9bc917ycc)
 [^28]: [[Leela/Marathon 2 - Durandal/begging-for-mercy-makes-me-angry/Yt-c469d02l;12|Yt-c469d02l;12]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/begging-for-mercy-makes-me-angry#h.v5gncp6k0qmr)
-[^29]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/-error -441 in transmission-|<error #441 in transmission>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
+[^29]: [`<error #441 in transmission>`](../../Leela/Marathon%202%20-%20Durandal/for-carnage-apply-within/-error%20-441%20in%20transmission-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
 [^30]: [[Leela/Marathon 2 - Durandal/what-about-bob/-CMND OVERRIDE -@1494-|<CMND OVERRIDE &@1494>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/what-about-bob#h.yaqioipgfdvq)
-[^31]: [[Leela/Marathon 2 - Durandal/were-everywhere/65124.134.12---CMND PRAMA -49c2-|65124.134.12##<CMND PRAMA &49c2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
+[^31]: [`65124.134.12##<CMND PRAMA &49c2>`](../../Leela/Marathon%202%20-%20Durandal/were-everywhere/65124.134.12---CMND%20PRAMA%20-49c2-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
 [^32]: [[Leela/Marathon 1/never-burn-money/Public Access Terminal 95-w|Public Access Terminal 95-w]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/arrival/never-burn-money#h.n2wgguk27lob)
 [^33]: [Marathon 2 Epilogue](https://marathon.karnemir.com/archive/marathon-2/epilogue)
 [^34]: [[Leela/Marathon 2026/cryo-archive/UESC Marathon AI|UESC Marathon AI]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.px3afsaor679)

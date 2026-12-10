@@ -6,37 +6,36 @@ tags: [meta]
 
 # The Marathon Brane
 
-A community research vault for the lore of **Marathon** — Bungie's 1994 original, *Marathon 2: Durandal* (1995), *Marathon Infinity* (1996), and the new **Marathon (2026)**, Seasons 1–2.
+A colony ship called the *Marathon* reaches a distant world. In the original game you’re aboard the ship when it comes under attack. In the 2026 game you explore what’s left of the colony below. This archive lets you read both stories through the messages people left behind.
 
-It is built in two halves. One is a **faithful, word-for-word capture** of the source lore — every terminal, codex entry, and intercept, frozen exactly as written. The other is the **analysis**: a linked graph of pages on the characters, factions, places, and ideas, where every factual claim is **footnoted back to that source material**. Where the games stay silent, these pages say so plainly rather than guessing.
+**New to Marathon? Start with [[Brane/Games/Marathon 2026|the 2026 overview]].** It explains who you play, where you land, and why anyone would risk going back. If you’d prefer to board the ship at the beginning, open [[Brane/Games/Marathon 1|the original Marathon]].
 
-There's no single way through. Every page links outward; the graph is the table of contents. Start somewhere that interests you and follow the threads.
+## From the December update
 
-## If you're new, start here
+**[[Guides/Symbiosis field notes|Why did a Perimeter worker want the rigs parked indoors?]]** Mold kept getting into the engines. Read three signed complaints alongside Bungie’s account of the changed map. Do the old records describe anything players see there today?
 
-**The story, told straight:**
+Found a line that explains the growth, or spotted a mistake in our reading? [[Guides/Send a source lead|Send a source lead or correction]].
 
-- [[The Marathon Incident]] — the original 1994 game, terminal by terminal: a research ship, three AIs, and an alien slaver empire.
-- [[New Cascadia and the Anomaly]] — the 2026 game: a colony on Tau Ceti IV, its AIs, and the thing they found beneath it.
+## How to read the archive
 
-**The load-bearing pages:**
+- **[[Guides/Source Atlas|Mirror]]** preserves the original game text. Read what a character actually said, including where the record cuts off.
+- **[[Brane/_INDEX|Brane]]** explains a person, place, or idea. Follow a footnote to see the evidence behind a sentence.
+- **[[Brane/Threads/Threads|Threads]]** follow a story across several records. Start with [[Brane/Threads/The Marathon Incident|the attack on the ship]] or [[Brane/Threads/New Cascadia and the Anomaly|what happened to the colony]].
+- **Leela** gives a single source entry its own page. Try [[Leela/Marathon 1/arrival/Airlock 34-a Terminal Access|the emergency broadcast at Airlock 34-a]].
 
-- [[Durandal]] — the rampant AI at the center of all four games.
-- [[Rampancy]] — what happens when an AI wakes up. The idea the whole series turns on.
-- [[The Anomaly]] — the central mystery of Marathon 2026.
-- [[Pfhor]] — the empire that starts the war.
+A source can be wrong inside the story. An officer’s report tells you what the officer knew. Where two accounts disagree, the analysis can show you both, and the footnotes let you decide how much weight to give them.
 
-**Or browse the hub layer:**
+[[Guides/Follow a source trail|Follow a source trail]] walks through two recordings of the same family. For help reading a particular kind of evidence, try [[Guides/Codex|Codex entries]], [[Guides/Intercepts|intercepted messages]], or [[Guides/Trilogy Terminals|trilogy terminals]].
 
-[[Brane/Characters/Characters|Characters]] (35) · [[Brane/Concepts/Concepts|Concepts]] (15) · [[Brane/Factions/Factions|Factions]] (14) · [[Brane/Locations/Locations|Locations]] (6) · [[Brane/Threads/Threads|Threads]] (5) · [[Brane/Games/Games|Games]] (4) — or [[Brane/_INDEX|the flat index]].
+## Browse by subject
 
-Every hub is footnoted to the vault's own word-for-word [[Mirror/about|Mirror]] of the source, so the graph runs unbroken — home → hub → page → source — from the 1994 game through Season 2 of Marathon (2026).
+[[Brane/Characters/Characters|Characters]] · [[Brane/Concepts/Concepts|Concepts]] · [[Brane/Factions/Factions|Factions]] · [[Brane/Locations/Locations|Locations]] · [[Brane/Threads/Threads|Threads]] · [[Brane/Games/Games|Games]]
 
-**Take it with you:** [the one-file console](static/console.html) — the entire vault, searchable, graph included, in a single HTML file that works offline.
+The archive covers *Marathon* (1994), *Marathon 2: Durandal* (1995), *Marathon Infinity* (1996), and material from the first two seasons of *Marathon* (2026). The Mirror preserves the June 22, 2026 capture. The December field note draws on later Bungie updates and links them separately.
 
-## The four games
+## Take the archive with you
 
-[[Marathon 1]] (1994) · [[Marathon 2 - Durandal|Marathon 2: Durandal]] (1995) · [[Marathon Infinity]] (1996) · [[Marathon 2026|Marathon (2026)]] (Seasons 1–2)
+[Open the one-file reader](https://bobdiscuits.github.io/marathon-brane/static/console.html) for searchable text you can save and read offline. If you use Obsidian, [download the reader vault](https://bobdiscuits.github.io/marathon-brane/static/marathon-brane-vault.zip), unzip it, and choose **Open folder as vault**. Start at the home note, `index.md`.
 
 ## About this vault
 

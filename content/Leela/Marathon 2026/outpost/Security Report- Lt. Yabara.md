@@ -84,5 +84,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Rampancy]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Rampancy]]
 <!-- CITEDBY:END -->

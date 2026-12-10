@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, scientist, m2026, anomaly, brane-hub]
 source-count: 3
-mentioned-by: 4
+mentioned-by: 2
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Arjun Dasari
+
+<!-- COLDOPEN:START -->
+> [!tip] Ten minutes on one clock
+> When Arjun Dasari went to collect samples near the Anomaly, his supervisor saw him return after ten minutes. Dasari said he had been gone at least three hours.[^2] Before he became a subject in the incident reports, he was one of the scientists proposing a physical explanation for what lay under the colony.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Colony scientist assigned to **Dr. Valentin Cole**'s Anomaly Investigative Team — subject of the time-dilation incident (Report #45), repeated exposure events, and the final disappearance documented in Anomaly Incident Report #56.
 
@@ -28,7 +35,7 @@ last-updated: 2026-07-05
 
 **Second exposure event (Incident Report #51).** On a perimeter walk of the Anomaly site, Dasari encountered an event described only in fragments: confusion and misunderstanding resulting in an argument. Dasari claimed to hear "singing inaudible to the human ear" and saw "aggressive creatures of memory." He was admitted to Medical for assessment and ultimately cleared[^2].
 
-**Psychological deterioration and medical leave (Incident Report #55).** A later report — its number and most of its content lost to corruption — documents severe psychological disturbances resulting in mandatory medical leave for an unnamed subject. The surrounding fragments indicate this individual continued to return to the Anomaly site despite restriction and supervision. Given the sequential context (Reports #45, #51 both concern Dasari, Report #56 documents his disappearance), the subject of Report #55 is identified within the document series as Dasari — though the corrupted text does not name him explicitly[^2].
+**Psychological deterioration and medical leave (Incident Report #55).** Report #55 survives in fragments and documents severe psychological disturbances resulting in mandatory medical leave for an unnamed subject. The surrounding fragments indicate this individual continued to return to the Anomaly site despite restriction and supervision. Given the sequential context (Reports #45, #51 both concern Dasari, Report #56 documents his disappearance), Dasari is a possible identification. The surviving text of #55 does not name its subject[^2].
 
 **Disappearance (Incident Report #56).** The final incident report in the series records that Dasari disappeared from medical holding and did not return. The file ends: "without a trace" before corruption terminates the record[^2].
 
@@ -55,13 +62,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[The Anomaly]] · [[Valentin Cole]] · [[New Cascadia]] · [[Stafford]] · [[Bastion]]
+[[The Anomaly]] · [[Valentin Cole]] · [[New Cascadia]] · Stafford · [[Bastion]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[The Anomaly]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Valentin Cole|Valentin Cole]] — Follow the same expedition through the supervisor who timed Dasari’s absence.
+- [[Brane/Concepts/The Anomaly|The Anomaly]] — Compare what happened to Dasari with the other effects recorded at the site.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -70,6 +78,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/factions/traxus/contracts|traxus · contracts]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[The Anomaly]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

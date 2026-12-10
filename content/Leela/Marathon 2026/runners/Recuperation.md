@@ -52,5 +52,5 @@ HISTORY: Most base frames have emergency repair systems built-in at the factory 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

@@ -74,5 +74,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Tau Ceti IV]] · [[Traxus]] · [[Vulcan]]
+[[Brane/Factions/Runners|Runners]] · [[Tau Ceti IV]] · [[Traxus]] · [[Vulcan]]
 <!-- CITEDBY:END -->

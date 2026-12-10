@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, creature, m2026, dire-marsh, skrac]
 source-count: 8
-mentioned-by: 7
+mentioned-by: 4
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Skrac
+
+<!-- COLDOPEN:START -->
+> [!tip] The bird that called for Joy
+> A planetary survey describes a bird that can imitate the distress calls of other animals.[^2] Then Dr. Tobias Luttero records one calling out to Joy in human speech.[^3] How much does a bird understand about the sounds it can copy?
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A xeno-avian apex predator native to Tau Ceti IV — nocturnal, carnivorous, and capable of replicating human speech with unsettling fidelity; documented behaving abnormally near the Dire Marsh Quarantine zone and the Tau Ceti IV Anomaly.
 
@@ -75,13 +82,7 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Dire Marsh]] · [[The Anomaly]] · [[Tau Ceti IV]] · [[Joy (AI)]] · [[New Cascadia]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Marathon 2026 — Seasons and the Sentinel]], [[The Anomaly]]
-<!-- BACKLINKS:END -->
+[[Dire Marsh]] · [[The Anomaly]] · [[Tau Ceti IV]] · [[Joy|Joy (AI)]] · [[New Cascadia]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -90,6 +91,20 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Tobias Luttero|Tobias Luttero]] — Follow the scientist who recorded the bird’s voice.
+- [[Brane/Characters/Joy|Joy]] — Meet the colony AI whose name the skrac learned.
+- [[Brane/Locations/Dire Marsh|Dire Marsh]] — Place the recordings in the agricultural zone where the flock was observed.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[Marathon 2026 — Seasons and the Sentinel]], [[Tau Ceti IV]], [[The Anomaly]], [[Tobias Luttero]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -100,7 +115,7 @@ last-updated: 2026-07-05
 [^5]: [[Leela/Marathon 2026/dire-marsh-night/Skrac Mimicry|Skrac Mimicry]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.e0bpmgyq1p6v)
 [^6]: [[Leela/Marathon 2026/dire-marsh-night/Unauthorized Access Request|Unauthorized Access Request]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.t331qc5qhgly)
 [^7]: [[Leela/Marathon 2026/dire-marsh-night/Grievance Report|Grievance Report]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.c1w2kfsyhr0)
-[^8]: [Field Observation [22716.2]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg)
+[^8]: [Field Observation [22716.2]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg) · [local copy](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B22716.2-%5D.md)
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

@@ -64,5 +64,5 @@ A combination of SEARCH AND DESTROY's "too efficient" lethality and reports of m
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

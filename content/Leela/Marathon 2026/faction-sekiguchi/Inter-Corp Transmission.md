@@ -98,5 +98,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Sekiguchi Genetics]]
+[[Nona]] · [[Brane/Factions/Runners|Runners]] · [[Sekiguchi Genetics]]
 <!-- CITEDBY:END -->

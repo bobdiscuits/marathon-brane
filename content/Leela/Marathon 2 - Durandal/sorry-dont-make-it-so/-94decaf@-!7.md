@@ -37,5 +37,5 @@ In the end, you will be no better.
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Mjolnir Mark IV]] · [[Pfhor]] · [[Tau Ceti IV]] · [[The Lh'owon Campaign]] · [[Tycho]]
+[[Mjolnir Mark IV]] · [[Pfhor]] · [[Security Officer]] · [[Tau Ceti IV]] · [[The Lh'owon Campaign]] · [[Tycho]]
 <!-- CITEDBY:END -->

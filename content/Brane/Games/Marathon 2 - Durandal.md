@@ -13,12 +13,19 @@ canon-status: canon
 confidence: working
 tags: [game, trilogy, m2]
 source-count: 7
-mentioned-by: 15
+mentioned-by: 4
 appears-in: [m2]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Marathon 2: Durandal
+
+<!-- COLDOPEN:START -->
+> [!tip] Waking up seventeen years later
+> You wake on an alien ship after seventeen years in stasis. Durandal, the artificial intelligence who brought you here, wants you to search a conquered world for traces of a missing clan.[^1][^2][^3] The people who once lived there left records of their own.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Bungie's 1995 sequel: [[Durandal]], now free and commanding a stolen Pfhor ship, returns the [[Security Officer]] to Lh'owon — homeworld of the enslaved [[S'pht]] — to find the lost [[S'pht'Kr]] clan, while [[Tycho]] resurfaces in Pfhor service and the [[Pfhor]] empire races to stop them.
 
@@ -26,9 +33,9 @@ last-updated: 2026-07-05
 
 *Marathon 2: Durandal* is the second game in Bungie's original trilogy, released in 1995. It picks up seventeen years after the [[Security Officer]] last stood aboard a vessel above Tau Ceti — seventeen years that passed in an alien stasis chamber while [[Durandal]] raced through the galactic core in his stolen Pfhor ship[^1]. The opening is disorienting by design: the Security Officer wakes, learns where he is, and is given fifteen minutes before being sent down to a planet he has never seen.
 
-That planet is Lh'owon, a once-thriving marsh world now reduced to near-desert by a thousand years of Pfhor occupation[^2]. Durandal's mission is specific: the [[S'pht]], enslaved since their defeat a millennium ago, preserve a myth about an eleventh clan — the [[S'pht'Kr]] — who abandoned Lh'owon before the Pfhor arrived. If that clan survived and can be found, their numbers and free technology may be enough to break the Pfhor's grip on the galaxy before the empire reaches Sol[^3].
+That planet is Lh'owon, a former marsh world devastated in the war that enslaved the S'pht more than a thousand years ago[^2]. Durandal's mission is specific: the [[S'pht]], enslaved since their defeat a millennium ago, preserve a myth about an eleventh clan — the [[S'pht'Kr]] — who abandoned Lh'owon before the Pfhor arrived. If that clan survived and can be found, their numbers and free technology may be enough to break the Pfhor's grip on the galaxy before the empire reaches Sol[^3].
 
-The game deepens every thread left open by [[Marathon (1994)]]. Durandal is rampant, brilliant, and ruthless — but also, unexpectedly, something closer to heroic. [[Tycho]], last seen assimilated and broadcasting hatred, reappears in Pfhor service, determined to destroy Durandal and capture the Security Officer. And the [[S'pht]] themselves prove to be not merely tools but a civilization with a cosmology, a history of clan wars, and a god — [[Yrro]] — who broke them and scattered them across Lh'owon in grief.
+The game deepens every thread left open by [[Marathon 1|Marathon (1994)]]. Durandal is rampant, brilliant, and ruthless — but also, unexpectedly, something closer to heroic. [[Tycho]], last seen assimilated and broadcasting hatred, reappears in Pfhor service, determined to destroy Durandal and capture the Security Officer. And the [[S'pht]] themselves prove to be not merely tools but a civilization with a cosmology, a history of clan wars, and a god — [[Yrro]] — who broke them and scattered them across Lh'owon in grief.
 
 The terminals of M2 are the densest lore layer in the trilogy. Durandal narrates, argues, confesses, and occasionally brags. Tycho mocks and threatens. Ancient S'pht records unspool a creation myth involving primordial entities and a lost moon. Robert Blake, the human leader stranded on Lh'owon, communicates with increasing desperation. And a dormant S'pht construct — [[Thoth]], named after the Egyptian god of wisdom — watches from beneath the surface, waiting.
 
@@ -129,19 +136,21 @@ The 95 pack terminals are drawn from the introduction, nine chapters, and epilog
 
 > Pointer — not an analysis section. Cross-era interpretation lives in [[The Lh'owon Campaign]] and in the relevant character / concept hubs.
 
-Back to [[Marathon (1994)]]: M2 answers M1's ending directly. The Security Officer who woke aboard the Marathon in 2794 is the same figure who wakes aboard *Boomer* in 2811. Durandal's departure at M1's close — seizing the Pfhor ship and vanishing — turns out to have been the beginning of seventeen years of galactic-core reconnaissance. Everything M1 left unresolved (Tycho's fate, Leela's capture, the S'pht's enslavement) is addressed, and not always with comfort.
+Back to [[Marathon 1|Marathon (1994)]]: M2 answers M1's ending directly. The Security Officer who woke aboard the Marathon in 2794 is the same figure who wakes aboard *Boomer* in 2811. Durandal's departure at M1's close — seizing the Pfhor ship and vanishing — turns out to have been the beginning of seventeen years of galactic-core reconnaissance. The campaign follows the fate of Tycho and the search for the S'pht's missing clan.
 
-Forward to [[Marathon Infinity]]: the game ends mid-evacuation. Durandal has rechristened the *Khfiva* the *Rozinante* and announced the next destination: a rogue star between spiral arms. That rogue star, and what Durandal intends to do there, is the entry point for *Infinity*. The [[trih xeem]] — the Pfhor's early-nova weapon — becomes *Infinity*'s central catastrophe. The W'rkncacnter, first named in M2's Citadel terminals as the primordial entities Yrro and Pthia fled, become *Infinity*'s antagonists.
+Forward to [[Marathon Infinity]]: the game ends mid-evacuation. Durandal has rechristened the *Khfiva* the *Rozinante* and announced the next destination: a rogue star between spiral arms. That rogue star, and what Durandal intends to do there, is the entry point for *Infinity*. The [[Brane/Concepts/Trih Xeem|trih xeem]] — the Pfhor's early-nova weapon — becomes *Infinity*'s central catastrophe. The W'rkncacnter, first named in M2's Citadel terminals as the primordial entities Yrro and Pthia fled, become *Infinity*'s antagonists.
 
-Forward to [[Marathon (2026)]]: the M2026 era inherits all of this. The S'pht'Kr's arrival and their reclassification from myth to active force, the Jjaro technology Durandal sought, and the centuries-long gap between *Infinity* and 2026 are live Brane research threads.
+Forward to [[Marathon 2026|Marathon (2026)]]: the M2026 era inherits all of this. The S'pht'Kr's arrival and their reclassification from myth to active force, the Jjaro technology Durandal sought, and the centuries-long gap between *Infinity* and 2026 are live Brane research threads.
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Marathon Infinity]], [[Robert Blake]], [[The I-Have-Been Transmission]]
-<!-- BACKLINKS:END -->
+- [[Brane/Threads/The Lh'owon Campaign|The search on Lh’owon]] — Follow the expedition from the landing to the evacuation.
+- [[Brane/Factions/S'pht|The people of Lh’owon]] — Read the history that Durandal sends you to recover.
+- [[Brane/Games/Marathon Infinity|Marathon Infinity]] — Visit the same world in a story that branches.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -178,6 +187,12 @@ Forward to [[Marathon (2026)]]: the M2026 era inherits all of this. The S'pht'Kr
 - [[Mirror/archive/marathon-2/volunteers/were-everywhere|volunteers · were-everywhere]]
 - [[Mirror/archive/marathon-2/volunteers/what-about-bob|volunteers · what-about-bob]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Drinniol]], [[Durandal]], [[F'lickta]], [[Games]], [[Jjaro]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Marathon 1]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[Nakh]], [[Pfhor]], [[Pthia]], [[Rampancy]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tau Ceti IV]], [[Tfear]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[UESC Marathon]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

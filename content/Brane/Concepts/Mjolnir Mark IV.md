@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, cyborg, military, trilogy, m1]
 source-count: 4
-mentioned-by: 7
+mentioned-by: 4
 appears-in: [m1, m2]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Mjolnir Mark IV
+
+<!-- COLDOPEN:START -->
+> [!tip] Who else came aboard?
+> After the attack at Tau Ceti, Leela reports that nine military cyborgs had been living among the colonists in secret. She believes they were placed there before the Marathon left Mars.[^2] How much does she actually know about who arranged it?
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A classification of military cyborg — the Security Officer is of this type — covertly placed among the *Marathon*'s colonists before departure from Mars, used to repel the Pfhor invasion at Tau Ceti.
 
@@ -52,13 +59,7 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Security Officer]] · [[UESC Marathon]] · [[Bernard Strauss|Strauss]] · [[Leela]] · [[Tycho]] · [[Durandal]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Bernhard Strauss]], [[Leela]], [[Security Officer]], [[The Marathon Incident]]
-<!-- BACKLINKS:END -->
+[[Security Officer]] · [[UESC Marathon]] · [[Bernhard Strauss|Strauss]] · [[Leela]] · [[Tycho]] · [[Durandal]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -69,6 +70,19 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-2/durandal/sorry-dont-make-it-so|durandal · sorry-dont-make-it-so]]
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Security Officer|Security Officer]] — Follow the evidence about the player character’s identity.
+- [[Brane/Threads/Project Goliath|Project Goliath]] — See how officials argue over sending another generation of military cyborgs to Tau Ceti.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bernhard Strauss]], [[Concepts]], [[Leela]], [[Security Officer]], [[The Marathon Incident]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

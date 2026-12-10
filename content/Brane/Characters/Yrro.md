@@ -13,10 +13,17 @@ tags: [character, trilogy, m2, spht, myth, jjaro]
 source-count: 6
 mentioned-by: 9
 appears-in: [m2, infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Yrro
+
+<!-- COLDOPEN:START -->
+> [!tip] What the S’pht remember of Yrro
+> A S’pht account says Yrro and Pthia found refuge on Lh’owon while fleeing the W’rkncacnter.[^5] When Pthia died, Yrro flung the pursuing enemy into the sun. The same account describes the grief that changed Yrro’s relationship with the people of Lh’owon.[^5]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A figure of the S'pht creation myth — one of two beings (with [[Pthia]]) who fled the [[W'rkncacnter]], settled [[Lh'owon]], and brought the S'pht as servants; remembered as master, destroyer, and grief-stricken liberator of his people.
 
@@ -71,11 +78,12 @@ The W'rkncacnter were not destroyed — they were imprisoned in Lh'owon's sun, s
 
 [[Pthia]] · [[W'rkncacnter]] · [[Lh'owon]] · [[S'pht]] · [[S'pht'Kr]] · [[Jjaro]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Pthia]], [[S'pht]], [[S'pht'Kr]], [[The Lh'owon Campaign]], [[W'rkncacnter]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Pthia|Pthia]] — Read what the account preserves about the other refugee.
+- [[Brane/Locations/Lh'owon|Lh'owon]] — Follow the history of the world where the two settled.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -87,6 +95,12 @@ The W'rkncacnter were not destroyed — they were imprisoned in Lh'owon's sun, s
 - [[Mirror/archive/marathon-infinity/envy/aye-mak-sicur|envy · aye-mak-sicur]]
 - [[Mirror/archive/marathon-infinity/envy/you-think-youre-big-time-youre-gonna-die-big-time|envy · you-think-youre-big-time-youre-gonna-die-big-time]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Pthia]], [[S'pht]], [[S'pht'Kr]], [[The Lh'owon Campaign]], [[W'rkncacnter]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

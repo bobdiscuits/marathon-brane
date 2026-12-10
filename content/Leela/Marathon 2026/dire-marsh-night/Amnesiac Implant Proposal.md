@@ -76,5 +76,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Mari Hassan]] · [[New Cascadia and the Anomaly]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Mari Hassan]] · [[New Cascadia and the Anomaly]]
 <!-- CITEDBY:END -->

@@ -66,5 +66,5 @@ REMARK: SHIELDS. Never forget your SHIELDS. 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

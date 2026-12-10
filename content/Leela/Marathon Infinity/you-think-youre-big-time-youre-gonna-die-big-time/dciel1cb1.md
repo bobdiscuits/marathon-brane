@@ -89,5 +89,5 @@ To stop the Pfhor from their folly and our demise, you must activate the ancient
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Jjaro]] · [[Lh'owon]] · [[Pfhor]] · [[S'pht'Kr]] · [[The Eternal Cycle]] · [[Trih Xeem]] · [[Yrro]]
+[[Jjaro]] · [[Lh'owon]] · [[Marathon Infinity]] · [[Pfhor]] · [[S'pht'Kr]] · [[Tfear]] · [[The Eternal Cycle]] · [[Trih Xeem]] · [[W'rkncacnter]] · [[Yrro]]
 <!-- CITEDBY:END -->

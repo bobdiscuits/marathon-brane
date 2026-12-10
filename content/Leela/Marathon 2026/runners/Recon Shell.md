@@ -66,5 +66,5 @@ COMMON SHELL SERIES: The codename BLACKBIRD is another byproduct of the UESC's c
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

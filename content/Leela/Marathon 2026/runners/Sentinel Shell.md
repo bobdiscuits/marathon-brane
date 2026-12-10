@@ -72,5 +72,5 @@ SHELL SERIES: The GADGE personality series run by most standard SENTINEL SHELLS 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Marathon 2026 — Seasons and the Sentinel]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

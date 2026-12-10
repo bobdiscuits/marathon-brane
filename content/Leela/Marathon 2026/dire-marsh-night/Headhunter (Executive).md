@@ -81,5 +81,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[ONI]] · [[Runners]] · [[Traxus]] · [[Vulcan]]
+[[ONI]] · [[Brane/Factions/Runners|Runners]] · [[Traxus]] · [[Vulcan]]
 <!-- CITEDBY:END -->

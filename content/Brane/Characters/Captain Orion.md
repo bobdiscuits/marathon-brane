@@ -11,18 +11,25 @@ canon-status: canon
 confidence: strong
 tags: [character, uesc, military, m2026, mida]
 source-count: 8
-mentioned-by: 4
+mentioned-by: 3
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Captain Orion
+
+<!-- COLDOPEN:START -->
+> [!tip] A captain in two records
+> Orion commands the UESC’s first Tau Ceti investigative unit, according to an intelligence file that lists the captain as a target.[^1] Orion’s own recorded message sounds very different. He tells the independent operatives known as Runners that billions of civilians depend on the order the UESC maintains.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > UESC Captain, commanding officer of the **1st Tau Ceti Investigatory Unit** — a MIDA PYROCLAST target with a documented history of involvement in Martian and Lunar security operations, public advocacy for coercive interrogation tactics, and suspected ties to multiple atrocities and the deployment of an undisclosed military AI.
 
 ## What the source establishes — canon
 
-**Callsign and position.** Orion is referred to by callsign only in the MIDA target file. His official position is listed as **Captain, 1st Tau Ceti Investigatory Unit**.[^1] The UESC memorandum Project:Goliath establishes the existence of an investigatory mission to Tau Ceti dispatched from Sol to re-establish contact with New Cascadia and investigate the disruption of communications,[^3] providing the institutional context for this unit, though Orion is not named directly in that document.
+**Callsign and position.** Orion is referred to by callsign only in the MIDA target file. His official position is listed as **Captain, 1st Tau Ceti Investigatory Unit**.[^1] Draft B of Project Goliath proposes sending a mission from Sol to investigate the loss of contact with New Cascadia. The memorandum names no commander for Orion’s unit.[^3]
 
 **MIDA classification.** Orion is designated a **PYROCLAST target** in MIDA's classified target file, shared by MIDA agent `_gantry` with Runners.[^1] The file is framed as intelligence for Runners operating against UESC interests: *"know thine enemy, runner."*[^1]
 
@@ -78,11 +85,12 @@ last-updated: 2026-07-05
 
 [[MIDA]] · [[UESC Marathon]] · [[New Cascadia]] · [[The Anomaly]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Cerberus]], [[MIDA]], [[Subject01]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/MIDA|MIDA]] — Meet the faction that circulated Orion’s target file.
+- [[Brane/Characters/Subject01|Subject01]] — Read what Orion reported after an operation inside the ship’s sealed archive.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -94,10 +102,16 @@ last-updated: 2026-07-05
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Cerberus]], [[Characters]], [[MIDA]], [[Subject01]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/faction-mida/Personnel File- -Orion-|Personnel File: "Orion"]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.hivvxqv0w3hd)
-[^2]: [Message: Orion [2]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.1436ndxtxfzu)
+[^2]: [Message: Orion [2]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.1436ndxtxfzu) · [local copy](../../Leela/Marathon%202026/faction-mida/Message-%20Orion%20-%5B2-%5D.md)
 [^3]: [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_B|Project:Goliath\_DRAFT\_B]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.5m01uzdbj8km)
 [^4]: [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Tau Ceti Status Report]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.v6ucd4uu9quz)
 [^5]: [[Leela/Marathon 2026/faction-traxus/UESC Drone Manifest|UESC Drone Manifest]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.qvdn5vh1q5tc)

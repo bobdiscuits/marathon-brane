@@ -57,5 +57,5 @@ The troopers await only my command. You will lead them into the breach. If you a
 
 <!-- CITEDBY:START -->
 ### Cited by
-*not yet cited by any hub*
+[[Security Officer]] · [[Tfear]]
 <!-- CITEDBY:END -->

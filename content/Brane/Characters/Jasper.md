@@ -10,13 +10,20 @@ affiliation: none
 canon-status: canon
 confidence: working
 source-count: 4
-mentioned-by: 4
+mentioned-by: 1
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 tags: [character, survivor, post-colony, m2026, dire-marsh, brane-hub]
 ---
 
 # Jasper
+
+<!-- COLDOPEN:START -->
+> [!tip] A voice beyond the marsh
+> Jasper recorded a practical piece of advice for surviving outside the colony. He urged listeners to travel farther from the glow of the marsh to find better hunting.[^1] The same message remembers a promised new home and accuses those who sent the expedition of setting the colonists up.[^1] Investigators could not precisely match the voice to a colonist’s record.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A post-collapse survivor in the Dire Marsh area of Tau Ceti IV — author of a personal audio log, handwritten poetry, food-procurement notes, and survival aphorisms recovered from the colony ruins; voiceprint cannot be precisely matched to New Cascadia records, and the name "Jasper" could apply to one of several individuals.
 
@@ -26,7 +33,7 @@ tags: [character, survivor, post-colony, m2026, dire-marsh, brane-hub]
 
 **Survivor in the post-collapse wilderness.** Jasper's audio log describes life after the colony's disintegration. He advises going **"further out"** from the marsh glow, where **"hunting's decent in the wilderness"**[^1]. His diet consisted of **birds, bugs, and chewy "real meat"** — a condition he describes with exhaustion[^1]. He references **Ticks being less aggressive** further out[^1].
 
-**Colony history as lived experience.** Jasper recounts the colony's founding promise in his own family's terms: **"A new home for humanity — Tau Ceti IV, the promised land"**, as told by **his mother and his mother's mother**[^1]. He describes tens of thousands of ordinary people giving up everyone and everything they knew for a chance at something better, and confirms that **for a time, it was better**[^1].
+**Colony history as lived experience.** Jasper recounts the colony's founding promise in his own family's terms: **“A new home for humanity”** and **“Tau Ceti IV, the promised land”**, as told by **his mother and his mother's mother**[^1]. He describes tens of thousands of ordinary people giving up everyone and everything they knew for a chance at something better, and confirms that **for a time, it was better**[^1].
 
 **Account of the collapse.** Jasper describes the sequence of events leading to the colony's ruin: **the Marathon went dark and the UESC became "real testy"** if anyone tried to communicate[^1]. He recounts political succession — **Reed says Galea's dead**, then her successor and her successor's successor, until **Caruso** was installed as President[^1]. Under Caruso: **weird energy fields erupted across the planet's surface; crops got sick; people got sick; crops died; people died** — some from a contagion, others from causes Jasper cannot bring himself to name in the recording[^1].
 
@@ -67,11 +74,12 @@ Other aphorisms recorded: **"There's nothing more terrible than accidental presc
 
 [[Dire Marsh]] · [[New Cascadia]] · [[The Anomaly]] · [[New Cascadia and the Anomaly]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-_No inbound links yet._
-<!-- BACKLINKS:END -->
+- [[Brane/Locations/New Cascadia|New Cascadia]] — Compare Jasper’s recollection of the colony with its surviving records.
+- [[Brane/Characters/Luca Caruso|Luca Caruso]] — Follow the politician whose part in the collapse Jasper tries to explain.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -79,6 +87,12 @@ _No inbound links yet._
 
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[New Cascadia and the Anomaly]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

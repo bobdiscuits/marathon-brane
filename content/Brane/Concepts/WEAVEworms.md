@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, biotech, sekiguchi, m2026, shells]
 source-count: 8
-mentioned-by: 5
+mentioned-by: 3
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # WEAVEworms
+
+<!-- COLDOPEN:START -->
+> [!tip] What makes a Shell?
+> When a Runner takes a new body, somebody had to make it. Sekiguchi’s WEAVEworms are manufactured organisms used to thread together the living and mechanical components of a Shell.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Sekiguchi Genetics' proprietary class of manufactured cybernetic organisms used to thread, print, and repair biocybernetic humanoid Shell bodies — the foundational technology behind the company's practical monopoly on the Shell market.
 
@@ -90,13 +97,7 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Sekiguchi Genetics]] · [[Runners]] · [[Dire Marsh]] · [[CyberAcme]] · [[ONI]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[CyberAcme]], [[Nona]]
-<!-- BACKLINKS:END -->
+[[Sekiguchi Genetics]] · [[Brane/Factions/Runners|Runners]] · [[Dire Marsh]] · [[CyberAcme]] · [[ONI]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -107,6 +108,19 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Factions/Sekiguchi Genetics|Sekiguchi Genetics]] — Follow the company that owns the process.
+- [[Brane/Factions/Runners|Runners]] — See what using those bodies means for the people who enter them.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[CyberAcme]], [[Nona]], [[Sekiguchi Genetics]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

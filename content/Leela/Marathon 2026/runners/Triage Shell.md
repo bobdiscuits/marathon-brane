@@ -66,5 +66,5 @@ COMMON SHELL SERIES: The AUX personality matrix that comes pre-wired into most T
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Sekiguchi Genetics]] · [[Traxus]]
+[[Brane/Factions/Runners|Runners]] · [[Sekiguchi Genetics]] · [[Traxus]]
 <!-- CITEDBY:END -->

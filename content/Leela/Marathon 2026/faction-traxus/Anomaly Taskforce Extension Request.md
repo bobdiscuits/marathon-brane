@@ -52,5 +52,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Joy]] · [[Luca Caruso]] · [[The Anomaly]] · [[Valentin Cole]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Joy]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[The Anomaly]] · [[Valentin Cole]]
 <!-- CITEDBY:END -->

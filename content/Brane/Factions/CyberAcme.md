@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, corporation, m2026, cyberacme]
 source-count: 19
-mentioned-by: 13
+mentioned-by: 11
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # CyberAcme Systems, Inc.
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> CyberAcme supplied software that powered much of the colony ship Marathon.[^1][^2] A Runner encounters the same company inside their own temporary body. Most modern Shells carry its onboard intelligence, and its technology helps retrieve the Runner’s mind when a Shell fails.[^1][^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Interplanetary software and operational-systems megacorp that powered the UESC Marathon and New Cascadia, runs the ONI-fronted Runner economy on Tau Ceti IV — controlling Shells, consciousness storage, debt, and the RNNRqterm / Runners' Guide publishing infrastructure.
 
@@ -31,7 +38,7 @@ members: []
 
 **ONI and Shell integration.** "Most modern Runner Shells include a version of one of CYAC's Onboard Navigational Intelligence [ONI] systems," giving CYAC "a unique advantage in CYAC's ability to create personal connections to the Runners with boots-on-ground across Tau Ceti IV's active Zones."[^1]
 
-**Shell eject/catch infrastructure.** CYAC's proprietary eject/catch mechanics are embedded in all "fully operational, market-released Shells." These are "deeply encrypted data recalls that connect an active Shell to a Runner's support systems." When a Shell faces catastrophic failure, the Runner's mind is ejected into "a secure liminal buffer." Most secure buffers "run on one of CYAC's looping data systems to record and catalog a backup of the Runner's consciousness as an added failsafe against total neural erasure." The source notes: "This gives CYAC ownership over, at least, a portion of a Runner's consciousness, if not the whole thing." Ownership may vary "based on debt, legal precedent, and/or other complications."[^3]
+**Shell eject/catch infrastructure.** The Shell overview says most fully operational, market-released Shells use neural eject and catch protocols backed by CYAC’s proprietary technology. These are "deeply encrypted data recalls that connect an active Shell to a Runner's support systems." When a Shell faces catastrophic failure, the Runner's mind is ejected into "a secure liminal buffer." Most secure buffers "run on one of CYAC's looping data systems to record and catalog a backup of the Runner's consciousness as an added failsafe against total neural erasure." The source notes: "This gives CYAC ownership over, at least, a portion of a Runner's consciousness, if not the whole thing." Ownership may vary "based on debt, legal precedent, and/or other complications."[^3]
 
 **Runner Contract — consciousness asset ownership.** An archived CyberAcme Runner Agreement establishes the terms of consciousness ownership. Under Section 58.1 ("Identity Ownership"): the Runner retains ownership of their original Consciousness Assets, but "all copies of said Consciousness Assets are owned jointly by the Applicant and CyberAcme." CyberAcme may "for any reason decide to transfer, duplicate, or store copies of the Applicant's Consciousness Assets, without further consent or notice." Active Consciousness Assets "deemed counterproductive or detrimental to the Applicant's obligations to CyberAcme may be altered or erased without further consent or notice." CyberAcme holds no legal or fiscal responsibility for degradation of Consciousness Assets. The Runner must be informed of "unintentional, irreversible damage" to original assets; what constitutes a "reasonable" restoration attempt is defined by CyberAcme. Deployment incurs an immediate "[REDACTED]" Shell Debt, irreversible until paid unless a Sponsor arrangement exists. Deployment confirmation is considered implicit consent to all CyberAcme non-disclosure protocols.[^4]
 
@@ -105,13 +112,7 @@ members: []
 
 ## Cross-references
 
-[[ONI]] · [[Runners]] · [[Rhea Suite]] · [[The Anomaly]] · [[NuCaloric]] · [[Sekiguchi Genetics]] · [[Traxus OffWorld Industries]] · [[New Cascadia]] · [[UESC Marathon]] · [[WEAVEworms]] · [[Shell]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Marathon 2026]], [[New Cascadia]], [[Nona]], [[NuCaloric]], [[ONI]], [[Runners]], [[Sekiguchi Genetics]], [[Tau Ceti IV]], [[Traxus]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
+[[ONI]] · [[Brane/Factions/Runners|Runners]] · [[Rhea Suite]] · [[The Anomaly]] · [[NuCaloric]] · [[Sekiguchi Genetics]] · [[Traxus|Traxus OffWorld Industries]] · [[New Cascadia]] · [[UESC Marathon]] · [[WEAVEworms]] · [[Brane/Factions/Runners|Shell]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -128,6 +129,19 @@ members: []
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Concepts/ONI|ONI]] — Meet the software that gives CyberAcme a voice inside a Runner’s Shell.
+- [[Brane/Factions/Sekiguchi Genetics|Sekiguchi Genetics]] — Follow the other side of the arrangement to the company manufacturing replacement bodies.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Factions]], [[Marathon 2026]], [[New Cascadia]], [[Nona]], [[NuCaloric]], [[ONI]], [[Brane/Factions/Runners|Runners]], [[Sekiguchi Genetics]], [[Tau Ceti IV]], [[Traxus]], [[UESC Marathon]], [[WEAVEworms]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/faction-cyberacme/CyAc Overview|CyAc Overview]] · [src ↗](https://marathon.karnemir.com/codex/factions/cyberacme/comms#h.pjtp4m7qo0vt)
@@ -143,7 +157,7 @@ members: []
 [^11]: [[Leela/Marathon 2026/faction-nucaloric/Diagnostic Analysis- Darius|Diagnostic Analysis: Darius]] · [src ↗](https://marathon.karnemir.com/codex/factions/nucaloric/contracts#h.xfeojzb2gcxl)
 [^12]: [[Leela/Marathon 2026/dire-marsh-night/Crew Chatter Log|Crew Chatter Log]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.36kxq6buk21o)
 [^13]: [[Leela/Marathon 2026/intercepts-uesc/Opening Connection to ß.4.5-23|Opening Connection to ß.4.5-23]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/terminal#h.gp8mjcnbwp4r)
-[^14]: [[Leela/Marathon 2026/intercepts-traxus/LOG-11734|LOG#11734]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.zd4cr4tzy0bc)
+[^14]: [`LOG#11734`](../../Leela/Marathon%202026/intercepts-traxus/LOG-11734.md) · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.zd4cr4tzy0bc)
 [^15]: [[Leela/Marathon 2026/dire-marsh-night/Attn- Quarantine in Effect|Attn: Quarantine in Effect]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.3apy6nt31ams)
 [^16]: [[Leela/Marathon 2026/perimeter/AI Security Protocols|AI Security Protocols]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.qmipb8te73ua)
 [^17]: [[Leela/Marathon 2026/perimeter/CyberAcme Interview|CyberAcme Interview]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.q6qqfl9k9f8f)

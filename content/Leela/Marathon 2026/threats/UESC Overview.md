@@ -78,5 +78,5 @@ They're every country throughout all of human history. This author can't think o
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

@@ -54,5 +54,5 @@ HISTORY: There's a reason RECON SHELLS have been labeled "vigilante kits" by UES
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

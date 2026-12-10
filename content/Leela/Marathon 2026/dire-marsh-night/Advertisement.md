@@ -78,5 +78,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[CyberAcme]] · [[ONI]] · [[Runners]] · [[UESC Marathon]]
+[[CyberAcme]] · [[ONI]] · [[Brane/Factions/Runners|Runners]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

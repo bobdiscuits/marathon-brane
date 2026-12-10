@@ -11,12 +11,19 @@ canon-status: canon
 confidence: working
 tags: [character, ai, trilogy, m2, thoth, trilogy-bridge]
 source-count: 4
-mentioned-by: 10
+mentioned-by: 6
 appears-in: [m2]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Thoth
+
+<!-- COLDOPEN:START -->
+> [!tip] A name for a sleeping intelligence
+> Human survivors on Lh’owon have clues left by Durandal about an ancient intelligence he calls Thoth.[^1] One survivor believes Durandal wanted Thoth to contact a lost clan of the S’pht. The survivors have to work out how to wake it before they can learn what it will do.[^1][^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > An ancient personality construct discovered on Lh'owon, named "Thoth" by Durandal; activated by the Security Officer during the M2 endgame; oriented toward balance rather than dominance; found trying to aid the Pfhor after activation, though the Pfhor refused to listen.
 
@@ -71,11 +78,12 @@ last-updated: 2026-07-05
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Durandal]], [[Jjaro]], [[Marathon 2 - Durandal]], [[Security Officer]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/S'pht'Kr|S'pht'Kr]] — Meet the lost clan the survivors hope Thoth can reach.
+- [[Brane/Threads/The Lh'owon Campaign|The Lh'owon Campaign]] — Follow the effort to wake Thoth in the order the survivors experience it.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -87,10 +95,16 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-2/sphtkr/feel-the-noise|sphtkr · feel-the-noise]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Durandal]], [[Jjaro]], [[Marathon 2 - Durandal]], [[Security Officer]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2 - Durandal/god-will-sort-the-dead/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/god-will-sort-the-dead#h.dy0zx1qyhlvq)
-[^2]: [[Leela/Marathon 2 - Durandal/kill-your-television/gv0-i6tck-[24 2h26u njk==tp12t1|gv0-i6tck\[24 2h26u njk==tp12t1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty)
+[^2]: [gv0-i6tck\[24 2h26u njk==tp12t1](../../Leela/Marathon%202%20-%20Durandal/kill-your-television/gv0-i6tck-%5B24%202h26u%20njk==tp12t1.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty)
 [^3]: [[Leela/Marathon 2 - Durandal/my-own-private-thermopylae/common.set -2e0xcxx3.465.2-|common.set <2e0xcxx3.465.2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/my-own-private-thermopylae#h.94wo4rrubhd1)
 [^4]: [[Leela/Marathon 2 - Durandal/feel-the-noise/--cge-wrought-293ef.c9ab20-|//cge-wrought<293ef.c9ab20>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/feel-the-noise#h.s7oyhlyw5prm)
 ---

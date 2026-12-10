@@ -2,8 +2,8 @@
 type: thread
 aliases: [Project Goliath, Project Protus, Goliath, PRO:GO, POR, PROGO]
 scope: m2026
-summary: "A classified UESC programme to re-establish contact with New Cascadia and the Marathon, drafted from 2795 and still active as of a 2888 multi-party intelligence breach led by MIDA."
-era: "2 November 2795 (Draft A) → 26 May 2888 (Traxus breach confirmation)"
+summary: "Earth’s officials draft a mission to the silent colony. Later, investigators examine who obtained the classified files."
+era: "20 October 2795 (Draft B) → 26 May 2888 (Traxus breach confirmation)"
 status: open
 games: ["[[Marathon 2026]]"]
 spans: ["[[Marathon 2026]]"]
@@ -12,33 +12,40 @@ canon-status: canon
 confidence: strong
 tags: [thread, uesc, m2026, black-project, mida, key-lore]
 source-count: 15
-mentioned-by: 11
+mentioned-by: 4
 appears-in: [infinity, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Project Goliath
 
-> A classified UESC Security Council programme — codenamed GOLIATH (internal shorthand PRO:GO) — to dispatch a mission to re-establish communications with New Cascadia and the UESC Marathon at Tau Ceti IV; accompanied by a companion project, PROTUS (POR), covering evidence files and runner threat assessment; the entire programme was subsequently the target of a multi-party intelligence breach led by MIDA, with secondary involvement from Traxus OffWorld Industries and Sekiguchi Genetics.
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> Earth’s authorities have lost contact with both the colony at Tau Ceti and the ship that carried its settlers. In a set of classified drafts, officials weigh whom a mission should contact, how heavily it should be armed, and whether one of the colony’s AIs could be responsible.[^1][^2][^3] The dates let you follow the argument even when the draft letters fall out of order.[^1][^2][^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> The files turn up again in a Traxus board conversation.[^11] A government investigator identifies MIDA as the principal suspect and also lists Traxus and Sekiguchi Genetics.[^12]
 
 ## What the source establishes — canon
 
 ### Origins and stated purpose
 
-The earliest intercepted UESC document on Project Goliath is **Draft A**, dated **2 November 2795**, a TOP SECRET memorandum from the United Earth Space Security Council Center, Reconciliation Court, Building 1A, Strauss Archology, New York, addressed to the Secretary-General[^1]. Its stated subject is: *"Required Actions to Re-Establish Communications and Investigate Disruption of Same with the UESC Marathon and the Terran Colony, New Cascadia, at Tau Ceti."*
+**Draft A**, dated **2 November 2795**, is a TOP SECRET memorandum from the United Earth Space Security Council Center, Reconciliation Court, Building 1A, Strauss Archology, New York, addressed to the Secretary-General[^1]. Its stated subject is: *"Required Actions to Re-Establish Communications and Investigate Disruption of Same with the UESC Marathon and the Terran Colony, New Cascadia, at Tau Ceti."*
 
 Draft A defines **two primary objectives**: (1) re-establish reliable communications with New Cascadia; (2) establish dialogue with colony leadership or, alternatively, re-establish contact with shipboard AI or colony AI[^1]. A secondary objective frames the mission as a demonstration of UESC reach and resolve to Mars, Luna, and Main Belt allies[^1].
 
-The document explicitly acknowledges **a non-zero likelihood that the communications disruption originated in a rampancy event**, citing reference document V-17(m)07427 / Traxus IV, 2206[^1]. This rampancy-risk citation appears verbatim in every draft of the Goliath memo[^1][^2][^3].
+The document explicitly acknowledges **a non-zero likelihood that the communications disruption originated in a rampancy event**, citing reference document V-17(m)07427 / Traxus IV, 2206[^1]. The same rampancy-risk citation appears in the surviving texts of Drafts A, B and E[^1][^2][^3].
 
 
 ### The draft sequence and internal disputes (Drafts A, B, E, and the email thread)
 
-The pack contains **four documents in the 2795 drafting cycle**: Draft A (2 Nov), an email chain between LM\_102009 and AS\_101186 (23 Oct, all same day), Draft B (20 Oct), and Draft E (22 Oct). The email chain predates both Draft B and Draft A in calendar terms, and its content reveals the internal politics driving the draft sequence[^4][^5][^6][^7].
+The dates on the surviving documents put **Draft B on 20 October 2795**[^2] and **Draft E on 22 October**[^3]. LM_102009 and AS_101186 exchanged four messages on **23 October**[^4][^5][^6][^7]. **Draft A is dated 2 November**[^1]. The labels alone give a misleading reading order. The capture places sender headers between the four message bodies, so the exchange below follows the bodies in reading order[^4][^5][^6][^7].
 
-**LM\_102009's email** (23 Oct 2795) describes the project as "backsliding," noting at least two parallel drafts from "hardline conservative constituencies," active lobbying to include ships scheduled for mothballing (including the MDF Electris CSGN-28, explicitly flagged as not demilitarized and equipped for orbital bombardment), and proposals reaching fourteen ships with combat troops outnumbering engineers and support personnel four-to-one[^4].
+**The first message** (23 Oct 2795) describes the project as "backsliding," noting at least two parallel drafts from "hardline conservative constituencies," active lobbying to include ships scheduled for mothballing (including the MDF Electris CSGN-28, explicitly flagged as not demilitarized and equipped for orbital bombardment), and proposals reaching fourteen ships with combat troops outnumbering engineers and support personnel four-to-one[^4].
 
-**AS\_101186's reply** proposes stripping the proposal to a bare minimum: one ship (acknowledged to require military class for speed), minimum personnel, with a security complement accepted as unavoidable. The strategy is explicitly to get budget-board sign-off before "war hawks have a chance to react"[^5]. A follow-on email from LM\_102009 proposes drawing from the UIL Rapid Reaction Group framework, made "less enforcement and more assistance-centric," and suggests **replacing cyborgs with clones** wherever feasible — citing lower cost, lighter weight, and adaptability — with particular emphasis that *"when the Marathon left for Tau Ceti, cyborgs were WEAPONS OF WAR,"* and that the colony would perceive them as such[^6]. AS\_101186 agrees and recommends tying up the militarist proposals in subcommittees indefinitely[^7].
+**The reply** proposes stripping the proposal to a bare minimum: one ship (acknowledged to require military class for speed), minimum personnel, with a security complement accepted as unavoidable. The strategy is explicitly to get budget-board sign-off before "war hawks have a chance to react"[^5]. The third message suggests adapting the UIL Rapid Reaction Group proposal so that it is “less enforcement and more assistance-centric”[^6]. The fourth proposes **replacing as many cyborgs with clones as feasible** on grounds of weight, adaptability, maintenance and cost. The author recalls that the departing colonists knew cyborgs as weapons of war and suggests deferring proposals for a larger security force through subcommittees[^7].
 
 **Draft B** (20 Oct 2795) is the most militarised surviving draft[^2]. Its primary objectives explicitly name **MIDA** as a suspected anti-government element that may have fabricated or exacerbated the communications disruption to seize control of the colony[^2]. Section 3 details direct actions *against* MIDA: actions designed to "provoke local MIDA and pro-MIDA factions, thereby gaining increased political acceptability and justifying increased retaliatory actions against MIDA and pro-MIDA factions"[^2]. The force package in Draft B is substantially larger: one company-strength unit (three platoons of 2nd-gen clones + one platoon of 3rd-gen cyborgs, Mjölnir Mk VII–IX / Sharur Mk 2–6 class), plus two squad-strength SIGINT units with 200 2nd-gen clones for rampancy response, plus three platoon-strength HUMINT infiltration units with 400 2nd-gen clones for local and Tau Ceti counter-intelligence[^2]. Internal annotations (ADNM notes) record: concern about Tau Ceti IV's 2-atmosphere sea-level environment and whether the 97-year travel time suffices for acclimatisation without aging degradation; acknowledgment that UIL standards killed development of ecosystem-specific clones; and an annotator (ASG MP) flagging that the colony AI roster includes a **chevalerie-class AI**, identified via reference documents Y-05(m)12247 and Y-65(m)03545[^2].
 
@@ -102,10 +109,10 @@ The intercept header for **Project:Goliath\_PROGO** (reference T-15(i)134349) an
 | Project:Goliath\_DRAFT\_A | UESC memoranda | Draft A (2 Nov 2795): primary/secondary objectives, UESC Equanimity, 11 AI, rampancy ref Traxus IV 2206, worst-case Argolis |
 | Project:Goliath\_DRAFT\_B | UESC memoranda | Draft B (20 Oct 2795): MIDA named as target; provocation strategy; NUKE AND PAVE; chevalerie-class AI noted; full military force package |
 | Project:Goliath\_DRAFT\_E | UESC memoranda | Draft E (22 Oct 2795): moderated draft; cyborg-sensitivity debate; same rampancy ref; Argolis fallback retained |
-| CONFIDENTIAL\_PROJECT: GOLIATH (LM→AS) | UESC emails | 23 Oct 2795: 14-ship war-hawk draft described; LM alarmed at MDF Electris inclusion |
-| CONFIDENTIAL\_PROJECT: GOLIATH (AS→LM) | UESC emails | 23 Oct 2795: strip-to-one-ship counter-strategy; get budget sign-off before hawks react |
-| CONFIDENTIAL\_PROJECT: GOLIATH (LM→AS, 06:08) | UESC emails | 23 Oct 2795: UIL Rapid Reaction Group framework to be adapted; clone-over-cyborg argument |
-| CONFIDENTIAL\_PROJECT: GOLIATH (AS→LM, 06:22) | UESC emails | 23 Oct 2795: clones preferred; cyborgs were "WEAPONS OF WAR"; tie hawks in subcommittees |
+| CONFIDENTIAL\_PROJECT: GOLIATH (first message) | UESC emails | 23 Oct 2795: 14-ship war-hawk draft described; concern over the inclusion of MDF Electris |
+| CONFIDENTIAL\_PROJECT: GOLIATH (reply) | UESC emails | 23 Oct 2795: strip-to-one-ship counter-strategy; get budget sign-off before hawks react |
+| CONFIDENTIAL\_PROJECT: GOLIATH (third message) | UESC emails | 23 Oct 2795: UIL Rapid Reaction Group framework to be adapted |
+| CONFIDENTIAL\_PROJECT: GOLIATH (fourth message) | UESC emails | 23 Oct 2795: clones preferred; cyborgs were "WEAPONS OF WAR"; tie hawks in subcommittees |
 | Project:Protus\_UNUS | UESC emails | Project Protus header; 5 evidence file titles; no body text |
 | Project:Goliath\_PROGO | UESC letters | Header + reference number only; no body text |
 | Project:Goliath\_DIGICORR | UESC emails | Header + reference number + sender/recipient only; no body text |
@@ -120,7 +127,7 @@ The intercept header for **Project:Goliath\_PROGO** (reference T-15(i)134349) an
 
 ## Source-silent / open questions
 
-- The **final approved version** of Project Goliath is not in the pack. The draft sequence ends at Draft E; whether a later draft was adopted, what its force package was, and whether the UESC Equanimity actually departed Sol are source-silent in this pack.
+- The **final approved version** of Project Goliath is not in the pack. The captured memoranda include drafts A, B, and E[^1][^2][^3]. They leave open which proposal received approval, what force it carried, and whether the Equanimity departed Sol.
 - The **identity of LM\_102009 and AS\_101186** is not stated. Their email domain (UESSC.egn) confirms UESC Security Council affiliation; their full names and roles are source-silent.
 - The **identity of "Mx Moreau"**, referenced in Draft E's annotations as an annotator whose speculation was cautioned against, is not confirmed. Whether this is the same individual as any named M2026 character is source-silent.
 - The **rampancy citation ref V-17(m)07427 / Traxus IV, 2206** is named but its content is not reproduced. What the Traxus IV rampancy event was, how it ended, and why it is the operative precedent are source-silent in this pack.
@@ -136,15 +143,17 @@ The intercept header for **Project:Goliath\_PROGO** (reference T-15(i)134349) an
 
 ## Cross-references
 
-[[Cerberus]] · [[MIDA]] · [[UESC Marathon]] · [[Traxus IV]] · [[New Cascadia]] · [[Bernhard Strauss]] · [[Traxus OffWorld Industries]] · [[Sekiguchi Genetics]] · [[UESC Equanimity]] · [[New Cascadia]] · [[Leela]] · [[Durandal]] · [[Tycho]]
+[[Cerberus]] · [[MIDA]] · [[UESC Marathon]] · [[Traxus IV]] · [[New Cascadia]] · [[Bernhard Strauss]] · [[Traxus|Traxus OffWorld Industries]] · [[Sekiguchi Genetics]] · [[Leela/Marathon 2026/intercepts-uesc/UESC Equanimity T-SR 151|UESC Equanimity]] · [[New Cascadia]] · [[Leela]] · [[Durandal]] · [[Tycho]]
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-_No inbound links yet._
-<!-- BACKLINKS:END -->
+- [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_A|Draft A]] — Read the mission objectives as they were presented to the Secretary-General.
+- [[Brane/Characters/Traxus IV|Traxus IV]] — Look up the earlier AI incident that the drafters cite as a risk.
+- [[Brane/Threads/New Cascadia and the Anomaly|New Cascadia and the Anomaly]] — Compare what the planners could know from Earth with the records recovered at the colony.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -156,6 +165,12 @@ _No inbound links yet._
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[MIDA]], [[Mjolnir Mark IV]], [[New Cascadia and the Anomaly]], [[Threads]], [[Traxus IV]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

@@ -11,13 +11,20 @@ canon-status: canon
 confidence: working
 tags: [faction, cult, m2026, solemn-vigil, outpost]
 source-count: 4
-mentioned-by: 4
+mentioned-by: 2
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # Solemn Vigil
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> Four pamphlets dated between 2820 and 2823 bear the name Solemn Vigil.[^1][^2][^3][^4] The colony’s software cannot classify them, but the writing survives. Across the four texts, two authors speak to followers about an encounter with the unknown.[^1][^2][^3][^4]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A colony-era religious movement whose four surviving pamphlets — all digitally sub-coded against analysis — document a theology of cosmic encounter, self-dissolution, and willing sacrifice to beings described as "crimson-cloaked" and star-traversing.
 
@@ -35,7 +42,7 @@ members: []
 
 **Arkiite Ryyll, First Shepherd.** Authors Elucidation and Easement (2820–2821)[^1][^2]. Ryyll writes in first person, describing personal encounter with the unknown: "I have known the embrace of celestial synaptic expansion" and "The scars first carved within the butchered moon's calcified ventricles… are now worn upon the very essence of my being."[^1] Ryyll poses a binary: confronting the unknown yields "possibility or madness"[^1]; the Easement pamphlet frames the path as requiring surrender of self — "Tear the scab. Quick and clean. Accept all we do not know."[^2]
 
-**Arkiite Yarryn, Second Shepherd.** Authors Anamnēsis and Transcendence (2823)[^3][^4]. Yarryn's Anamnēsis explicitly marks Ryyll's passage: "We send our first of the flock into the incalculable ether of existence… Our Shepherd has led the way. Beyond."[^3] This establishes that Ryyll preceded Yarryn into whatever outcome the group pursues, and that Yarryn's role is successor-shepherd after this event.
+**Arkiite Yarryn, Second Shepherd.** Authors Anamnēsis and Transcendence (2823)[^3][^4]. In Anamnēsis, Yarryn writes: "We send our first of the flock into the incalculable ether of existence… Our Shepherd has led the way. Beyond."[^3] The pamphlet leaves the Shepherd unnamed. Ryyll signs the earlier pamphlets as First Shepherd[^1][^2].
 
 **Scripture: The Architect's Bible.** Each pamphlet opens with an epigraph attributed to *The Architect's Bible*, with chapter-verse notation[^1][^2][^3][^4]:
 - *"There are frequencies we comprehend but cannot hear. / There are frequencies we hear but cannot comprehend."* — 1.6.5:4.2[^1]
@@ -47,7 +54,7 @@ members: []
 
 **The crimson-cloaked beings.** Yarryn's pamphlets introduce entities described as arriving "cloaked in crimson" who "glide between" the stars[^3][^4]. Transcendence calls them "Heralds of understanding" and "Violent observers carving knowledge from the flesh of reality"[^4]. The group frames these beings as judges of humanity — "the desecrators of hollowed worlds" — and offers itself as sacrifice: "Flesh as data… Our lives in service to— / Our lives mean nothing to— / The heralds of transcendent will."[^4]
 
-**Sacrifice and offering.** Anamnēsis describes sending Ryyll into "the incalculable ether" as a "celebration" and "invitation," offered "in their lives. In their blood."[^3] Transcendence frames the group's self-offering explicitly: "Such is our offering—our only value as sacrifice."[^4] The source does not specify the mechanism of sacrifice.
+**Sacrifice and offering.** Anamnēsis describes sending the first of the flock into "the incalculable ether" as a "celebration" and "invitation," offered "in their lives. In their blood."[^3] Transcendence frames the group's self-offering explicitly: "Such is our offering—our only value as sacrifice."[^4] The source does not specify the mechanism of sacrifice.
 
 **Numeric code.** Each pamphlet closes with a Roman-numeral string before the TYPE line: `X.II.IV.III.IX.XXII.ii` (Elucidation and Transcendence share this)[^1][^4]; `X.II.III.VII.XII.XXIV.ii` (Easement)[^2]; `XI.VI.II.IV.XII.XXII.ii` (Anamnēsis)[^3]. The source does not decode these strings.
 
@@ -61,31 +68,25 @@ members: []
 | --- | --- | --- |
 | Pamphlet: Elucidation | Outpost · collectibles | Group name; Arkiite Ryyll, First Shepherd; theology of knowing; "butchered moon"; binary of possibility or madness |
 | Pamphlet: Easement | Outpost · collectibles | Ryyll's second pamphlet; surrender of self; "finite data in flesh and blood"; promise of eternity |
-| Pamphlet: Anamnēsis | Outpost · collectibles | Arkiite Yarryn, Second Shepherd; Ryyll's passage/death; crimson-cloaked beings introduced; blood-offering framing |
+| Pamphlet: Anamnēsis | Outpost · collectibles | Arkiite Yarryn, Second Shepherd; passage of an unnamed Shepherd; crimson-cloaked beings introduced; blood-offering framing |
 | Pamphlet: Transcendence | Outpost · collectibles | Yarryn's second pamphlet; "heralds of understanding"; flesh as data; explicit sacrifice theology; "desecrators of hollowed worlds" |
 
 ## Source-silent / open questions
 
 - **Faction type / colony status.** The source does not state whether Solemn Vigil was a recognized colony group, a clandestine cell, or a formal religious organization. Source-silent.
 - **Membership size.** No volume gives a headcount or describes the group's scale. "The flock" appears once but is unquantified[^3]. Source-silent.
-- **Arkiite Ryyll's fate.** Anamnēsis implies Ryyll preceded the group into whatever the group considers its endpoint ("led the way. Beyond.")[^3]. Whether this means death, disappearance, or something else is not stated. Source-silent.
+- **Arkiite Ryyll's fate.** Anamnēsis says a Shepherd “has led the way” without identifying that Shepherd or saying what happened[^3]. Reading this as a reference to Ryyll depends on the title First Shepherd in the earlier pamphlets[^1][^2]. Source-silent.
 - **The Architect's Bible.** Its author, origin, and relationship to the Anomaly or any other in-game entity are not addressed. Source-silent.
 - **The crimson-cloaked beings' identity.** Transcendence calls them heralds and judges who "glide between" stars. The pack does not name them or link them explicitly to [[The Anomaly]] or [[Arachne]]. Source-silent on a named connection.
 - **"The butchered moon."** Ryyll's phrase is evocative but un-glossed in the source. No moon is named[^1]. Source-silent.
 - **The numeric codes.** Three distinct Roman-numeral strings close the pamphlets. The source provides no key. Source-silent.
-- **Davic Reed and Solemn Vigil.** No volume in the pack names [[Davic Reed]] or any individual Runner in connection with Solemn Vigil. Source-silent on any Reed-Vigil relationship.
+- **Davic Reed and Solemn Vigil.** No volume in the pack names [[Brane/Characters/Davic Reed|Davic Reed]] or any individual Runner in connection with Solemn Vigil. Source-silent on any Reed-Vigil relationship.
 - **New Cascadia connection.** No volume places Solemn Vigil within [[New Cascadia]]'s social or colonial structure. Source-silent.
 - **Sub-coding origin.** Whether Solemn Vigil itself applied the sub-coding that blocks digital analysis, or whether a third party did, is not stated. Source-silent.
 
 ## Cross-references
 
-[[Arachne]] · [[The Anomaly]] · [[New Cascadia]] · [[Davic Reed]] · [[Outpost]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arachne]], [[Davic Reed]]
-<!-- BACKLINKS:END -->
+[[Arachne]] · [[The Anomaly]] · [[New Cascadia]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Leela/Marathon 2026/outpost/outpost|Outpost]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -93,6 +94,19 @@ members: []
 
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Leela/Marathon 2026/outpost/Pamphlet- Elucidation|Elucidation]] — Meet the first pamphlet’s author, Ryyll, through their own description of the encounter.
+- [[Leela/Marathon 2026/outpost/Pamphlet- Transcendence|Transcendence]] — Compare the voice of the second author, Yarryn, in the last dated pamphlet.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Factions]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

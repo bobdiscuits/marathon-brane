@@ -56,5 +56,5 @@ REMARK: The source of ARACHNE's considerable wealth is unknown.
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arachne]] · [[Runners]]
+[[Arachne]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

@@ -82,5 +82,5 @@ Make yourself useful.  There are two switches near your current location.  Bot
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Leela]] · [[S'pht]] · [[Tycho]]
+[[Leela]] · [[S'pht]] · [[Security Officer]] · [[Tycho]]
 <!-- CITEDBY:END -->

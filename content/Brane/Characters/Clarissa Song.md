@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, nucaloric, scientist, m2026, new-cascadia]
 source-count: 5
-mentioned-by: 7
+mentioned-by: 5
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Dr. Clarissa Song
+
+<!-- COLDOPEN:START -->
+> [!tip] When the colony’s food started changing
+> Clarissa Song is responsible for the crops that feed New Cascadia. An emergency inspection sends her to the colony’s algae ponds to investigate a new contagion.[^1] In the lab, the trouble spreads to the instruments meant to tell her what is happening.[^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > New Cascadia's **principal agronomist** — first boots on Dire Marsh, lead researcher on the novel contagion threatening the colony's food supply, and the scientist who named and identified *Telomyces mosaica* before dying in the field.
 
@@ -61,13 +68,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[NuCaloric]] · [[Darius]] · [[Novel Contagion]] · [[New Cascadia]] · [[The Anomaly]] · [[Molly Wells]] · [[UESC Marathon]]
+[[NuCaloric]] · [[Darius]] · [[Novel Contagion]] · [[New Cascadia]] · [[The Anomaly]] · Molly Wells · [[UESC Marathon]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Darius]], [[Gabriel]], [[Novel Contagion]], [[NuCaloric]], [[The Anomaly]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Novel Contagion|Novel Contagion]] — Follow the evidence Song and her assistant collected in the lab.
+- [[Brane/Characters/Darius|Darius]] — Meet the agricultural AI Song worked with in the field.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -75,6 +83,12 @@ last-updated: 2026-07-05
 
 - [[Mirror/codex/factions/nucaloric/contracts|nucaloric · contracts]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Darius]], [[Gabriel]], [[Novel Contagion]], [[NuCaloric]], [[The Anomaly]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

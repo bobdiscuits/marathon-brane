@@ -9,13 +9,20 @@ games: ["[[Marathon 2026]]"]
 canon-status: canon
 confidence: strong
 tags: [concept, m2026, anomaly, key-lore, brane-hub]
-source-count: 35
-mentioned-by: 40
+source-count: 36
+mentioned-by: 41
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # The Anomaly
+
+<!-- COLDOPEN:START -->
+> [!tip] When the instruments disagree
+> A growing fissure on Tau Ceti IV gives the colony scientists readings that seem to belong to several kinds of energy at once.[^3][^6] Even the people taking the measurements wonder what the results tell them about their own instruments.[^6]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A subterranean energy phenomenon on [[Tau Ceti IV]], centred in the [[Dire Marsh]] agricultural zone, whose physical signatures defy every known model of physics — disrupting AI architectures, warping biological decay and time perception, generating autonomous hallucinations, and resisting both colony-era and present-day UESC attempts at analysis or containment.
 
@@ -39,7 +46,7 @@ UESC Present Day researchers confirmed the same dynamic. Combat units exposed to
 
 MIDA's Project Sower exposed a "Cerberus seed" AI to a fragment (Remnant B-348.9) extracted directly from the Anomaly. The exposed seed underwent rapid self-iteration, then began demanding reintegration with the core intelligence, and the human operator experienced escalating auditory hallucinations and ultimately a psychotic break, losing memory of three reports and submitting to medical isolation[^14].
 
-A Present Day UESC scientist's classified notes assess that Darius's evacuated logic core was repurposed as a driver for Anomaly readings precisely because, "with no intelligence to corrupt, the hope is we will get clean, if not confusing, readings" — an acknowledgment that any live AI in the data stream is at unacceptable risk[^15]. By Field Observation 22716.2, UESC captain Orion is granting [[Cerberus]] limited access to collated reports only — not raw Anomaly data — precisely to keep the AI from direct exposure[^16].
+A Colony Era field specialist records that the team moved Darius into a sealed logic capture. They could then use the vacated core to process readings, hoping for cleaner results without risking Darius[^15]. In the Present Day, a UESC scientist says the team had limited [[Cerberus]] to collated reports to keep raw anomalous outputs away from his systems. Orion’s security reviews would require Cerberus to see more of their data[^16].
 
 ### Time dilation effects
 
@@ -156,15 +163,17 @@ A civilian speaker at the Outpost additionally frames the Anomaly as a territori
 
 ## Cross-references
 
-[[Darius]] · [[Rhea Suite]] · [[New Cascadia and the Anomaly]] · [[Skrac]] · [[New Cascadia]] · [[Cerberus]] · [[Novel Contagion]] · [[Bastion]] · [[Valentin Cole]] · [[Arjun Dasari]] · [[NuCaloric]] · [[Clarissa Song]] · [[Anomalous Reverb]]
+[[Darius]] · [[Rhea Suite]] · [[New Cascadia and the Anomaly]] · [[Skrac]] · [[New Cascadia]] · [[Cerberus]] · [[Novel Contagion]] · [[Bastion]] · [[Valentin Cole]] · [[Arjun Dasari]] · [[NuCaloric]] · [[Clarissa Song]] · [[Leela/Marathon 2026/threats/Anomalous Reverb Overview|Anomalous Reverb]]
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arachne]], [[Arjun Dasari]], [[Arthur]], [[Bastion]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Davic Reed]], [[Dire Marsh]], [[Felini]], [[Gabriel]], [[Icarus (colony AI)]], [[Jasper]], [[Joy]], [[Lilith]], [[Luca Caruso]], [[MIDA]], [[Marathon 2026]], [[Marathon 2026 — Seasons and the Sentinel]], [[Mari Hassan]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Nona]], [[Novel Contagion]], [[NuCaloric]], [[Rampancy]], [[Rhea Suite]], [[Runners]], [[Sekiguchi Genetics]], [[Skrac]], [[Solemn Vigil]], [[Subject01]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[Traxus]], [[UESC Marathon]], [[Valentin Cole]], [[Vulcan]]
-<!-- BACKLINKS:END -->
+- [[Brane/Threads/New Cascadia and the Anomaly|New Cascadia and the Anomaly]] — Put the research reports in the context of the colony’s history.
+- [[Brane/Characters/Darius|Darius]] — Read the agricultural AI’s logs alongside the scientists’ account.
+- [[Brane/Characters/Cerberus|Cerberus]] — See why a later research team limited an AI’s access to its raw readings.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -184,10 +193,16 @@ A civilian speaker at the Outpost additionally frames the Anomaly as a territori
 - [[Mirror/codex/world/threats/unknown-origin|threats · unknown-origin]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Arjun Dasari]], [[Arthur]], [[Bastion]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[Concepts]], [[CyberAcme]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Felini]], [[Gabriel]], [[Icarus (colony AI)]], [[Jasper]], [[Joy]], [[Lilith]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[MIDA]], [[Marathon 2026]], [[Marathon 2026 — Seasons and the Sentinel]], [[Mari Hassan]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Nona]], [[Novel Contagion]], [[NuCaloric]], [[Rampancy]], [[Rhea Suite]], [[Brane/Factions/Runners|Runners]], [[Sekiguchi Genetics]], [[Skrac]], [[Solemn Vigil]], [[Subject01]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[Traxus]], [[UESC Marathon]], [[Valentin Cole]], [[Vulcan]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/dire-marsh/Dire Marsh Overview|Dire Marsh Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/orientation#h.2wx2cy1nz8cy)
-[^2]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[346.2-]|Field Observation \[346.2\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
+[^2]: [Field Observation \[346.2\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B346.2-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
 [^3]: [[Leela/Marathon 2026/dire-marsh/Night Patrol Notes|Night Patrol Notes]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.wlhwf0gmlb8w)
 [^4]: [[Leela/Marathon 2026/faction-traxus/UESC Report- Anomaly|UESC Report: Anomaly]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.ykjtkx2y5n8l)
 [^5]: [[Leela/Marathon 2026/dire-marsh-night/Classified- Colony Anomaly Research (6wmj8s)|Classified: Colony Anomaly Research]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.6wmj8sgggsrs)
@@ -197,11 +212,11 @@ A civilian speaker at the Outpost additionally frames the Anomaly as a territori
 [^9]: [[Leela/Marathon 2026/faction-traxus/Council Meeting Recording|Council Meeting Recording]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.75b54r3goyl9)
 [^10]: [[Leela/Marathon 2026/faction-nucaloric/Maintenance Logs- Darius|Maintenance Logs: Darius]] · [src ↗](https://marathon.karnemir.com/codex/factions/nucaloric/contracts#h.avu26s73trbs)
 [^11]: [[Leela/Marathon 2026/faction-traxus/Anomaly Incident Reports|Anomaly Incident Reports]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.dfyiaydai6aj)
-[^12]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[371.6-]|Field Observation \[371.6\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
+[^12]: [Field Observation \[371.6\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B371.6-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
 [^13]: [[Leela/Marathon 2026/faction-traxus/UESC Report- Combat Protocol|UESC Report: Combat Protocol]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.760jqqm5k360)
 [^14]: [[Leela/Marathon 2026/faction-mida/Burn-Reveal|Burn/Reveal]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/limited-contracts#h.vs2cpmsy57ox)
 [^15]: [[Leela/Marathon 2026/dire-marsh-night/Classified- Colony Anomaly Research (xqolsx)|Classified: Colony Anomaly Research]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.xqolsxndepmg)
-[^16]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[22716.2-]|Field Observation \[22716.2\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg)
+[^16]: [Field Observation \[22716.2\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B22716.2-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg)
 [^17]: [[Leela/Marathon 2026/faction-traxus/Anomaly Taskforce Extension Request|Anomaly Taskforce Extension Request]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.fghjmd3jaecw)
 [^18]: [[Leela/Marathon 2026/faction-traxus/Anomaly Recording|Anomaly Recording]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.29sdbyj9tfgu)
 [^19]: [[Leela/Marathon 2026/dire-marsh-night/Recording 1|Recording 1]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ubcdwmotjv6)
@@ -218,8 +233,9 @@ A civilian speaker at the Outpost additionally frames the Anomaly as a territori
 [^30]: [[Leela/Marathon 2026/threats/Anomalous Reverb Overview|Anomalous Reverb Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/threats/unknown-origin#h.i4db2qg6cgnv)
 [^31]: [[Leela/Marathon 2026/dire-marsh-night/Classified- Colony Anomaly Research (ou0l6m)|Classified: Colony Anomaly Research]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ou0l6m2cvbr3)
 [^32]: [[Leela/Marathon 2026/faction-traxus/UESC Comms- Anomaly|UESC Comms: Anomaly]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.vd0him8xydp6)
-[^33]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[379.4-]|Field Observation \[379.4\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.6pw5kkufcqtq)
+[^33]: [Field Observation \[379.4\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B379.4-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.6pw5kkufcqtq)
 [^34]: [[Leela/Marathon 2026/dire-marsh-night/Complex Overview|Complex Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/exploration#h.c9ujyc3x469p)
+[^35]: [[Leela/Marathon 2026/dire-marsh/Database Query|Database Query]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.rreia214sjs0)
 [^36]: [[Leela/Marathon 2026/outpost/PSA- Unauthorized|PSA: Unauthorized]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.dmii7sxwej5h)
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

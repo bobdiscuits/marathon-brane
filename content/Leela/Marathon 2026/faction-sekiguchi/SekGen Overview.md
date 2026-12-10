@@ -52,5 +52,5 @@ SEKGEN has a practical monopoly on the SHELL market, from neural synchronization
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Sekiguchi Genetics]] · [[WEAVEworms]]
+[[Nona]] · [[Brane/Factions/Runners|Runners]] · [[Sekiguchi Genetics]] · [[WEAVEworms]]
 <!-- CITEDBY:END -->

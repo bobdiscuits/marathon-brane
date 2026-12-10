@@ -116,5 +116,5 @@ DURANDAL
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Runners]]
+[[Durandal]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

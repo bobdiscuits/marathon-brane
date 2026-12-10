@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, nucaloric, m2026, brane-hub]
 source-count: 3
-mentioned-by: 3
+mentioned-by: 1
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Gus Moraine
+
+<!-- COLDOPEN:START -->
+> [!tip] A cheeseburger from the distant past
+> Gus Moraine, founder of NuCaloric, recorded a farewell for colonists he would never meet on Tau Ceti.[^1][^2] He had a gift waiting in their welcome packages, a drinkable cheeseburger.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Founder of **NuCaloric Agricultural**, responsible for centering public philanthropy as a pillar of NuCaloric's corporate strategy; author of a farewell broadcast to the UESC Marathon colonists, delivered upon New Cascadia's official founding.
 
@@ -50,13 +57,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[NuCaloric]] · [[UESC Marathon]] · [[New Cascadia]] · [[NuCaloric 187]] · [[A Watershed Famine]]
+[[NuCaloric]] · [[UESC Marathon]] · [[New Cascadia]] · NuCaloric 187 · [[A Watershed Famine]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[NuCaloric]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/NuCaloric|NuCaloric]] — Follow the company behind the gift from famine relief to the expedition.
+- [[Brane/Characters/Tobias Luttero|Tobias Luttero]] — See what the company hoped a scientist could add to the colony’s diet.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -66,6 +74,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[NuCaloric]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

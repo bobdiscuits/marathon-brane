@@ -11,13 +11,20 @@ canon-status: canon
 confidence: low
 tags: [faction, species, trilogy, m2, jjaro, nakh]
 source-count: 3
-mentioned-by: 5
+mentioned-by: 3
 appears-in: [m2]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # Nakh
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> The Nakh appear in a warning about what happens when an enslaved people fight the Pfhor empire. Durandal recounts their revolt and points to clouds of gas and dust where their stars once shone.[^2] A separate military record remembers the same war through the honors earned by a Pfhor battle group.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The last extant client race of the [[Jjaro]] — a species annihilated by the [[Pfhor]] via the [[Trih Xeem]] approximately six thousand years before 2811, in response to a revolt against their enslavers.
 
@@ -25,7 +32,7 @@ members: []
 
 ## What the source establishes — canon
 
-**The Nakh were the last extant Jjaro client race.** The terminal states that the S'pht'Kr victory over the Pfhor is "the worst defeat [the Pfhor] suffered since the Nakh, the last extant client race of the Jjaro, rebelled six thousand years ago."[^2] Two facts are packed into this clause: the Jjaro had client races (plural), and the Nakh were the last still in existence at the time of the revolt — implying all prior Jjaro client races had already ceased to exist.
+**The Nakh were the last extant Jjaro client race.** The terminal compares the Pfhor defeat to an earlier revolt: "The slavers have not suffered a defeat like the one we handed them today since the Nakh, the last extant client race of the Jjaro, rebelled six thousand years ago."[^2] Two facts are packed into this clause: the Jjaro had client races (plural), and the Nakh were the last still in existence at the time of the revolt — implying all prior Jjaro client races had already ceased to exist.
 
 **The Nakh rebelled approximately six thousand years before 2811.** The terminal is dated 05.10.2337 in the game's internal chronology but the narrative present for this event is the fall of Lh'owon in 2811. The revolt is placed ~6,000 years before that event.[^2]
 
@@ -64,25 +71,33 @@ members: []
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Jjaro]], [[Pfhor]], [[Trih Xeem]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
 
+- [[Mirror/archive/marathon-2/durandal/for-carnage-apply-within|durandal · for-carnage-apply-within]]
 - [[Mirror/archive/marathon-2/introduction|marathon-2 · introduction]]
 - [[Mirror/archive/marathon-2/sphtkr/all-roads-lead-to-sol|sphtkr · all-roads-lead-to-sol]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Concepts/Trih Xeem|Trih Xeem]] — Read how the weapon can force a star into an early nova.
+- [[Brane/Factions/Pfhor|Pfhor]] — Follow the empire that commemorated the Nakh war and later threatened another occupied world.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Factions]], [[Jjaro]], [[Pfhor]], [[Trih Xeem]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [The Adventure Continues...](https://marathon.karnemir.com/archive/marathon-2/introduction#h.abe9p6foql1u) — Marathon 2 introduction chapter
-[^2]: [All Roads Lead to Sol](https://marathon.karnemir.com/archive/marathon-2/sphtkr/all-roads-lead-to-sol#h.7o7tp1oqpbig) — Marathon 2, tranced.Finale<0-05>
-[^3]: [[Jjaro]] — For Carnage Apply Within (traxIV<40c>), cited in the Jjaro hub
+[^1]: [The Adventure Continues...](https://marathon.karnemir.com/archive/marathon-2/introduction#h.abe9p6foql1u) — Marathon 2 introduction chapter · [[Leela/Marathon 2 - Durandal/introduction/The Adventure Continues...|local copy]]
+[^2]: [All Roads Lead to Sol](https://marathon.karnemir.com/archive/marathon-2/sphtkr/all-roads-lead-to-sol#h.7o7tp1oqpbig) — Marathon 2, tranced.Finale<0-05> · [[Leela/Marathon 2 - Durandal/all-roads-lead-to-sol/tranced.Finale-0-05-|local copy]]
+[^3]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/traxIV-40c-40c- 48c-48c-|traxIV<40c<40c> 48c<48c>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.fu34bojncrux)
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

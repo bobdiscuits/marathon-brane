@@ -104,5 +104,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Cerberus]] · [[Runners]] · [[Subject01]] · [[Tau Ceti IV]]
+[[Cerberus]] · [[Brane/Factions/Runners|Runners]] · [[Subject01]] · [[Tau Ceti IV]]
 <!-- CITEDBY:END -->

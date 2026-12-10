@@ -107,5 +107,5 @@ Twenty years later, the United Interplanetary League set up rules for the approp
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Bernhard Strauss]] · [[Durandal]] · [[The Marathon Incident]] · [[Tycho]]
+[[Bernhard Strauss]] · [[Durandal]] · [[Security Officer]] · [[The Marathon Incident]] · [[Tycho]]
 <!-- CITEDBY:END -->

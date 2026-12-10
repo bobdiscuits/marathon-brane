@@ -66,5 +66,5 @@ COMMON SHELL SERIES: The ICON personality series is 100% aftermarket neural supp
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Sekiguchi Genetics]]
+[[Brane/Factions/Runners|Runners]] · [[Sekiguchi Genetics]]
 <!-- CITEDBY:END -->

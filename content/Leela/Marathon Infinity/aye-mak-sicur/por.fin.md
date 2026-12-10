@@ -51,5 +51,5 @@ Next
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[K'lia]] · [[Pfhor]] · [[S'pht]] · [[S'pht'Kr]] · [[The Eternal Cycle]]
+[[Durandal]] · [[K'lia]] · [[Marathon Infinity]] · [[Pfhor]] · [[S'pht]] · [[S'pht'Kr]] · [[The Eternal Cycle]]
 <!-- CITEDBY:END -->

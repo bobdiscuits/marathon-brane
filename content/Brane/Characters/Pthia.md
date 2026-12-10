@@ -11,12 +11,19 @@ canon-status: canon
 confidence: working
 tags: [character, trilogy, m2, m2026, spht, myth]
 source-count: 7
-mentioned-by: 8
+mentioned-by: 6
 appears-in: [m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Pthia
+
+<!-- COLDOPEN:START -->
+> [!tip] A loss remembered on Lh’owon
+> A translated account from the S’pht people says Pthia and Yrro fled an enemy and settled on their world, Lh’owon.[^1] When that enemy caught up with them, Pthia died. In grief, Yrro flung the enemy into Lh’owon’s sun.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A figure of the S'pht creation myth — companion of [[Yrro]], co-settler of [[Lh'owon]], and the one whose death at the hands of the [[W'rkncacnter]] broke the age of paradise and drove Yrro to imprison them in Lh'owon's sun; mourned by the S'pht across millennia as origin of their suffering and purpose.
 
@@ -69,11 +76,12 @@ Pthia and Yrro are thus jointly the figures under whose direction the S'pht terr
 
 [[Yrro]] · [[W'rkncacnter]] · [[Lh'owon]] · [[S'pht]] · [[S'pht'Kr]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Jjaro]], [[K'lia]], [[Lh'owon]], [[The Lh'owon Campaign]], [[W'rkncacnter]], [[Yrro]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Yrro|Yrro]] — Read the rest of the account from the surviving figure’s side.
+- [[Brane/Concepts/W'rkncacnter|W'rkncacnter]] — Trace the name the S’pht give the enemy in their account.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -84,6 +92,12 @@ Pthia and Yrro are thus jointly the figures under whose direction the S'pht terr
 - [[Mirror/archive/marathon-infinity/envy/aye-mak-sicur|envy · aye-mak-sicur]]
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[The Lh'owon Campaign]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

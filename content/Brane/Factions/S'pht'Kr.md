@@ -11,15 +11,22 @@ canon-status: canon
 confidence: strong
 tags: [faction, species, trilogy, m2, sphtkr, trilogy-bridge, brane-hub]
 source-count: 12
-mentioned-by: 21
+mentioned-by: 19
 appears-in: [m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # S'pht'Kr
 
-> The reclusive, lost fourteenth (numbered eleventh) clan of the S'pht — self-exiled from Lh'owon during the inter-clan wars, forgotten for over a thousand orbits aboard K'lia, and returned at [[Marathon (2026)|Marathon 2]]'s climax as the force that breaks the Pfhor at Lh'owon.
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> The S’pht’Kr are one of eleven clans of the S’pht, the people native to Lh’owon.[^1][^2] Their records say they left a war among the clans and settled on K’lia, one of the planet’s moons. When that moon left for the stars, the other clans lost touch with them.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> The reclusive, lost fourteenth (numbered eleventh) clan of the S'pht — self-exiled from Lh'owon during the inter-clan wars, forgotten for over a thousand orbits aboard K'lia, and returned at [[Marathon 2026|Marathon 2]]'s climax as the force that breaks the Pfhor at Lh'owon.
 
 ---
 
@@ -27,7 +34,7 @@ members: []
 
 **Enumeration and clan roster.** Before his disappearance, the Master called eleven Olders and named eleven sacred clans: S'pht'Lhar, S'pht'Hra, S'pht'Nma, S'pht'Kah, S'pht'Vir, S'pht'Yra, S'pht'Val, S'pht'Shr, S'pht'Mnr, S'pht'Yor, and S'pht'Kr — "the eleven numbers, and the eleven sacred clans."[^1] The Master's parting words: "Don't mistake your rank and number for superiority. The oldest child may learn from the youngest."[^1]
 
-**Departure from Lh'owon.** During a period of brutal inter-clan warfare on Lh'owon, S'pht'Kr — described as "reclusive and solitary" — abandoned the homeworld rather than continue fighting. The clan "went forth and up, stopping on K'lia the third sister of Lh'owon, to build a new home, free from their warring brothers."[^2] The specific trigger for their departure was the cycle of hatred between clans; the two clans explicitly named as then at war are S'pht'Mnr and S'pht'Lhar.[^2]
+**Departure from Lh'owon.** During a period of brutal inter-clan warfare on Lh'owon, S'pht'Kr — described as "reclusive and solitary" — abandoned the homeworld rather than continue fighting. The clan "went forth and up, stopping on K'lia the third sister of Lh'owon, to build a new home, free from their warring brothers."[^2] A separate passage in the same terminal names S'pht'Mnr and S'pht'Lhar in the marsh wars and associates their aftermath with K'lia’s later flight.[^2]
 
 **Forgetting and Yrro's dispersal.** For "a thousand and one orbits" after their departure, S'pht'Kr was "forgotten, a memory lost upon the battlefield smoke."[^2] The all-powerful [[Yrro]] then sent K'lia "out to the stars," ending whatever contact or proximity may have remained.[^2] The pack does not specify the date of departure or the orbit count in absolute terms.
 
@@ -94,12 +101,6 @@ members: []
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Durandal]], [[F'lickta]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Marathon Infinity]], [[Nakh]], [[Pfhor]], [[Pthia]], [[S'pht]], [[Tfear]], [[The Eternal Cycle]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[W'rkncacnter]], [[Yrro]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -117,13 +118,26 @@ members: []
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Locations/K'lia|K’lia]] — Follow the moon whose departure made the clan so difficult to find.
+- [[Brane/Threads/The Lh'owon Campaign|The Lh’owon Campaign]] — Read why finding this particular clan matters when Durandal arrives.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Durandal]], [[F'lickta]], [[Factions]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon 2 - Durandal]], [[Marathon Infinity]], [[Nakh]], [[Pfhor]], [[Pthia]], [[S'pht]], [[Tfear]], [[The Eternal Cycle]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2 - Durandal/bobs-big-date/antiquus-304.92.38.82-|antiquus<304.92.38.82>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/bobs-big-date#h.jbepa3cbryxp)
 [^2]: [[Leela/Marathon 2 - Durandal/eat-it-vid-boi/-Mnr --@1cz- 9cm2-|<Mnr \*@1cz: 9cm2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/eat-it-vid-boi#h.2nd9fvxl0ays)
 [^3]: [[Leela/Marathon 2 - Durandal/six-thousand-feet-under/Mnr-e-29.94.91d.39-|Mnr-e<29.94.91d.39>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/six-thousand-feet-under#h.pxu53nvqdld8)
 [^4]: [[Leela/Marathon 2 - Durandal/charon-doesnt-make-change/DCI3-19F.C3|DCI3/19F.C3]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/lhowon/charon-doesnt-make-change#h.httzp8j8pnen)
-[^5]: [[Leela/Marathon 2 - Durandal/requiem-for-a-cyborg/ands of (0)!the empir--(f~F-`fx--$C|ands of (0)!the empir%&(f~F\`fx\\$C]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/simalacrums/requiem-for-a-cyborg#h.19793f2u86zt)
+[^5]: [``ands of (0)!the empir%&(f~F`fx\$C``](../../Leela/Marathon%202%20-%20Durandal/requiem-for-a-cyborg/ands%20of%20%280%29!the%20empir--%28f~F-%60fx--$C.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/simalacrums/requiem-for-a-cyborg#h.19793f2u86zt)
 [^6]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/vestrum.excrucibo-1-|vestrum.excrucibo<1>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.mno1s2ni38vx)
 [^7]: [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/dciel1cb1|dciel1cb1]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2)
 [^8]: [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/wgrnc.q23|wgrnc.q23]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9)

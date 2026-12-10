@@ -72,5 +72,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Captain Orion]] · [[Hermes Suite]] · [[New Cascadia]] · [[Rhea Suite]] · [[Runners]] · [[Tau Ceti IV]] · [[UESC Marathon]]
+[[Captain Orion]] · [[Hermes Suite]] · [[Marathon 2026]] · [[New Cascadia]] · [[Rhea Suite]] · [[Brane/Factions/Runners|Runners]] · [[Tau Ceti IV]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

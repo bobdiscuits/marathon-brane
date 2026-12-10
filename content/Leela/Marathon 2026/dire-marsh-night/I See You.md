@@ -68,5 +68,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Traxus]]
+[[Brane/Factions/Runners|Runners]] · [[Traxus]]
 <!-- CITEDBY:END -->

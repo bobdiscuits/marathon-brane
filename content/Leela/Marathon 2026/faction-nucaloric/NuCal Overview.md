@@ -52,5 +52,5 @@ NUCALORIC signed a contract with the UESC to supply civilian goods for the UESC 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Gus Moraine]] · [[NuCaloric]] · [[Runners]] · [[UESC Marathon]]
+[[Gus Moraine]] · [[NuCaloric]] · [[Brane/Factions/Runners|Runners]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

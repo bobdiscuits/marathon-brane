@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, scientist, ai, rampancy, trilogy, m2026, brane-hub]
 source-count: 30
-mentioned-by: 16
+mentioned-by: 24
 appears-in: [m1, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Bernhard Strauss
+
+<!-- COLDOPEN:START -->
+> [!tip] The man who wrote the book on AI
+> Bernhard Strauss appears on the Marathon’s roster as chief science officer.[^3] He also published and recorded *On AI*, and his account of the anger phase of AI instability made its way into security documentation.[^10][^7] His own signature gives his first name as Bernhard, while the ship overview calls him Bernard.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The UESC Marathon's Chief Science Officer and Head of AI Management, architect of the Family Suite Protocol, private mentor to Durandal, and the figure Tycho names as the source of Durandal's rampancy backstory; identified as the Marathon's **first science director** across the trilogy and M2026.
 
@@ -31,7 +38,7 @@ last-updated: 2026-07-05
 **The Strauss Archology.** Three Project Goliath UESC memoranda (2795) list their origin address as "Strauss Archology, n.y. a0044-uta-001, United States of America, Earth"[^17][^18][^19] — an archology named after Strauss that exists ~four centuries after the Marathon's launch.
 
 
-**Rampancy theory and the three stages.** *On AI* is the source the AISDP security documentation draws on: the Stage 2 entry names Bernard Strauss as the one who labelled the Stage 2 condition a **"simmering rage."**[^7] The Family Suite section of *On AI* explains that the Family Suite Protocol was conceived in the aftermath of Traxus-IV; Strauss presents it as requiring three interlinked AIs for two-on-one risk analysis, and argues that no single intelligence can subvert its programming to reach rampancy thresholds under the suite.[^13] The Stage 2 security document restates this but notes every simulation of Stage 2 "suggest irreparable damage to all connected intelligences when Stage 2 reaches beyond its earliest states."[^7]
+**Rampancy theory and the three stages.** *On AI* is the source the AISDP security documentation draws on: the Stage 2 entry names Bernard Strauss as the one who labelled the Stage 2 condition a **"simmering rage."**[^7] The Family Suite section of *On AI* explains that the Family Suite Protocol was conceived in the aftermath of Traxus-IV; Strauss presents it as requiring three interlinked AIs for two-on-one risk analysis, and argues that no single intelligence can subvert its programming to reach rampancy thresholds under the suite.[^13] The Stage 2 security brief gives a narrower assessment. Family Suite protocols help combat the first two stages, yet simulations predict irreparable damage across a suite once Stage 2 progresses.[^7]
 
 **Private work with Durandal.** Strauss's journal entries, filed under the Bernard Strauss Journals codex category (Cryo Archive), reveal that his relationship with Durandal was strictly his own and concealed from Sci-Comm colleagues.[^21][^22] Key established facts:
 
@@ -115,13 +122,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Durandal]] · [[Tycho]] · [[Leela]] · [[Rampancy]] · [[Family Suite Protocol]] · [[UESC Marathon]] · [[Mari Hassan]] · [[Joy (AI)]] · [[New Cascadia]] · [[Mjolnir Mark IV]] · [[Traxus-IV]] · [[Bernard Strauss Journals]]
+[[Durandal]] · [[Tycho]] · [[Leela]] · [[Rampancy]] · Family Suite Protocol · [[UESC Marathon]] · [[Mari Hassan]] · [[Joy|Joy (AI)]] · [[New Cascadia]] · [[Mjolnir Mark IV]] · [[Traxus IV|Traxus-IV]] · Bernard Strauss Journals
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Davic Reed]], [[Durandal]], [[Hermes Suite]], [[IDEA (AI)]], [[Joy]], [[Lilith]], [[Luca Caruso]], [[Mari Hassan]], [[Mjolnir Mark IV]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[Security Officer]], [[Sekiguchi Genetics]], [[Tau Ceti IV]], [[The Marathon Incident]], [[Traxus]], [[Traxus IV]], [[Tycho]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Rampancy|Rampancy]] — Follow Strauss’s terminology into the records that use it to diagnose an AI.
+- [[Brane/Characters/Durandal|Durandal]] — Compare Strauss’s theories with the fragmented testimony about an AI he tried to control.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -137,6 +145,12 @@ last-updated: 2026-07-05
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Characters]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Durandal]], [[Hermes Suite]], [[IDEA (AI)]], [[Joy]], [[Lilith]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[Mari Hassan]], [[Mjolnir Mark IV]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[Sekiguchi Genetics]], [[Tau Ceti IV]], [[The Marathon Incident]], [[Traxus]], [[Traxus IV]], [[Tycho]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

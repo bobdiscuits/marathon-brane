@@ -58,5 +58,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[New Cascadia]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[New Cascadia]]
 <!-- CITEDBY:END -->

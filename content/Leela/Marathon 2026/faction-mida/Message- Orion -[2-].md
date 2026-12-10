@@ -50,5 +50,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-*not yet cited by any hub*
+[[Captain Orion]] · [[MIDA]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

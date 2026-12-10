@@ -84,5 +84,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[IDEA (AI)]]
+[[Durandal]] · [[Hermes Suite]] · [[IDEA (AI)]] · [[Tycho]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

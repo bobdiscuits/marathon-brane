@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, biosynth, creature, m2026, dire-marsh, sekiguchi]
 source-count: 4
-mentioned-by: 4
+mentioned-by: 0
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Felini
+
+<!-- COLDOPEN:START -->
+> [!tip] Designing a pet for a voyage
+> The people planning the Marathon voyage wanted the colonists to have cats. The design brief for the Felini asked for a manufactured companion that could recognize someone it had met years earlier.[^1] What happened when technicians tried to make one on Tau Ceti?[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A class-D biosynthetic companion-pet prototype commissioned by the UESC for the Marathon colony voyage — engineered by Sekiguchi Genetics in collaboration with UESC scientist Dr. Dylan Roberts to serve as morale-sustaining companions for colonists — and documented in the Colony Era exhibiting severe behavioral failures and anomalous capabilities well beyond their design constraints.
 
@@ -84,18 +91,25 @@ last-updated: 2026-07-05
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-_No inbound links yet._
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
 
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Factions/Sekiguchi Genetics|Sekiguchi Genetics]] — Meet the company that wrote the pet’s original specifications.
+- [[Brane/Locations/New Cascadia|New Cascadia]] — See what the settlers hoped to recreate from life on Earth.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

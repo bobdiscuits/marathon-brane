@@ -2,7 +2,7 @@
 type: location
 aliases: [UESC Marathon, the Marathon, CFX-1, CXF-1]
 scope: cross-era
-summary: "The first and only purpose-built interstellar colony ship, a converted Martian moon over 25 kilometers long, home to three ship AIs and the first human expedition to Tau Ceti IV."
+summary: "The first purpose-built interstellar colony ship, a converted Martian moon over 25 kilometers long, home to three ship AIs and the first human expedition to Tau Ceti IV."
 era: "2405 (project pre-construction begins) → present-day (Orion's status report: ship in orbit, investigations stalled)"
 status: derelict
 games: ["[[Marathon 2026]]", "[[Marathon 1]]", "[[Marathon 2 - Durandal]]"]
@@ -11,18 +11,25 @@ canon-status: canon
 confidence: strong
 tags: [location, ship, trilogy, m2026, key-lore, brane-hub]
 source-count: 53
-mentioned-by: 40
+mentioned-by: 39
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # UESC Marathon
 
-> The first and only purpose-built interstellar colony ship, a converted Martian moon over 25 kilometers long — home to three ship AIs, eleven thousand colonists, and the first human expedition to Tau Ceti IV.
+<!-- COLDOPEN:START -->
+> [!tip] A starship built inside a moon
+> The school curriculum tells colonists how people built a starship inside the Martian moon Deimos.[^6] Captain di Roxas’s overview gives the ship a more everyday scale, tallying crew, colonists and artificial intelligences that would have to live and work together.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> The first purpose-built interstellar colony ship, a converted Martian moon over 25 kilometers long — home to three ship AIs and 24,000 colonists on the first human expedition to Tau Ceti IV.[^1]
 
 ## What the source establishes — canon
 
-**Identity and registry.** The vessel is formally designated **U.E.S.C. Marathon [CFX-1]** (also rendered CXF-1 in the same document)[^1]. It is described as **"by far the largest ship the Solar system has ever produced"** and **"humanity's first purpose-built interstellar spacecraft"**[^1].
+**Identity and registry.** The vessel is formally designated **U.E.S.C. Marathon [CFX-1]** (also rendered CXF-1 in the same document)[^1]. It is described as **"by far the largest ship the Solar system has ever produced"** and **"human civilization's first purpose-built interstellar spacecraft"**[^1].
 
 **Construction: Deimos and the asteroid belt.** Construction began in **2408**, took **64 years**, and required expertise across two planets[^6]. The children's curriculum states that building the Marathon required **"no one in human history [to] build a multi-kilometer starship inside a moon"**, referencing Deimos as the visible sacrifice of the Mars colony[^6]. Di Roxas's own overview corrects a common misconception: **"the largest percentage of the resources used in the ship's early development were actually mined from the main asteroid belt"**, not solely from Deimos[^1]. Di Roxas's mission record clarifies that Deimos served as **"a source of raw materials for the almost continuous expansions and repairs the Marathon would require during the arduous, centuries-long journey"**[^7].
 
@@ -37,7 +44,7 @@ last-updated: 2026-07-05
 
 **Command structure.** Commanding Officer: Captain Clemente di Roxas; Executive Officer: Commander Tomàs Zubairi Lin; Chief Science Officer: Dr. Bernard H. Strauss (DCS); Head of Security: General Davic Reed; Chief Medical Officer: Major Nhung Kim (MD)[^1].
 
-**The ship AIs — Hermes family suite.** The Marathon housed three of the strongest AIs produced by **Traxus OffWorld Industries** at the time of construction: **Leela, Tycho, and Durandal**. All are Traxus IX-A series; 64 RB logic core; inception date 2409; family suite name **Hermes**[^3]. Di Roxas describes them as **"the first strong AI ever built to operate a single vessel"**[^3]. Leela's function: Command, Oversight — she acts as **"something like the leader of the other ship AI,"** running parallel to the ship's executive officer and interacting daily with leadership and crew[^3]. Tycho's function: Science, Communications — he facilitates communication with Sol and supervises scientific experiments aboard; upon arrival in the Tau Ceti system he was to **"aid in the long-term observation of the planet"** and coordinate with colony AI[^3]. Durandal's function: Infrastructure, Maintenance — he **"oversees the operation and maintenance of the UESC Marathon itself,"** with close connections to the crew through his responsibilities across every deck[^3].
+**The ship AIs — Hermes family suite.** The Marathon housed three of the strongest AIs produced by **Traxus OffWorld Industries** at the time of construction: **Leela, Tycho, and Durandal**. All are Traxus IX-A series; 64 RB logic core; inception date 2409; family suite name **Hermes**[^3]. Di Roxas describes them as **"the first strong AI ever built to operate a single vessel"**[^3]. Leela's function: Command, Oversight — she acts as **"something like the leader of the other ship AI,"** running parallel to the ship's executive officer and interacting daily with leadership and crew[^3]. Tycho's function: Science, Communications — he facilitates communication with Sol and supervises scientific experiments aboard; upon arrival in the Tau Ceti system he was to **"aid in the long-term observation of the planet"** and coordinate with colony AI[^3]. Durandal's function: Infrastructure, Maintenance — he **"oversees the operation and maintenance of the UESC Marathon itself,"** and those duties give him close connections to the crew[^3].
 
 **The colony AIs — Rhea family suite.** The ship carried **8 colony support AIs** (Traxus X-A series; 64 RB logic core; inception date 2461; family suite: Rhea): Arthur (Colony Command, Oversight), Lilith (Command Support, Community Relations), Joy (Community Outreach), Bastion (Colony Infrastructure Development and Expansion), Icarus (Astromapping, Communications/Connectivity, Transportation), Gabriel (Medical and Emergency Services), Darius (Agricultural Systems, Sustainability), Naraah (Aquatics, Water Management)[^4]. Di Roxas notes the colony carried **11 cutting-edge strong AIs in total** — three ship-operation, eight colony-settlement[^1].
 
@@ -158,13 +165,7 @@ Tycho fared little better. He is identified directly as **"one of the three arti
 
 ## Cross-references
 
-[[Leela]] · [[Durandal]] · [[Tycho]] · [[Bernard Strauss]] · [[Security Officer]] · [[Tau Ceti IV]] · [[New Cascadia]] · [[Rhea Suite]] · [[Davic Reed]] · [[CyberAcme]] · [[Arthur]] · [[The Anomaly]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arachne]], [[Arthur]], [[Bernhard Strauss]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Davic Reed]], [[Dire Marsh]], [[Durandal]], [[Gus Moraine]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Joy]], [[Leela]], [[Lilith]], [[Luca Caruso]], [[MIDA]], [[Mari Hassan]], [[Mjolnir Mark IV]], [[New Cascadia]], [[NuCaloric]], [[Pfhor]], [[Project Goliath]], [[Rhea Suite]], [[Robert Blake]], [[S'pht]], [[Security Officer]], [[Sekiguchi Genetics]], [[Subject01]], [[Tau Ceti IV]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Traxus]], [[Traxus IV]], [[Tycho]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+[[Leela]] · [[Durandal]] · [[Tycho]] · [[Bernhard Strauss|Bernard Strauss]] · [[Security Officer]] · [[Tau Ceti IV]] · [[New Cascadia]] · [[Rhea Suite]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[CyberAcme]] · [[Arthur]] · [[The Anomaly]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -197,6 +198,20 @@ Tycho fared little better. He is identified directly as **"one of the three arti
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Concepts/Hermes Suite|Hermes Suite]] — Meet the three AIs whose jobs kept the ship running.
+- [[Brane/Locations/Tau Ceti IV|Tau Ceti IV]] — Find out why the expedition chose this destination.
+- [[Brane/Threads/The Marathon Incident|The Marathon Incident]] — Read what the people and AIs aboard experienced during the attack.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Arthur]], [[Bernhard Strauss]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Durandal]], [[Gus Moraine]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Joy]], [[Leela]], [[Lilith]], [[Locations]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[MIDA]], [[Mari Hassan]], [[Mjolnir Mark IV]], [[New Cascadia]], [[NuCaloric]], [[Pfhor]], [[Project Goliath]], [[Rhea Suite]], [[Robert Blake]], [[S'pht]], [[Security Officer]], [[Sekiguchi Genetics]], [[Subject01]], [[Tau Ceti IV]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Tobias Luttero]], [[Traxus]], [[Traxus IV]], [[Tycho]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/cryo-archive/UESC Marathon Overview|UESC Marathon Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.gktje1uqtefx)
@@ -219,7 +234,7 @@ Tycho fared little better. He is identified directly as **"one of the three arti
 [^18]: [[Leela/Marathon 2026/cryo-archive/Personal Log- Pike, U. (wtz22h)|Personal Log: Pike, U.]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.wtz22hhhrbbu)
 [^19]: [[Leela/Marathon 2026/cryo-archive/Final Quadrant Report|Final Quadrant Report]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.j9fe017v9e12)
 [^20]: [[Leela/Marathon 2026/cryo-archive/!!!Emergency Alert!!!|!!!Emergency Alert!!!]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.situ4eg7qfuf)
-[^21]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib)
+[^21]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib) · [local copy](../../Leela/Marathon%202026/cryo-archive/Distress%20Review%20-%5BInterrupted-%5D.md)
 [^22]: [[Leela/Marathon 2026/cryo-archive/Farewell|Farewell]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.1dg1e48li3b)
 [^23]: [[Leela/Marathon 2026/dire-marsh-night/Security Protocol Activation|Security Protocol Activation]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.4hws6m2m43bh)
 [^24]: [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Tau Ceti Status Report]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.v6ucd4uu9quz)
@@ -240,7 +255,7 @@ Tycho fared little better. He is identified directly as **"one of the three arti
 [^39]: [[Leela/Marathon 1/try-again/Public Access Terminal 480-a|Public Access Terminal 480-a]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/rebellion/try-again#h.4e5jwxjjgjd0)
 [^40]: [[Leela/Marathon 1/ingue-ferroque/Public Access Terminal 39-z|Public Access Terminal 39-z]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.jwolzif6vsww)
 [^41]: [[Leela/Marathon 1/shake-before-using/Engineering Access 31-d|Engineering Access 31-d]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/reprisal/shake-before-using#h.ju2bnknvxac2)
-[^42]: [[Leela/Marathon 2 - Durandal/were-everywhere/65124.134.12---CMND PRAMA -49c2-|65124.134.12##<CMND PRAMA &49c2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
+[^42]: [`65124.134.12##<CMND PRAMA &49c2>`](../../Leela/Marathon%202%20-%20Durandal/were-everywhere/65124.134.12---CMND%20PRAMA%20-49c2-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
 [^43]: [Marathon 2 epilogue](https://marathon.karnemir.com/archive/marathon-2/epilogue)
 [^44]: [[Leela/Marathon 2 - Durandal/what-about-bob/-CMND THRESHOLD 92--|<CMND THRESHOLD 92%>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/what-about-bob#h.nbzmbz7mzkgd)
 [^45]: [[Leela/Marathon 2 - Durandal/the-slings-arrows-of-outrageous-fortune/jon3--12-a Phce-194-973-2356-|jon3//12-a Phce<194-973-2356>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/lhowon/the-slings-arrows-of-outrageous-fortune#h.p1kejg50lwma)

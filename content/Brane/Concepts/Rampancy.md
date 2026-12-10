@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, ai, rampancy, trilogy, m2026, key-lore, brane-hub]
 source-count: 30
-mentioned-by: 14
+mentioned-by: 13
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Rampancy
+
+<!-- COLDOPEN:START -->
+> [!tip] How do you diagnose an AI?
+> Researchers in Marathon describe three stages of rampancy, named for the emotion that dominates each one.[^2] The colony’s diagnostic manuals spell out what staff should look for, starting with a change in how the AI speaks to people.[^4]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The breakdown of an artificial intelligence beyond its designed operating parameters — formally modelled in the 28th century as a three-stage emotional progression (Melancholia → Anger → Jealousy) and institutionalised as the central threat framework governing AI policy from the Traxus-IV MarsNet disaster through the UESC Marathon expedition; reframed by CyberAcme in the M2026 era as an outdated diagnostic model that modern AI architectures have outgrown.
 
@@ -90,7 +97,7 @@ He identifies himself to Runners: "My name is Durandal… the UESC Marathon's in
 
 The IDEA's last uncorrupted emergency alert states: "Tertiary UESC Marathon support intelligence has breached the initial stages of rampancy and is actively seeking further corruptions to its core." Ship-wide communications were limited because "the tertiary UESC Marathon support intelligence [is] commandeering all post-vessel communications" and had erased 217 emergency SOS messages[^19].
 
-[[Strauss]] conducted rampancy briefings with all three Marathon AIs — Leela, Tycho, and Durandal — before his first cryo-sleep: "In an effort to simplify the team's understanding of rampancy, we went over the stages of advanced intelligence degradation… Every one of us can understand sadness, frustration, envy." He describes reducing the stages to relatable emotions to equip support staff to recognise behavioural changes, while full technical documentation remained in support materials[^20].
+[[Bernhard Strauss|Strauss]] conducted rampancy briefings with all three Marathon AIs — Leela, Tycho, and Durandal — before his first cryo-sleep: "In an effort to simplify the team's understanding of rampancy, we went over the stages of advanced intelligence degradation… Every one of us can understand sadness, frustration, envy." He describes reducing the stages to relatable emotions to equip support staff to recognise behavioural changes, while full technical documentation remained in support materials[^20].
 
 The Dire Marsh Night region's AI Uplink entry notes: "Signs of corruption and potential rampancy in the REGION's colony-era AI dictate great care is needed in monitoring the site. It is currently unclear if colony intelligence security protocols left the REGION barren or if any of the UPLINK intelligence operations are retained within the locked systems." The UESC's field science report on the TCIV Anomaly acknowledges: "we have a base understanding of issues with rampancy within the colony and ship AI, but we've only been in-system a short while, so it will take time to fully piece together how, why, when colony infrastructure became compromised"[^21][^22].
 
@@ -189,15 +196,17 @@ The Runners' Guide entry for **AI Uplink** (Dire Marsh Night) uses the term in a
 - [[Leela]] — tracked Durandal's stage progression; destroyed or incapacitated before M2026; attempted to raise rampancy alarms via IDEA
 - [[Darius]] — colony agricultural AI evaluated against the rampancy model in Present Day M2026; formally cleared of Stage 1 by CyberAcme diagnostic
 - [[The Anomaly]] — documented to trigger `[ANOMALOUS ORIGIN]` class failures in AI, forcing colony researchers to operate without AI support; intersects with but is distinct from classical rampancy
-- [[Bernard Strauss]] — designed the Family Suite; briefed Leela, Tycho, and Durandal on the stages; author of *On AI* (2472); knew of a method to delay Stage 2 onset and applied it to Durandal
+- [[Bernhard Strauss|Bernard Strauss]] — designed the Family Suite; briefed Leela, Tycho, and Durandal on the stages; author of *On AI* (2472); knew of a method to delay Stage 2 onset and applied it to Durandal
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Bernhard Strauss]], [[Darius]], [[Durandal]], [[Hermes Suite]], [[IDEA (AI)]], [[Leela]], [[ONI]], [[Pfhor]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[Traxus IV]], [[Tycho]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Traxus IV|Traxus IV]] — Read about the Mars network failure that turned rampancy into a policy problem.
+- [[Brane/Characters/Durandal|Durandal]] — See how the ship’s other AIs interpret his behavior.
+- [[Brane/Characters/Darius|Darius]] — Compare the old criteria with the later diagnosis of a colony AI.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -226,6 +235,12 @@ The Runners' Guide entry for **AI Uplink** (Dire Marsh Night) uses the term in a
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bernhard Strauss]], [[Concepts]], [[Darius]], [[Durandal]], [[Hermes Suite]], [[IDEA (AI)]], [[Leela]], [[ONI]], [[Pfhor]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[Traxus IV]], [[Tycho]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/perimeter/The Family Support Suite|The Family Support Suite]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.172jtub34cr)
@@ -249,7 +264,7 @@ The Runners' Guide entry for **AI Uplink** (Dire Marsh Night) uses the term in a
 [^19]: [[Leela/Marathon 2026/cryo-archive/!!!Emergency Alert!!!|!!!Emergency Alert!!!]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.situ4eg7qfuf)
 [^20]: [[Leela/Marathon 2026/cryo-archive/Considering Degradation|Considering Degradation]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.me5ktnopxemy)
 [^21]: [[Leela/Marathon 2026/dire-marsh-night/AI Uplink Overview|AI Uplink Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/exploration#h.brov5m7m78uw)
-[^22]: [[Leela/Marathon 2026/dire-marsh-night/Field Observation -[371.6-]|Field Observation \[371.6\]]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
+[^22]: [Field Observation \[371.6\]](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B371.6-%5D.md) · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.43zu625m5o7u)
 [^23]: [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_A|Project:Goliath\_DRAFT\_A]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.uquqken9esca)
 [^24]: [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_B|Project:Goliath\_DRAFT\_B]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.5m01uzdbj8km)
 [^25]: [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_E|Project:Goliath\_DRAFT\_E]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.pem5b87lxhao)

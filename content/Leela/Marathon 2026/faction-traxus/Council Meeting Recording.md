@@ -86,5 +86,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Luca Caruso]] · [[New Cascadia]] · [[Novel Contagion]] · [[The Anomaly]] · [[Valentin Cole]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[New Cascadia]] · [[Novel Contagion]] · [[The Anomaly]] · [[Valentin Cole]]
 <!-- CITEDBY:END -->

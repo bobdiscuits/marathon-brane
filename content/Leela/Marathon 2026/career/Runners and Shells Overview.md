@@ -90,5 +90,5 @@ REMARK: Remember, RUNNER, you are not your SHELL—your SHELL is you. Become who
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Marathon 2026]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

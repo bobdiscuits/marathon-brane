@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, nucaloric, scientist, m2026, dire-marsh]
 source-count: 8
-mentioned-by: 7
+mentioned-by: 6
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Dr. Tobias Luttero
+
+<!-- COLDOPEN:START -->
+> [!tip] What can a colony eat on a new world?
+> Tobias Luttero’s mission file lists him as an entomologist sponsored by NuCaloric to study life on Tau Ceti.[^1] He documented the behavior of native ticks and worked with Mari Hassan on a way for the colonists to use tick milk as food.[^2][^4]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > NuCaloric entomologist and xenobiologist aboard the UESC Marathon; designed and conducted the first systematic study of native Tau Ceti IV ticks and originated the tick milk food program for New Cascadia's colonists.
 
@@ -88,13 +95,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[NuCaloric]] · [[Tau Ceti IV]] · [[Dire Marsh]] · [[New Cascadia]] · [[Gabriel]] · [[Tick (threat)]] · [[Skrac]] · [[Darius]] · [[Mari Hassan]]
+[[NuCaloric]] · [[Tau Ceti IV]] · [[Dire Marsh]] · [[New Cascadia]] · [[Gabriel]] · [[Leela/Marathon 2026/threats/Tick Overview|Tick (threat)]] · [[Skrac]] · [[Darius]] · [[Mari Hassan]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Darius]], [[Gabriel]], [[Mari Hassan]], [[NuCaloric]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Skrac|Skrac]] — Follow Luttero into the field as he investigates another animal and the voices it can imitate.
+- [[Brane/Characters/Mari Hassan|Mari Hassan]] — Read how the colony’s doctor helped bring his work to the people who had to eat the results.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -103,6 +111,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Darius]], [[Gabriel]], [[Gus Moraine]], [[Mari Hassan]], [[NuCaloric]], [[Skrac]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

@@ -52,5 +52,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Joy]] · [[Luca Caruso]] · [[New Cascadia]] · [[The Anomaly]]
+[[Joy]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[New Cascadia]] · [[The Anomaly]]
 <!-- CITEDBY:END -->

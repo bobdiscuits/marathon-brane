@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, colony-ai, rhea-suite, m2026, brane-hub]
 source-count: 9
-mentioned-by: 13
+mentioned-by: 10
 appears-in: [m1, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Icarus (colony AI)
+
+<!-- COLDOPEN:START -->
+> [!tip] A colony AI that lives in orbit
+> Icarus keeps the colony’s communications and transport links running, including traffic between the ground and the Marathon.[^1][^8] His central intelligence is spread across orbiting satellites, with smaller programs handling work on the surface.[^8]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > **Disambiguation:** This hub covers **Icarus the colony AI** — the Astromapping / Communications / Transportation intelligence of New Cascadia's Rhea suite, working under Tycho aboard the UESC Marathon. *Not* the Icarus asteroid government or any other entity sharing the name.
 
@@ -69,13 +76,14 @@ Icarus is one of eight **Strong colony support intelligences** (family suite **R
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Tycho]] · [[Bastion]] · [[Darius]] · [[Arthur]] · [[Lilith]] · [[Gabriel]] · [[Joy (AI)]] · [[Naraah]] · [[New Cascadia]] · [[The Anomaly]] · [[Leela]] · [[UESC Marathon]]
+[[Rhea Suite]] · [[Tycho]] · [[Bastion]] · [[Darius]] · [[Arthur]] · [[Lilith]] · [[Gabriel]] · [[Joy|Joy (AI)]] · [[Naraah]] · [[New Cascadia]] · [[The Anomaly]] · [[Leela]] · [[UESC Marathon]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Darius]], [[Gabriel]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Bastion|Bastion]] — Follow Icarus’s part in expanding the network as new settlements go up.
+- [[Brane/Characters/Tycho|Tycho]] — Meet the shipboard AI Icarus worked under before the colony was established.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -85,6 +93,12 @@ Icarus is one of eight **Strong colony support intelligences** (family suite **R
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/intercepts/uesc/letters|uesc · letters]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Characters]], [[Darius]], [[Gabriel]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

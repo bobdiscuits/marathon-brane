@@ -116,5 +116,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Rhea Suite]] · [[UESC Marathon]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Rhea Suite]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

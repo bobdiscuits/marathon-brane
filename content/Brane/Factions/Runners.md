@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, runners, shells, m2026, key-lore]
 source-count: 71
-mentioned-by: 13
+mentioned-by: 9
 appears-in: [m1, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # Runners
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> A Runner makes a living scavenging in places dangerous enough that someone else will pay to send them there. The Runner’s mind inhabits an engineered body called a Shell, and can transfer to another one.[^1] In [[Leela/Marathon 2026/career/Runners and Shells Overview|the original field guide]], read the two definitions headed “WHAT IS A RUNNER” and “WHAT IS A SHELL”.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Freelance mercenaries who inhabit biocybernetic humanoid Shells — cloned, synthetic bodies housing a transferred living consciousness — deployed to scavenge hostile environments for corporate, governmental, and private factions across Tau Ceti IV.
 
@@ -186,13 +193,7 @@ members: []
 
 ## Cross-references
 
-[[CyberAcme]] · [[MIDA]] · [[Traxus OffWorld Industries]] · [[Sekiguchi Genetics]] · [[Security Officer]] · [[Marathon 2026]] · [[The Anomaly]] · [[Tau Ceti IV]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arachne]], [[CyberAcme]], [[Marathon 2026 — Seasons and the Sentinel]], [[Nona]], [[ONI]], [[Sekiguchi Genetics]], [[WEAVEworms]]
-<!-- BACKLINKS:END -->
+[[CyberAcme]] · [[MIDA]] · [[Traxus|Traxus OffWorld Industries]] · [[Sekiguchi Genetics]] · [[Security Officer]] · [[Marathon 2026]] · [[The Anomaly]] · [[Tau Ceti IV]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -224,6 +225,19 @@ members: []
 - [[Mirror/intercepts/mida/media|mida · media]]
 - [[Mirror/intercepts/traxus/chats|traxus · chats]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Leela/Marathon 2026/career/Shell -Death- Overview|Shell death]] — Read the field guide’s explanation of what happens when a body fails.
+- [[Brane/Factions/Sekiguchi Genetics|Sekiguchi Genetics]] — Visit the manufacturer behind the replacement Shell.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[CyberAcme]], [[Factions]], [[Marathon 2026]], [[Marathon 2026 — Seasons and the Sentinel]], [[Nona]], [[ONI]], [[Sekiguchi Genetics]], [[Vulcan]], [[WEAVEworms]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -259,15 +273,15 @@ members: []
 [^30]: [[Leela/Marathon 2026/runners/Vandal Shell|Vandal Shell]] · [src ↗](https://marathon.karnemir.com/codex/runner/vandal#h.427qf7oz6bq9)
 [^31]: [[Leela/Marathon 2026/runners/Disrupt|Disrupt]] · [src ↗](https://marathon.karnemir.com/codex/runner/vandal#h.khjts7a794hl)
 [^32]: [[Leela/Marathon 2026/runners/Amplify|Amplify]] · [src ↗](https://marathon.karnemir.com/codex/runner/vandal#h.aovk8aqi20q4)
-[^33]: [Message: Orion \[1\]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.dlpygwfu6xd8)
+[^33]: [Message: Orion \[1\]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.dlpygwfu6xd8) · [local copy](../../Leela/Marathon%202026/faction-mida/Message-%20Orion%20-%5B1-%5D.md)
 [^34]: [[Leela/Marathon 2026/faction-mida/Cerberus Code Fragment|Cerberus Code Fragment]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.urgoqgv23p0s)
-[^35]: [Message: Orion \[2\]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.1436ndxtxfzu)
+[^35]: [Message: Orion \[2\]](https://marathon.karnemir.com/codex/factions/mida/contracts#h.1436ndxtxfzu) · [local copy](../../Leela/Marathon%202026/faction-mida/Message-%20Orion%20-%5B2-%5D.md)
 [^36]: [[Leela/Marathon 2026/faction-traxus/UESC Comms- Runner Interference|UESC Comms: Runner Interference]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.vgwz4lhllchy)
 [^37]: [[Leela/Marathon 2026/threats/UESC Overview|UESC Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/threats/uesc#h.frbpb8l3cnr6)
 [^38]: [[Leela/Marathon 2026/threats/UESC Rocket Drone Overview|UESC Rocket Drone Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/threats/uesc#h.zhlvol2vwrby)
 [^39]: [[Leela/Marathon 2026/world-activities/UESC Lockdown|UESC Lockdown]] · [src ↗](https://marathon.karnemir.com/codex/world/activities/uesc#h.lcg9e51i2mcp)
 [^40]: [[Leela/Marathon 2026/dire-marsh-night/Dire Marsh (Night) Overview|Dire Marsh (Night) Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/orientation#h.e3wuh6321876)
-[^41]: [Field Observation \[401.3\]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.vh4ep6dixwca)
+[^41]: [Field Observation \[401.3\]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.vh4ep6dixwca) · [local copy](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B401.3-%5D.md)
 [^42]: [[Leela/Marathon 2026/faction-cyberacme/CyAc Overview|CyAc Overview]] · [src ↗](https://marathon.karnemir.com/codex/factions/cyberacme/comms#h.pjtp4m7qo0vt)
 [^43]: [[Leela/Marathon 2026/faction-arachne/Arachne Overview|Arachne Overview]] · [src ↗](https://marathon.karnemir.com/codex/factions/arachne/comms#h.hzzpvklkid8s)
 [^44]: [[Leela/Marathon 2026/faction-sekiguchi/SekGen Overview|SekGen Overview]] · [src ↗](https://marathon.karnemir.com/codex/factions/sekiguchi/comms#h.11qt8hzojdl)
@@ -283,11 +297,11 @@ members: []
 [^54]: [[Leela/Marathon 2026/intercepts-traxus/25 May 2888, 01-23PM PST|25 May 2888, 01:23PM PST]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.dqf4inwm9jna)
 [^55]: [[Leela/Marathon 2026/intercepts-traxus/25 May 2888, 09-04AM PST|25 May 2888, 09:04AM PST]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.j537iyjlsyfo)
 [^56]: [[Leela/Marathon 2026/intercepts-traxus/26 May 2888, 09-55AM PST|26 May 2888, 09:55AM PST]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.vjyhdhu8bawe)
-[^57]: [[Leela/Marathon 2026/intercepts-mida/-somewhereintheheavens|#somewhereintheheavens]] · [src ↗](https://marathon.karnemir.com/intercepts/mida/media#h.l481jaz5osc4)
+[^57]: [`#somewhereintheheavens`](../../Leela/Marathon%202026/intercepts-mida/-somewhereintheheavens.md) · [src ↗](https://marathon.karnemir.com/intercepts/mida/media#h.l481jaz5osc4)
 [^58]: [[Leela/Marathon 2026/cryo-archive/Nice to meet you... I mean it.|Nice to meet you... I mean it.]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.i54iigpl8xy8)
 [^59]: [[Leela/Marathon 2026/cryo-archive/Encouragement...|Encouragement...]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.xnmyal77ggli)
 [^60]: [[Leela/Marathon 2026/cryo-archive/A promising threat...|A promising threat...]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.aon96a630z2l)
-[^61]: [Field Observation \[22716.2\]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg)
+[^61]: [Field Observation \[22716.2\]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.mkzlu3rfz6dg) · [local copy](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B22716.2-%5D.md)
 [^62]: [[Leela/Marathon 2026/dire-marsh-night/UESC INFONOT 2894.3 (Draft)|UESC INFONOT 2894.3 (Draft)]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.dj781d42yqn1)
 [^63]: [[Leela/Marathon 2026/dire-marsh-night/Advertisement|Advertisement]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.9jaa6wmopr7v)
 [^64]: [[Leela/Marathon 2026/dire-marsh-night/Acceptance Notice|Acceptance Notice]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.l3nrsjvlm9l3)

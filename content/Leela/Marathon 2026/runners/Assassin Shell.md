@@ -66,5 +66,5 @@ COMMON SHELL SERIES: Believed to be the original ASSASSIN SHELL personality seri
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

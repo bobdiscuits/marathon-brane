@@ -65,5 +65,5 @@ In the two hundred and fifty years since Rampancy first appeared in the Earth-ne
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Rampancy]] · [[Traxus]]
+[[Rampancy]] · [[Traxus]] · [[Traxus IV]]
 <!-- CITEDBY:END -->

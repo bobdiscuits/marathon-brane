@@ -93,5 +93,5 @@ You've got to help the S'pht'kr activate their ancient weapon, before the Pfhor 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Jjaro]] · [[K'lia]] · [[Pfhor]] · [[S'pht'Kr]] · [[The Eternal Cycle]] · [[Trih Xeem]] · [[Yrro]]
+[[Jjaro]] · [[K'lia]] · [[Pfhor]] · [[S'pht'Kr]] · [[Security Officer]] · [[Tfear]] · [[The Eternal Cycle]] · [[Trih Xeem]] · [[W'rkncacnter]] · [[Yrro]]
 <!-- CITEDBY:END -->

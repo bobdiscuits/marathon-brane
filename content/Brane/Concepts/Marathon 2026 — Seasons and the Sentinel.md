@@ -10,12 +10,21 @@ canon-status: canon
 confidence: working
 source-count: 10
 tags: [concept, m2026, seasons, sentinel, runners, meta]
-mentioned-by: 5
+mentioned-by: 0
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
-> A reader's orientation guide to the Season 1 vs Season 2 content layers of [[Marathon (2026)]], and the [[Sentinel]] as the Season-2 runner class. The S1/S2 boundary is inferred from corpus structure — the source does not use the words "Season 1" or "Season 2" in the captured material. This note maps what the captured corpus contains and flags what is structural inference vs. source-stated.
+# Marathon 2026 — Seasons and the Sentinel
+
+<!-- COLDOPEN:START -->
+> [!tip] Dating a piece of Runner equipment
+> A version number on the Sentinel Shell is one clue to where it fits in the archive.[^2] Compare it with the number on Rook’s Signal Mask.[^10] The numbers are printed in the entries. Connecting them to named seasons is the vault’s interpretation.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> A reader's orientation guide to the Season 1 vs Season 2 content layers of [[Marathon 2026|Marathon (2026)]], and the [[Sentinel]] as the Season-2 runner class. The S1/S2 boundary is inferred from corpus structure — the source does not use the words "Season 1" or "Season 2" in the captured material. This note maps what the captured corpus contains and flags what is structural inference vs. source-stated.
 
 ---
 
@@ -34,7 +43,7 @@ The version increment is source-present. Whether it maps cleanly onto a player-f
 
 The captured corpus contains eight Runner pages: Assassin, Destroyer, Recon, Rook, Sentinel, Thief, Triage, Vandal.[^5] The Sentinel Shell carries `v.1.002.01.tciv` — the same minor version series as the Dire Marsh (Night) and Cradle entries.
 
-**A representative Season 1 runner ability, for contrast.** The Rook Frame's tactical ability **Signal Mask** carries `v.1.001.01.tciv` — confirming the base seven runner classes' abilities are versioned within the same S1 family as their Shell overview pages, not individually re-versioned. Signal Mask's in-source HISTORY field states the ability is "relatively new. Pure back-channel RUNNER tech hacked together somewhere in orbit above TAU CETI in response to the UESC's mobile war crimes. No one knows who coded it. The specs just dropped into a local backchannel and spread like wildfire amongst the earliest in-system trespassers."[^10] This is offered as a single representative data point on how S1-versioned runner ability lore is structured (in-fiction HISTORY field, anonymous/backchannel origin framing) — a direct comparison point against the Sentinel's own sourced operational history (Trenchway Holdout, above), which uses the same HISTORY-field convention at the `v.1.002` tier.
+**A representative Season 1 runner ability, for contrast.** The Rook Frame's tactical ability **Signal Mask** carries `v.1.001.01.tciv` — one example of a Rook ability in the earlier version series. Signal Mask's in-source HISTORY field states the ability is "relatively new. Pure back-channel RUNNER tech hacked together somewhere in orbit above TAU CETI in response to the UESC's mobile war crimes. No one knows who coded it. The specs just dropped into a local backchannel and spread like wildfire amongst the earliest in-system trespassers."[^10] This is offered as a single representative data point on how S1-versioned runner ability lore is structured (in-fiction HISTORY field, anonymous/backchannel origin framing) — a direct comparison point against the Sentinel's own sourced operational history (see Trenchway Holdout below), which uses the same HISTORY-field convention at the `v.1.002` tier.
 
 **Sentinel Shell** (SHELL MODEL: SENTINEL · SHELL SERIES: Rampart · ROLE: Defensive Strategist · TECH: Defend / Entrap) — engineered for area and conflict control, syncing with gadgets and devices. Abilities listed in-source: DEFENDER SYSTEM, SNARE MINE, CASTLE DOCTRINE, PREY TRACKER.[^2]
 
@@ -73,7 +82,7 @@ The Cradle loot page carries `v.1.002.01.tciv` throughout. Manufacturer: SEKIGUC
 
 **Inferred Season 1 content** (version `v.1.001.xx` entries; present in V1.7; present across all four base maps):
 
-- Maps: [[Cryo Archive]], [[Dire Marsh]] (day), [[Outpost]], [[Perimeter]]
+- Maps: [[Leela/Marathon 2026/cryo-archive/cryo-archive|Cryo Archive]], [[Dire Marsh]] (day), [[Leela/Marathon 2026/outpost/outpost|Outpost]], [[Leela/Marathon 2026/perimeter/perimeter|Perimeter]]
 - Runner classes: Assassin, Destroyer, Recon, Rook, Thief, Triage, Vandal (7 classes)
 - Threats (Unknown Origin): Compiler (`v.1.001.05`) — marked [unavailable] in source, intel suppressed
 - UESC Threats: 11 entries — sourced across the four base maps
@@ -104,41 +113,49 @@ The Cradle loot page carries `v.1.002.01.tciv` throughout. Manufacturer: SEKIGUC
 
 ## Cross-references
 
-- [[Runners]] — the umbrella runner concept page
+- [[Brane/Factions/Runners|Runners]] — the umbrella runner concept page
 - [[Sentinel]] — dedicated Sentinel hub (to build)
-- [[Rook]] — S1 runner class; Signal Mask ability cited here for version-family comparison (dedicated hub to build)
+- [[Mirror/codex/runner/rook|Rook]] — S1 runner class; Signal Mask ability cited here for version-family comparison (dedicated hub to build)
 - [[Dire Marsh]] — the base daytime map; 51 collectibles
-- [[Marathon (2026)]] — the game umbrella
+- [[Marathon 2026|Marathon (2026)]] — the game umbrella
 - [[Skrac]] — xeno-avian; Dire Marsh Night collectible (hub to build)
-- [[Cradle]] — Shell augmentation upgrade line
-- [[Anomaly]] — the breach site the Night zone UESC research focuses on
+- [[Mirror/codex/loot/cradle|Cradle]] — Shell augmentation upgrade line
+- [[The Anomaly|Anomaly]] — the breach site the Night zone UESC research focuses on
 
 ---
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Leela/Marathon 2026/runners/Sentinel Shell|Sentinel Shell]] — Inspect the Shell’s own version stamp and service history.
+- [[Leela/Marathon 2026/runners/Signal Mask|Signal Mask]] — Compare Rook’s earlier version string.
+- [[Brane/Locations/Dire Marsh|Dire Marsh]] — See what kinds of records came back from the zone’s night cycle.
+<!-- NEXTREADS:END -->
 
 <!-- BACKLINKS:START -->
 ## Where it appears in the vault
 
-_No inbound links yet._
+[[Concepts]]
 <!-- BACKLINKS:END -->
 
 ## Sources
 
 [^1]: Mirror · `codex/world/threats/unknown-origin` — Compiler Overview (`v.1.001.05.tciv`); Anomalous Husks and Anomalous Reverb (both `v.1.002.05.tciv`) · https://marathon.karnemir.com/codex/world/threats/unknown-origin
 
-[^2]: Mirror · `codex/runner/sentinel` — Sentinel Shell (`v.1.002.01.tciv`), GADGE personality, Trenchway Holdout history · https://marathon.karnemir.com/codex/runner/sentinel#h.p0lrqdxisn5c
+[^2]: Mirror · `codex/runner/sentinel` — Sentinel Shell (`v.1.002.01.tciv`), GADGE personality, Trenchway Holdout history · https://marathon.karnemir.com/codex/runner/sentinel#h.p0lrqdxisn5c · [[Leela/Marathon 2026/runners/Sentinel Shell|local copy]]
 
 [^3]: Mirror · `codex/world/dire-marsh-night/orientation` — Zone overview, UESC Warden, ANOMALY breach site (`v.1.002.03.tciv`) · https://marathon.karnemir.com/codex/world/dire-marsh-night/orientation
 
 [^4]: Mirror · `codex/loot/cradle` — Matter Converted, Custom Chassis, Second Thoughts, Well Rounded (all `v.1.002.01.tciv`) · https://marathon.karnemir.com/codex/loot/cradle
 
-[^5]: Mirror Inventory · `_index/MIRROR_INVENTORY.md` — eight runner pages listed: assassin, destroyer, recon, rook, sentinel, thief, triage, vandal
+[^5]: Mirror Inventory · `_index/MIRROR_INVENTORY.md` — eight runner pages listed: assassin, destroyer, recon, rook, sentinel, thief, triage, vandal. [[Mirror/codex/runner/assassin|Assassin]] · [[Mirror/codex/runner/destroyer|Destroyer]] · [[Mirror/codex/runner/recon|Recon]] · [[Mirror/codex/runner/rook|Rook]] · [[Mirror/codex/runner/sentinel|Sentinel]] · [[Mirror/codex/runner/thief|Thief]] · [[Mirror/codex/runner/triage|Triage]] · [[Mirror/codex/runner/vandal|Vandal]].
 
-[^6]: Mirror · `codex/runner/sentinel` — Snare Mine (`v.1.002.01.tciv`) · https://marathon.karnemir.com/codex/runner/sentinel#h.b8ubng5z9ncu
+[^6]: Mirror · `codex/runner/sentinel` — Snare Mine (`v.1.002.01.tciv`) · https://marathon.karnemir.com/codex/runner/sentinel#h.b8ubng5z9ncu · [[Leela/Marathon 2026/runners/Snare Mine|local copy]]
 
-[^7]: Mirror · `codex/runner/sentinel` — Defender System (`v.1.002.01.tciv`) · https://marathon.karnemir.com/codex/runner/sentinel#h.fpcsw5y1uurz
+[^7]: Mirror · `codex/runner/sentinel` — Defender System (`v.1.002.01.tciv`) · https://marathon.karnemir.com/codex/runner/sentinel#h.fpcsw5y1uurz · [[Leela/Marathon 2026/runners/Defender System|local copy]]
 
-[^8]: Mirror Inventory · `_index/MIRROR_INVENTORY.md` — Dire Marsh Night collectibles: 61 volumes; Dire Marsh (day) collectibles: 51 volumes
+[^8]: Mirror Inventory · `_index/MIRROR_INVENTORY.md` — Dire Marsh Night collectibles: 61 volumes; Dire Marsh (day) collectibles: 51 volumes. [[Mirror/codex/world/dire-marsh/collectibles|Dire Marsh]] · [[Mirror/codex/world/dire-marsh-night/collectibles|Dire Marsh Night]].
 
 [^9]: Mirror · `codex/world/dire-marsh-night/collectibles` — Skrac Study / Archived Planetary Survey, Specimen 092 · https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles
 
-[^10]: Mirror · `codex/runner/rook` — Signal Mask (`v.1.001.01.tciv`), HISTORY field: backchannel origin, UESC "mobile war crimes" · https://marathon.karnemir.com/codex/runner/rook#h.okah9822dn55
+[^10]: Mirror · `codex/runner/rook` — Signal Mask (`v.1.001.01.tciv`), HISTORY field: backchannel origin, UESC "mobile war crimes" · https://marathon.karnemir.com/codex/runner/rook#h.okah9822dn55 · [[Leela/Marathon 2026/runners/Signal Mask|local copy]]

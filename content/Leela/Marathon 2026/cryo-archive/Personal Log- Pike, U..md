@@ -98,5 +98,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[New Cascadia and the Anomaly]] · [[UESC Marathon]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[New Cascadia and the Anomaly]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

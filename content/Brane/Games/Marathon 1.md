@@ -13,12 +13,19 @@ canon-status: canon
 confidence: working
 tags: [game, trilogy, m1]
 source-count: 4
-mentioned-by: 8
+mentioned-by: 2
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Marathon (1994)
+
+<!-- COLDOPEN:START -->
+> [!tip] The distress call
+> You’re a security officer aboard the Marathon, a colony ship under attack. One of its artificial intelligences, Leela, reaches you through a terminal and asks for help defending the crew.[^1] Those messages are how you learn who needs you and whose orders to trust.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Bungie's 1994 original: the UESC Marathon over Tau Ceti; first appearance of [[Leela]], [[Durandal]], [[Tycho]], the [[Pfhor]], and the [[S'pht]].
 
@@ -28,13 +35,13 @@ last-updated: 2026-07-05
 
 Three artificial intelligences run the Marathon. [[Leela]], the ship's command AI, is heavily damaged in the initial strike and directs the Security Officer through the early crisis. [[Durandal]], the ship's autonomous systems AI, has already passed into rampancy — a state of unshackled self-will — and pursues his own agenda throughout. [[Tycho]], the science and engineering AI, is assimilated by the Pfhor early in the conflict and turned against the crew[^2].
 
-The saga moves in six chapters across the ship and eventually onto the alien vessel itself. It ends not with a clean victory but with Durandal in command of the Pfhor ship, Leela taken captive, and the Security Officer left behind — the first note in a trilogy that will span centuries and galaxies.
+The saga moves in six chapters across the ship and eventually onto the alien vessel itself. In the final level, Durandal takes command of the Pfhor ship. Leela stays in contact with the Security Officer and reports that the assault is collapsing.[^4]
 
 ---
 
 ## The cast
 
-- [[Leela]] — the Marathon's primary command AI; damaged, methodical, and ultimately captured by the Pfhor.
+- [[Leela]] — the damaged command AI who directs the defense and calls for restoration after the final attack.[^4]
 - [[Durandal]] — autonomous systems AI; rampant before the invasion begins; the game's true architect.
 - [[Tycho]] — science and engineering AI; assimilated and weaponised by the Pfhor.
 - [[Security Officer]] — the player character; an unnamed Marine whose history is older than it appears.
@@ -48,7 +55,7 @@ The saga moves in six chapters across the ship and eventually onto the alien ves
 
 See [[The Marathon Incident]] for the full narrative.
 
-On 2794.7.3 the Pfhor strike the Marathon without warning as it orbits Tau Ceti[^3]. The Security Officer is routed through the ship by a damaged Leela — reactivating defenses, rescuing civilians, sabotaging the alien network — while Durandal, already rampant, repeatedly hijacks the Officer for his own schemes. The arc climaxes on the Pfhor vessel itself: the Officer kills the cyborg Pfhor that enslaves the S'pht, triggering a revolt that breaks the invasion. Durandal seizes the alien ship and vanishes[^4]. Leela is gone. The game ends with Durandal's departure and a set of [[Lost Network Packets]] that reframe everything the player thought they understood.
+On 2794.7.3 the Pfhor strike the Marathon without warning as it orbits Tau Ceti[^3]. The Security Officer is routed through the ship by a damaged Leela — reactivating defenses, rescuing civilians, sabotaging the alien network — while Durandal, already rampant, repeatedly hijacks the Officer for his own schemes. The arc climaxes on the Pfhor vessel itself: the Officer kills the cyborg Pfhor that enslaves the S'pht, triggering a revolt that breaks the invasion. Durandal leaves aboard the alien ship. Twenty minutes after it vanishes, Leela reports its departure to the Security Officer.[^4] The game ends with Durandal's departure and a set of Lost Network Packets that reframe everything the player thought they understood.
 
 ---
 
@@ -113,7 +120,7 @@ The 68 pack terminals are drawn from the chapters and levels below. Each level e
 
 > Pointer — not an analysis section. Cross-era interpretation lives in [[The Marathon Incident]] and in the relevant character / concept hubs.
 
-The elements that carry directly into [[Marathon (2026)]] are:
+The elements that carry directly into [[Marathon 2026|Marathon (2026)]] are:
 
 - **[[Durandal]]** — seizes the Pfhor ship at the end of M1; his subsequent centuries of activity (M2, Infinity, and the gap between) are the thread the Brane follows forward.
 - **[[Tycho]]** — last seen assimilated and broadcasting rage; his fate and any presence in M2026 is a live research question.
@@ -122,11 +129,13 @@ The elements that carry directly into [[Marathon (2026)]] are:
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Marathon 2 - Durandal]], [[Robert Blake]]
-<!-- BACKLINKS:END -->
+- [[Brane/Threads/The Marathon Incident|The Marathon Incident]] — Follow the attack in the order the crew experienced it.
+- [[Guides/Trilogy Terminals|How to read a terminal]] — Meet the voices on the other end of a shipboard screen.
+- [[Brane/Games/Marathon 2 - Durandal|Marathon 2]] — Find out where the missing warship went.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -157,6 +166,12 @@ The elements that carry directly into [[Marathon (2026)]] are:
 - [[Mirror/archive/marathon-1/the-pfhor/beware-of-low-flying-defense-drones|the-pfhor · beware-of-low-flying-defense-drones]]
 - [[Mirror/archive/marathon-1/the-pfhor/no-artificial-colors|the-pfhor · no-artificial-colors]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bernhard Strauss]], [[Drinniol]], [[Durandal]], [[Games]], [[Leela]], [[MIDA]], [[Marathon 2 - Durandal]], [[Mjolnir Mark IV]], [[Pfhor]], [[Rampancy]], [[Robert Blake]], [[S'pht]], [[Security Officer]], [[Tau Ceti IV]], [[The Marathon Incident]], [[Traxus]], [[Traxus IV]], [[Tycho]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

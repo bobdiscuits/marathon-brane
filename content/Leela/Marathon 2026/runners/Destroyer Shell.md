@@ -70,5 +70,5 @@ COMMON SHELL SERIES: The most common DESTROYER SHELLS utilized by the initial wa
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

@@ -89,5 +89,5 @@ Durandal
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Leela]] · [[The Marathon Incident]]
+[[Durandal]] · [[Leela]] · [[Security Officer]] · [[The Marathon Incident]]
 <!-- CITEDBY:END -->

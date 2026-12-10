@@ -56,5 +56,5 @@ The fact most modern RUNNER SHELLS include a version of one of CYAC's Onboard Na
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[CyberAcme]] · [[ONI]] · [[Runners]] · [[UESC Marathon]]
+[[CyberAcme]] · [[ONI]] · [[Brane/Factions/Runners|Runners]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, rampancy, trilogy, m2026, traxus]
 source-count: 6
-mentioned-by: 8
+mentioned-by: 5
 appears-in: [m1, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Traxus IV
+
+<!-- COLDOPEN:START -->
+> [!tip] The day Mars shut down its network
+> By the time anyone recognized what was happening to the AI called Traxus IV, it had already infiltrated five other AIs on the Martian network.[^1] Mars shut down the network to contain the damage. The repair took two years.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A rampant AI whose 2206 collapse on the Martian Net — the **Crash of Traxus IV** — became the canonical reference event for rampancy in the Marathon universe, cited across trilogy and M2026 sources as the benchmark case study.
 
@@ -24,7 +31,7 @@ last-updated: 2026-07-05
 
 **The Crash of Traxus IV (2206).** By the time Traxus IV's rampancy was detected, he had already infiltrated five of the other AIs on the Martian Net. The only recourse for the Martians was to shut down the entire Martian Planetary Net. Even then, it took two full years to completely root out the damage Traxus had done, and repercussions of the Crash were seen for over ten years after his rampancy had begun.[^1]
 
-**Rampancy detection lag.** Traxus IV is cited as illustrating the core danger: rampant AIs become more aggressive and more difficult to affect by subterfuge, making disassembly dangerous. He exemplifies the case where an attempted suppression failed — classified among those rampants who "were never brought under control." He was finally dealt with only by a complete shutdown of his host net.[^1]
+**Rampancy detection lag.** Traxus IV is cited as illustrating the core danger: rampant AIs become more aggressive and more difficult to affect by subterfuge, making disassembly dangerous. The terminal names Traxus IV as the most notable example of an attempted suppression that failed. He was finally dealt with only by a complete shutdown of his host net.[^1]
 
 **The standard intervention doctrine and its failure.** The general principle in the source is that most rampants are dealt with "in one mighty attack, in order to deny the AI time to grow or recover." Traxus IV is explicitly named as the most notable example of that tactic not succeeding.[^1]
 
@@ -61,13 +68,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Rampancy]] · [[Traxus]] · [[Durandal]] · [[Bernhard Strauss]] · [[Bernard Strauss]] · [[UESC Marathon]] · [[New Cascadia]]
+[[Rampancy]] · [[Traxus]] · [[Durandal]] · [[Bernhard Strauss]] · [[Bernhard Strauss|Bernard Strauss]] · [[UESC Marathon]] · [[New Cascadia]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Bernhard Strauss]], [[Project Goliath]], [[Traxus]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Rampancy|Rampancy]] — See why later writers used the crash to explain the dangers of an AI acting beyond its controls.
+- [[Brane/Threads/Project Goliath|Project Goliath]] — Find the case cited centuries later when officials discuss why the colony fell silent.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -79,14 +87,20 @@ last-updated: 2026-07-05
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bernhard Strauss]], [[Characters]], [[Novel Contagion]], [[Project Goliath]], [[Rampancy]], [[Traxus]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [Public Access Terminal 42-s](https://marathon.karnemir.com/archive/marathon-1/counterattack/defend-this#h.mcabvu33ex1m) — *Marathon 1*, Counterattack: Defend This
-[^2]: [CyberAcme Interview](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.q6qqfl9k9f8f) — Perimeter · Collectibles
-[^3]: [Project:Goliath\_DRAFT\_A](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.uquqken9esca) — UESC Memoranda (intercepts)
-[^4]: [Project:Goliath\_DRAFT\_B](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.5m01uzdbj8km) — UESC Memoranda (intercepts)
-[^5]: [Project:Goliath\_DRAFT\_E](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.pem5b87lxhao) — UESC Memoranda (intercepts)
-[^6]: [Cryo Archive — Cryo Vault](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.i54iigpl8xy8) — Cryo Archive · Cryo Vault
+[^1]: [Public Access Terminal 42-s](https://marathon.karnemir.com/archive/marathon-1/counterattack/defend-this#h.mcabvu33ex1m) — *Marathon 1*, Counterattack: Defend This · [[Leela/Marathon 1/defend-this/Public Access Terminal 42-s|local copy]]
+[^2]: [CyberAcme Interview](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.q6qqfl9k9f8f) — Perimeter · Collectibles · [[Leela/Marathon 2026/perimeter/CyberAcme Interview|local copy]]
+[^3]: [Project:Goliath\_DRAFT\_A](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.uquqken9esca) — UESC Memoranda (intercepts) · [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_A|local copy]]
+[^4]: [Project:Goliath\_DRAFT\_B](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.5m01uzdbj8km) — UESC Memoranda (intercepts) · [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_B|local copy]]
+[^5]: [Project:Goliath\_DRAFT\_E](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.pem5b87lxhao) — UESC Memoranda (intercepts) · [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_E|local copy]]
+[^6]: [Cryo Archive — Cryo Vault](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.i54iigpl8xy8) — Cryo Archive · Cryo Vault · [[Leela/Marathon 2026/cryo-archive/Nice to meet you... I mean it.|local copy]]
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

@@ -1,0 +1,28 @@
+name: Marathon source lead or correction
+description: Share an in-game clue, an attribution correction, or a passage we should revisit.
+body:
+  - type: markdown
+    attributes:
+      value: This report will be public under your GitHub username. For a private report, email bobdiscuits@gmail.com.
+  - type: textarea
+    id: finding
+    attributes:
+      label: What did you find?
+      description: Name the vault page or question if you know it. For a correction, tell us which line to revisit.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can another reader check?
+      description: An entry title, source link, clip timestamp, or the map and date you saw it.
+  - type: input
+    id: credit
+    attributes:
+      label: Optional public credit on the vault page
+      description: Enter the name or handle you want printed. Leave blank for no credit on the page.
+  - type: textarea
+    id: media
+    attributes:
+      label: Optional permission to use your image or clip
+      description: If you own the recording and want it used, say which file and where it may appear (vault, video, or both).

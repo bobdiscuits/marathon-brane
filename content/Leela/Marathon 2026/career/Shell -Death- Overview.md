@@ -70,5 +70,5 @@ To reiterate the consequences of an overstayed welcome on TAU CETI IV, when a RU
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[CyberAcme]] · [[Runners]] · [[Tau Ceti IV]]
+[[CyberAcme]] · [[Brane/Factions/Runners|Runners]] · [[Tau Ceti IV]]
 <!-- CITEDBY:END -->

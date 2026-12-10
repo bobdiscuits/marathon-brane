@@ -229,7 +229,7 @@ export interface TransformOptions {
 export function transformLink(src: FullSlug, target: string, opts: TransformOptions): RelativeURL {
   let targetSlug = transformInternalLink(target)
 
-  if (opts.strategy === "relative") {
+  if (opts.strategy === "relative" || /^\.{1,2}\//.test(target)) {
     return targetSlug as RelativeURL
   } else {
     const folderTail = isFolderPath(targetSlug) ? "/" : ""

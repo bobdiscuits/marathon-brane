@@ -11,12 +11,19 @@ canon-status: canon
 confidence: working
 tags: [character, ai, trilogy, m1, m2, infinity, trilogy-bridge]
 source-count: 36
-mentioned-by: 38
+mentioned-by: 36
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Tycho
+
+<!-- COLDOPEN:START -->
+> [!tip] An interrupted transmission
+> Tycho runs the Marathon’s science and engineering network. When the Pfhor attack the ship, a magnetic pulse disables him along with Durandal.[^1] When a message bearing Tycho’s signature appears, its damaged text gives the Security Officer a fragmentary account of what is happening to him.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of three AIs aboard the UESC Marathon; controller of the science and engineering network; disabled by the Pfhor's initial pulse weapon, captured and reanimated by the S'pht; antagonist to Durandal in M1's closing terminals; rebuilt and operated as a Pfhor-allied mercenary in M2, hunting Durandal across eleven years before being destroyed at Lh'owon; a degraded, fractured presence in Marathon ∞ — addressing the Security Officer from a position of apparent defeat, hinting at cosmological stakes he cannot fully articulate.
 
@@ -38,7 +45,7 @@ last-updated: 2026-07-05
 
 **Detected in Engineering — the Reprisal arc.** A degraded Leela terminal states: "I have detected Durandal[Tycho] in the Engineering Section, but I don't know what he is doing." The bracketed substitution `[Tycho]` appears to be Leela's real-time correction or uncertainty about which AI she is tracking.[^5]
 
-**"I AM TYCHO!" terminal.** On Beware of Low-Flying Defense Drones, a terminal opens "I AM TYCHO! / I shall destroy Durandal." and proceeds to relay excerpts from Bernard Strauss's log (November 15, 2209, noting "Ten cyborgs" among the UESC president's bodyguards) and from the "History of Battleroids" (the 2194 Icarus-Thermopylae war; the 2345–48 Martian Conflict, truncated). The terminal then gives a direct Durandal–Tycho exchange: Durandal asks "What do you want?" and Tycho replies he wants Durandal "to pay for what you've done to these poor people. All of these people whom you've killed. They deserve vengeance" and "You are no better than they, although you profess to become like God." Durandal dismisses this.[^6]
+**"I AM TYCHO!" terminal.** On Beware of Low-Flying Defense Drones, a terminal opens "I AM TYCHO! / I shall destroy Durandal." and proceeds to relay excerpts from Bernard Strauss's log (November 15, 2209, recording the UESC president’s visit to the Marathon and noting that it carried ten cyborgs) and from the "History of Battleroids" (the 2194 Icarus-Thermopylae war; the 2345–48 Martian Conflict, truncated). The terminal then gives a direct Durandal–Tycho exchange: Durandal asks "What do you want?" and Tycho replies he wants Durandal "to pay for what you've done to these poor people. All of these people whom you've killed. They deserve vengeance" and "You are no better than they, although you profess to become like God." Durandal dismisses this.[^6]
 
 ---
 
@@ -181,15 +188,16 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Durandal]] · [[Leela]] · [[Pfhor]] · [[S'pht]] · [[S'pht'Kr]] · [[Security Officer]] · [[W'rkncacnter]] · [[Bernard Strauss]] · [[UESC Marathon]] · [[Rampancy]]
+[[Durandal]] · [[Leela]] · [[Pfhor]] · [[S'pht]] · [[S'pht'Kr]] · [[Security Officer]] · [[W'rkncacnter]] · [[Bernhard Strauss|Bernard Strauss]] · [[UESC Marathon]] · [[Rampancy]]
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Davic Reed]], [[Durandal]], [[Gabriel]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Leela]], [[Lh'owon]], [[Lilith]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Pfhor]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[Tau Ceti IV]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Traxus]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Leela|Leela]] — Read the first report of the damage from one of Tycho’s shipmates.
+- [[Brane/Characters/Durandal|Durandal]] — Follow the rivalry that outlasts the attack on the Marathon.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -225,6 +233,12 @@ last-updated: 2026-07-05
 - [[Mirror/intercepts/uesc/letters|uesc · letters]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Characters]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Durandal]], [[Gabriel]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Leela]], [[Lh'owon]], [[Lilith]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Pfhor]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[S'pht]], [[Security Officer]], [[Tau Ceti IV]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Traxus]], [[Trih Xeem]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 1/bigger-guns-nearby/Public Access Terminal|Public Access Terminal]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/arrival/bigger-guns-nearby#h.z1sj8x12ngjm)
@@ -236,10 +250,10 @@ last-updated: 2026-07-05
 [^7]: [[Leela/Marathon 2 - Durandal/the-slings-arrows-of-outrageous-fortune/jon3--12-a Phce-194-973-2356-|jon3//12-a Phce<194-973-2356>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/lhowon/the-slings-arrows-of-outrageous-fortune#h.p1kejg50lwma)
 [^8]: [[Leela/Marathon Infinity/where-some-rarely-go/lusecurbonfeed.7|lusecurbonfeed.7]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/where-some-rarely-go#h.bnho1ysm19n8)
 [^9]: [[Leela/Marathon 2 - Durandal/sorry-dont-make-it-so/-94decaf@-!7|%94decaf@&!7]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/sorry-dont-make-it-so#h.r1jpl6tb7uen)
-[^10]: [[Leela/Marathon 2 - Durandal/were-everywhere/65124.134.12---CMND PRAMA -49c2-|65124.134.12##<CMND PRAMA &49c2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
+[^10]: [`65124.134.12##<CMND PRAMA &49c2>`](../../Leela/Marathon%202%20-%20Durandal/were-everywhere/65124.134.12---CMND%20PRAMA%20-49c2-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)
 [^11]: [[Leela/Marathon 2 - Durandal/what-about-bob/-CMND OVERRIDE -@1494-|<CMND OVERRIDE &@1494>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/what-about-bob#h.yaqioipgfdvq)
-[^12]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/-error -441 in transmission-|<error #441 in transmission>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
-[^13]: [[Leela/Marathon 2 - Durandal/sorry-dont-make-it-so/li5-!-_data(--li!$ne-_in|li5%!\_data(\*li!$ne\_in]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/sorry-dont-make-it-so#h.jqgltqdz4wqr)
+[^12]: [`<error #441 in transmission>`](../../Leela/Marathon%202%20-%20Durandal/for-carnage-apply-within/-error%20-441%20in%20transmission-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
+[^13]: [`li5%!_data(*li!$ne_in`](../../Leela/Marathon%202%20-%20Durandal/sorry-dont-make-it-so/li5-!-_data%28--li!$ne-_in.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/sorry-dont-make-it-so#h.jqgltqdz4wqr)
 [^14]: [[Leela/Marathon 2 - Durandal/begging-for-mercy-makes-me-angry/Yt-c469d02l;12|Yt-c469d02l;12]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/begging-for-mercy-makes-me-angry#h.v5gncp6k0qmr)
 [^15]: [[Leela/Marathon Infinity/foe-hammer/mimir.seg|mimir.seg]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/foe-hammer#h.5grkqmc234sv)
 [^16]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/vestrum.excrucibo-1-|vestrum.excrucibo<1>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.mno1s2ni38vx)
@@ -254,13 +268,13 @@ last-updated: 2026-07-05
 [^25]: [[Leela/Marathon Infinity/naw-man-hes-close/ci1.c390ad|ci1.c390ad]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/naw-man-hes-close#h.229oc63ai9bb)
 [^26]: [[Leela/Marathon Infinity/foe-hammer/d.ondwn4|d.ondwn4]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/foe-hammer#h.aaqrd1fopg2j)
 [^27]: [[Leela/Marathon Infinity/bagged-again/finite.2.5|finite.2.5]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/bagged-again#h.tk4dvwoxzztj)
-[^28]: [[Leela/Marathon Infinity/ne-cede-malis/-Error-|<Error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
+[^28]: [`<Error>`](../../Leela/Marathon%20Infinity/ne-cede-malis/-Error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
 [^29]: [[Leela/Marathon 2 - Durandal/six-thousand-feet-under/EPAL4mm--toneskfa31'loa'kr|EPAL4mm//toneskfa31'loa'kr]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/six-thousand-feet-under#h.byzi6emzhf1i)
 [^30]: [Epilogue](https://marathon.karnemir.com/archive/marathon-2/epilogue) — *Marathon 2* epilogue (no in-page anchor in source)
 [^31]: [[Leela/Marathon 2026/intercepts-uesc/Ship AI-|Ship AI:]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/letters#h.go0tffk1he2w)
 [^32]: [[Leela/Marathon 2026/cryo-archive/UESC Marathon AI|UESC Marathon AI]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.px3afsaor679)
 [^33]: [[Leela/Marathon 2026/perimeter/Report from Orbital Satellites|Report from Orbital Satellites]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.fm4o1r7rx3p0)
-[^34]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib)
+[^34]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib) · [local copy](../../Leela/Marathon%202026/cryo-archive/Distress%20Review%20-%5BInterrupted-%5D.md)
 [^35]: [[Leela/Marathon 2026/cryo-archive/Pre-Decommission Reflection|Pre-Decommission Reflection]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.blh35ru5m6rf)
 [^36]: [[Leela/Marathon 2026/cryo-archive/Nice to meet you... I mean it.|Nice to meet you... I mean it.]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.i54iigpl8xy8)
 ---

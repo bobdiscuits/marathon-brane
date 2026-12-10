@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, colony-ai, rhea-suite, new-cascadia, m2026, brane-hub]
 source-count: 20
-mentioned-by: 21
+mentioned-by: 14
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Gabriel
+
+<!-- COLDOPEN:START -->
+> [!tip] Who decides when a family can grow?
+> Gabriel is the colony’s medical AI. The settlement plan assigns him to help wake people from suspended animation as they prepare for life on the surface.[^5][^6] Years later, a father’s personal log gives his authority a more intimate scale. It took three tries for Gabriel to approve the family’s permit for a child.[^7]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of the eight New Cascadia colony AIs (family suite **Rhea**), responsible for **Medical and Emergency Services** — colony physician, quarantine authority, and reproductive-permit gatekeeper; still active during the contagion crisis but absent from later classified dissection work.
 
@@ -36,7 +43,7 @@ last-updated: 2026-07-05
 
 **Quarantine and contagion response.** Gabriel's name appears as the authority colonists are instructed to contact: General Reed's welcome message to newly-thawed colonists closes with the mnemonic "T is for 'Tell Gabriel'" — *"Gabriel is our New Cascadia health and wellness intelligence, so tell him if you're feeling out of sorts."*[^9] General Reed's personal log also records that *"Med-Comm and Gabriel are on it"* in response to a spike in self-reports for an unidentified illness traced to an Ag-Hub research zone[^10].
 
-**Quarantine enforcement (Talv interrogation).** During a UESC interrogation of civilian Talv (Mr. Alva), Officer Jhar calls on Gabriel directly: *"Gabriel! I need the subject in Interrogation Suite 23B processed for quarantine."* Gabriel responds to the civilan: *"Mr. Alva, please stay calm. You're going to be transferred to a quarantine unit for observation… It's my hope that you're well, Mr. Alva. We can confirm that through sustained observation and then release you to your hab unit."*[^11]
+**Quarantine order for Mr. Alva.** The transcript identifies the civilian as TALV and the UESC officer as JHAR. The officer calls on Gabriel directly: *"Gabriel! I need the subject in Interrogation Suite 23B processed for quarantine."* Gabriel responds to Mr. Alva: *"Mr. Alva, please stay calm. You're going to be transferred to a quarantine unit for observation… It's my hope that you're well, Mr. Alva. We can confirm that through sustained observation and then release you to your hab unit."*[^11]
 
 **Medical intervention (Luttero tick incident).** Gabriel responds to researcher Dr. Tobias Luttero presenting with tick lacerations and vesicant toxin blisters. His auto-diagnostics detect flesh necrosis spreading and he initiates auto-scalpel deployment, concluding: *"Warning. Flesh necrosis detected and spreading. My apologies, Dr. Luttero. Please remain stationary for auto-scalpel deployment."*[^12]
 
@@ -92,13 +99,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Arthur]] · [[Lilith]] · [[Joy (AI)|Joy]] · [[Darius]] · [[Talv (Mr. Alva)|Talv]] · [[The Anomaly]] · [[New Cascadia]] · [[Durandal]] · [[Leela]] · [[Tycho]] · [[NuCaloric]] · [[Bastion]] · [[Icarus]] · [[Naraah]] · [[Tobias Luttero]] · [[Davic Reed]] · [[Clarissa Song]]
+[[Rhea Suite]] · [[Arthur]] · [[Lilith]] · [[Joy]] · [[Darius]] · [[Talv (Mr. Alva)|Talv]] · [[The Anomaly]] · [[New Cascadia]] · [[Durandal]] · [[Leela]] · [[Tycho]] · [[NuCaloric]] · [[Bastion]] · [[Icarus (colony AI)|Icarus]] · [[Naraah]] · [[Tobias Luttero]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Clarissa Song]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Darius]], [[Davic Reed]], [[Dire Marsh]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Talv (Mr. Alva)]], [[Tobias Luttero]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Joy|Joy]] — See how the colony entrusted children’s emotional care to another AI.
+- [[Brane/Concepts/Rhea Suite|Rhea Suite]] — Place Gabriel’s medical authority alongside the responsibilities of the other colony AIs.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -111,6 +119,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Characters]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Talv (Mr. Alva)]], [[Tobias Luttero]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -132,7 +146,7 @@ last-updated: 2026-07-05
 [^16]: [[Leela/Marathon 2026/outpost/PSA- Public Health|PSA: Public Health]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.l4uj9dqgmfct)
 [^17]: [[Leela/Marathon 2026/outpost/Decontamination Protocol|Decontamination Protocol]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.nffovnhregpg)
 [^18]: [[Leela/Marathon 2026/faction-nucaloric/Medical AI Remnants|Medical AI Remnants]] · [src ↗](https://marathon.karnemir.com/codex/factions/nucaloric/contracts#h.2zo1rrdnvk43)
-[^19]: [[Leela/Marathon 2026/outpost/Specimen, Ref. -003021|Specimen, Ref. #003021]] · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.rit4gooetk1t)
+[^19]: [`Specimen, Ref. #003021`](../../Leela/Marathon%202026/outpost/Specimen,%20Ref.%20-003021.md) · [src ↗](https://marathon.karnemir.com/codex/world/outpost/collectibles#h.rit4gooetk1t)
 [^20]: [[Leela/Marathon 2026/perimeter/Bonsai Care Sheet|Bonsai Care Sheet]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.56ij2v4iy4qx)
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

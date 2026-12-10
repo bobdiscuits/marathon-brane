@@ -58,5 +58,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Tau Ceti IV]]
+[[New Cascadia]] · [[Tau Ceti IV]]
 <!-- CITEDBY:END -->

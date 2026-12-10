@@ -45,5 +45,5 @@ Destroy Durandal before the compilers finish their work and I'll forget all your
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[S'pht]] · [[The Eternal Cycle]]
+[[Durandal]] · [[S'pht]] · [[Tfear]] · [[The Eternal Cycle]]
 <!-- CITEDBY:END -->

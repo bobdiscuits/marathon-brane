@@ -130,5 +130,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-*not yet cited by any hub*
+[[Cerberus]] · [[Subject01]]
 <!-- CITEDBY:END -->

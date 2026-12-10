@@ -90,5 +90,5 @@ REMARK: SIGNAL FLARES and anything that glows will help in the dark.
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Dire Marsh]] · [[Runners]]
+[[Dire Marsh]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

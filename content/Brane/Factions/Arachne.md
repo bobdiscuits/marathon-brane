@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, cult, m2026, arachne]
 source-count: 9
-mentioned-by: 8
+mentioned-by: 3
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # Arachne
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> Arachne is a religion that grew out of the experience of cryosleep. Its writers ask what happens to a person who passes for dead and wakes up again.[^1][^5] For a Runner whose mind can wake in another body, that old question becomes a matter of faith.[^7]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A registered spiritual organization and death-cult that emerged from the early cryosleep era, views death as the gift of salvation, deploys violence as sacrament, and treats Tau Ceti IV's Runners as near-divine agents of entropy.
 
@@ -27,7 +34,7 @@ members: []
 
 **Origins and founding theology.** Arachne is described as "a fairly recent religion that was heavily influenced by early cryosleep space travel technology" and saw a surge of interest during the staffing of the UESC Marathon.[^1] Its doctrinal foundations draw on a body of compiled texts, including writings attributed to **"the First Sleeper"** and analytical works published under the title *Arachne: Foundations of the Movement*.[^5][^6][^7][^8][^9]
 
-The First Sleeper's journals frame cryogenic sleep as a "recoverable form of death" — a journey through which the organism dies, travels, and re-emerges "radically altered in spirit and possessed of the secret workings of the universe."[^5] *Foundations of the Movement* describes an unnamed **founder** ("High Logician") who analyzed the First Sleeper's writings as **mathematical proofs**, "every statement intricately and inextricably linked to a corresponding equation of reality," and from this established the **first House**.[^6]
+*Arachne: Foundations of the Movement*, excerpted alongside the First Sleeper’s journals in *Fragment 1*, frames cryogenic sleep as a "recoverable form of death" — a journey through which the organism dies, travels, and re-emerges "radically altered in spirit and possessed of the secret workings of the universe."[^5] *Foundations of the Movement* describes an unnamed **founder** ("High Logician") who analyzed the First Sleeper's writings as **mathematical proofs**, "every statement intricately and inextricably linked to a corresponding equation of reality," and from this established the **first House**.[^6]
 
 **Core doctrine: death as gift.** Key beliefs include viewing **sleep, cryosleep, and death as journeys that will ultimately lead believers and nonbelievers alike to salvation**.[^1] *Foundations of the Movement* states directly: "Death-sleep is a gift. It provides a pathway to insight that is otherwise unknowable for the only-living."[^8] Arachne devotees dedicate themselves to providing death — which they call **"the gift of silence"** — through various means, including ritual combat.[^1]
 
@@ -75,13 +82,7 @@ The First Sleeper's journals frame cryogenic sleep as a "recoverable form of dea
 
 ## Cross-references
 
-[[The Anomaly]] · [[Solemn Vigil]] · [[MIDA]] · [[New Cascadia]] · [[Dire Marsh]] · [[UESC Marathon]] · [[Runners]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[MIDA]], [[Marathon 2026]], [[Solemn Vigil]]
-<!-- BACKLINKS:END -->
+[[The Anomaly]] · [[Solemn Vigil]] · [[MIDA]] · [[New Cascadia]] · [[Dire Marsh]] · [[UESC Marathon]] · [[Brane/Factions/Runners|Runners]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -91,6 +92,19 @@ The First Sleeper's journals frame cryogenic sleep as a "recoverable form of dea
 - [[Mirror/codex/factions/mida/limited-contracts|mida · limited-contracts]]
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Leela/Marathon 2026/faction-arachne/Arachne Overview|Arachne in the Runners’ Guide]] — See how the guide describes the group to the people it recruits.
+- [[Brane/Factions/Runners|Runners]] — Learn how a mind moves between bodies before returning to Arachne’s interpretation of that experience.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Factions]], [[MIDA]], [[Marathon 2026]], [[Solemn Vigil]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

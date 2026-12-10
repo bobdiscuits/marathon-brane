@@ -9,13 +9,20 @@ games: ["[[Marathon 2026]]"]
 canon-status: canon
 confidence: strong
 tags: [concept, m2026, colony-ai, rhea-suite, family-suite, key-lore, brane-hub]
-source-count: 17
-mentioned-by: 24
+source-count: 20
+mentioned-by: 17
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Rhea Suite
+
+<!-- COLDOPEN:START -->
+> [!tip] The AIs who would run the settlement
+> Eleven strong AIs travel aboard the Marathon. Three have jobs on the ship, while the other eight are going to Tau Ceti to help run the settlement.[^2] Rhea is the family name for those eight.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The eight New Cascadia colony AIs — **Strong**-type intelligences built by **Traxus OffWorld Industries** (series Traxus X-A, 64 RB logic cores, inception 2461) deployed to Tau Ceti IV aboard the UESC Marathon, operating as a single family suite designated **Rhea**. All eight are nonfunctional, dormant, or otherwise inaccessible in the present day.
 
@@ -46,7 +53,7 @@ The eight AIs and their assigned roles, as written by di Roxas[^1]:
 | [[Lilith]] | Command Support, Community Relations |
 | [[Joy]] | Community Outreach |
 | [[Bastion]] | Colony Infrastructure Development and Expansion |
-| [[Icarus]] | Astromapping, Communications/Connectivity, Transportation |
+| [[Icarus (colony AI)\|Icarus]] | Astromapping, Communications/Connectivity, Transportation |
 | [[Gabriel]] | Medical and Emergency Services |
 | [[Darius]] | Agricultural Systems, Sustainability |
 | [[Naraah]] | Aquatics, Water Management |
@@ -136,15 +143,9 @@ Security rampancy preparedness documentation confirms that a Stage 2 intelligenc
 
 ## Cross-references
 
-[[Arthur]] · [[Lilith]] · [[Joy]] · [[Bastion]] · [[Icarus]] · [[Gabriel]] · [[Darius]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Traxus]] · [[Rampancy]] · [[Bernard Strauss]] · [[Davic Reed]] · [[NuCaloric]] · [[Cerberus]]
+[[Arthur]] · [[Lilith]] · [[Joy]] · [[Bastion]] · [[Icarus (colony AI)|Icarus]] · [[Gabriel]] · [[Darius]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Traxus]] · [[Rampancy]] · [[Bernhard Strauss|Bernard Strauss]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[NuCaloric]] · [[Cerberus]]
 
 ---
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[CyberAcme]], [[Darius]], [[Gabriel]], [[Hermes Suite]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Mari Hassan]], [[Naraah]], [[New Cascadia]], [[NuCaloric]], [[The Anomaly]], [[Traxus]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -160,12 +161,29 @@ Security rampancy preparedness documentation confirms that a Stage 2 intelligenc
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Darius|Darius]] — Take one job on the roster, agriculture, and follow it into the food crisis.
+- [[Brane/Characters/Joy|Joy]] — See what community outreach meant to the settlers and their AI.
+- [[Brane/Concepts/Hermes Suite|Hermes Suite]] — Compare the colony team with the three AIs responsible for the voyage.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Concepts]], [[CyberAcme]], [[Darius]], [[Gabriel]], [[Hermes Suite]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Mari Hassan]], [[Naraah]], [[New Cascadia]], [[NuCaloric]], [[The Anomaly]], [[Traxus]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
+[^1]: [[Leela/Marathon 2026/cryo-archive/Tau Ceti IV Colony AI|Tau Ceti IV Colony AI]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.j01riy22nh8r)
 [^2]: [[Leela/Marathon 2026/cryo-archive/UESC Marathon Overview|UESC Marathon Overview]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.gktje1uqtefx)
 [^3]: [[Leela/Marathon 2026/cryo-archive/UESC Marathon AI|UESC Marathon AI]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.px3afsaor679)
 [^4]: [[Leela/Marathon 2026/dire-marsh/Cerebral Record- Arthur|Cerebral Record: Arthur]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.xwy2n97k45xd)
+[^5]: [[Leela/Marathon 2026/cryo-archive/Tau Ceti IV Colonization|Tau Ceti IV Colonization]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.lxyohgajlec)
 [^6]: [[Leela/Marathon 2026/dire-marsh/Cerebral Record- Icarus|Cerebral Record: Icarus]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.r7iit7pntjs9)
+[^7]: [[Leela/Marathon 2026/perimeter/The Family Support Suite|The Family Support Suite]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.172jtub34cr)
 [^8]: [[Leela/Marathon 2026/cryo-archive/Considering Degradation|Considering Degradation]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.me5ktnopxemy)
 [^9]: [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Tau Ceti Status Report]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.v6ucd4uu9quz)
 [^10]: [[Leela/Marathon 2026/dire-marsh-night/Security Protocol Activation|Security Protocol Activation]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.4hws6m2m43bh)

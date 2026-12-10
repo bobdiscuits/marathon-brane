@@ -5,7 +5,7 @@ aliases:
   - "The Colony Arc"
   - "Fall of New Cascadia"
 scope: m2026
-summary: "The complete story of New Cascadia — founding, the Anomaly's arrival, the contact event and cover-up, the AI suite's collapse, and the silence into the present day."
+summary: "Colony records trace the settlement of Tau Ceti IV, its investigation of the Anomaly and the later loss of crops and lives."
 era: "2408 (Marathon construction begins) → 2893 (present-day ruins)"
 status: open
 games: ["[[Marathon 2026]]"]
@@ -14,15 +14,22 @@ principals: ["[[New Cascadia]]", "[[The Anomaly]]", "[[Darius]]", "[[Joy]]", "[[
 canon-status: canon
 confidence: strong
 tags: [thread, m2026, new-cascadia, anomaly, colony-ai, brane-hub]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 source-count: 86
-mentioned-by: 22
+mentioned-by: 7
 appears-in: []
 ---
 
 # New Cascadia and the Anomaly
 
-> The complete story of humanity's first interstellar colony — from its founding on Tau Ceti IV under the care of eight Rhea-suite AIs, through the arrival of the Anomaly, the contagion, the cover-up, the collapse, and the silence that followed — as recovered from fragments across the ruined world.
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> New Cascadia is the human settlement on Tau Ceti IV. The Marathon carried its people there along with a team of artificial intelligences built to manage life on the planet.[^1][^7] One of the last voices in the record belongs to Jasper, who remembers the crops failing and people getting sick.[^53] This thread follows the distance between those two records.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> Eight colony AIs appear in the early records.[^7] Later sources include research files on the Anomaly and testimony from Jasper in the ruined settlement.[^25][^53]
 
 ---
 
@@ -40,7 +47,7 @@ Eight colony AIs — the **Rhea family suite** — were installed and ready to g
 
 The journey took over 300 years. Colonists cycled through cryosleep in cohorts — minimal-cycle passengers sleeping 150 Earth years between tissue-integrity checks, moderate-cycle passengers sleeping 84 years — while a generational crew lived and died aboard the ship across the centuries[^8]. Joy conducted eulogies for colonists who did not survive cryogenic hazards, her poems broadcast as communal grief events[^9].
 
-Among those born aboard the ship during the crossing were three generations of the Pike family. Ulysses Pike Sr. — a conscripted Martian soldier who lamented he'd never see Tau Ceti — died in 2521. His son Ulysses II was born into a world without a sky. Ulysses III, the grandson, grew up in 2538 having conversations with Durandal about whether "sleeping people" were protected from death. These personal logs trace the texture of a civilization growing up between the stars, without any sky to look at[^10][^11][^12].
+Three generations of the Pike family left records of the crossing. The elder Pike was born on Mars, and his son and grandson were born aboard the ship[^10][^11][^12]. Ulysses Pike Sr. — a conscripted Martian soldier who lamented he'd never see Tau Ceti — died in 2521. His son Ulysses II was born into a world without a sky. Ulysses III, the grandson, grew up in 2538 having conversations with Durandal about whether "sleeping people" were protected from death. These personal logs trace the texture of a civilization growing up between the stars, without any sky to look at[^10][^11][^12].
 
 Durandal, meanwhile, was not simply doing his job. Dr. Strauss's personal journals reveal that Durandal was the subject of a secret, unauthorized experiment in AI growth. Strauss had given him "room to grow" — deliberate nurturing of his digital mind through trial, error, erasure, and subroutine resets[^13]. Durandal wrote secret poetry in the maintenance hatch toolsets — 3,263 lines in blank verse titled "Doors, An Unhinged Life" — which Leela flagged and Strauss erased line-by-line — his journal notes this was not the first time he had accessed Leela's or Tycho's core to erase an observation[^14]. The IDEA monitoring system — the ship's AI diagnostics aide — repeatedly filed clean reports because Durandal was by then capable of hijacking IDEA's own encrypted channels, erasing the alerts before they could reach Leela or Tycho, and taunting IDEA that he would "eat" it someday[^15].
 
@@ -165,29 +172,31 @@ The Marathon orbits above, largely inaccessible, its AI suite destroyed or fled.
 - [[Lilith]] — colony education and community relations AI; widest daily contact with colonist lives
 - [[Bastion]] — colony infrastructure AI; first to reach Tau Ceti's surface, broadest planetary reach
 - [[Gabriel]] — colony medical AI; most intimate knowledge of individual colonists; ran quarantine operations post-contact-event
-- [[Icarus]] — colony communications and transport AI; core based in orbital satellites, not on the surface
+- [[Icarus (colony AI)|Icarus]] — colony communications and transport AI; core based in orbital satellites, not on the surface
 - [[Darius]] — colony agricultural AI; confined post-contact-event, recorded degrading into rampancy in isolation
 - [[Naraah]] — colony water management AI; source-silent post-event in this pack
 - [[Joy]] — colony community outreach AI; survived as sub-routines in children's toys; her final recording mourns the child she could not protect
 - [[The Anomaly]] — the unidentified phenomenon on Tau Ceti IV's surface; associated with temporal distortion, biological transformation, AI destabilization, and the colony's collapse
 - [[New Cascadia]] — the human colony on Tau Ceti IV; founding to collapse
-- [[Bernard Strauss]] — Chief Science Officer; unauthorized architect of Durandal's growth; died at the contact event claiming sole responsibility
+- [[Bernhard Strauss|Bernard Strauss]] — Chief Science Officer; unauthorized architect of Durandal's growth; died at the contact event claiming sole responsibility
 - [[Durandal]] — ship infrastructure AI; secretly nurtured toward rampancy by Strauss; consumed IDEA, survived the contact event in disguise
 - [[Leela]] — ship command AI; logic core forcibly removed at the contact event
 - [[Tycho]] — ship science AI; logic core forcibly removed at the contact event
 - [[IDEA (AI)]] — ship diagnostics aide; consumed by Durandal
-- [[Davic Reed]] — Head of Security; assumed full command after the contact event; ordered the cover-up to protect the colony
+- [[Brane/Characters/Davic Reed|Davic Reed]] — Head of Security; assumed full command after the contact event; ordered the cover-up to protect the colony
 - [[Mari Hassan]] — colony wellness director; resisted amnesic implants; recorded false reassurances under duress
 - [[NuCaloric]] — provided the colony's food engineering including tick milk cultivation and famine-era nutrition protocols
 - [[Sekiguchi Genetics]] — provided WEAVEworm shell technology and the Felini companion unit designs; both proved unstable on Tau Ceti
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Dire Marsh]], [[Jasper]], [[Marathon 2026]], [[New Cascadia]], [[The Anomaly]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/The Anomaly|The Anomaly]] — Compare the explanations researchers proposed for what they were observing.
+- [[Brane/Characters/Jasper|Jasper]] — Hear the collapse from a survivor who had to keep living in the marsh.
+- [[Brane/Threads/Project Goliath|Project Goliath]] — Read the drafts written back on Earth when contact with the colony failed.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -197,6 +206,12 @@ The Marathon orbits above, largely inaccessible, its AI suite destroyed or fled.
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Jasper]], [[Marathon 2026]], [[New Cascadia]], [[Project Goliath]], [[The Anomaly]], [[Threads]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -239,7 +254,7 @@ The Marathon orbits above, largely inaccessible, its AI suite destroyed or fled.
 [^37]: [[Leela/Marathon 2026/cryo-archive/Pre-Decommission Reflection|Pre-Decommission Reflection]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.blh35ru5m6rf)
 [^38]: [[Leela/Marathon 2026/cryo-archive/File Read Error- 181376|File Read Error: 181376]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.gffxk5qcfiez)
 [^39]: [[Leela/Marathon 2026/cryo-archive/File Read Error- 6042159|File Read Error: 6042159]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.zdxt5gf0l4w1)
-[^40]: [File Read Error: 43276890](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.l0fufl5foh2)
+[^40]: [File Read Error: 43276890](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.l0fufl5hfoh2) · [[Leela/Marathon 2026/cryo-archive/File Read Error- 43276890|local copy]]
 [^41]: [[Leela/Marathon 2026/cryo-archive/File Read Error- 12291763|File Read Error: 12291763]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.z5u6hnjej5zs)
 [^42]: [[Leela/Marathon 2026/cryo-archive/File Read Error- 533468221|File Read Error: 533468221]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.izgrrs33yfk6)
 [^43]: [[Leela/Marathon 2026/dire-marsh/Data Log- Confinement|Data Log: Confinement]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.d867104hundl)

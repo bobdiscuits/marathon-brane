@@ -11,18 +11,25 @@ canon-status: canon
 confidence: strong
 tags: [character, scientist, m2026, anomaly, new-cascadia]
 source-count: 12
-mentioned-by: 9
+mentioned-by: 5
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Valentin Cole
+
+<!-- COLDOPEN:START -->
+> [!tip] The scientist who asked for more time
+> Valentin Cole applied for the Marathon voyage as a physicist after working on a settlement on Mars.[^5] On Tau Ceti, his team found that time itself appeared to pass differently near the Anomaly. When the colony president ordered the investigation shut down, Cole asked for an extension.[^2][^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Lead experimental physicist aboard the UESC Marathon, assigned to the New Cascadia colony — head of the Anomaly investigative taskforce, whose recordings document the colony's most extensive firsthand study of the Anomaly before his disappearance inside it.
 
 ## What the source establishes — canon
 
-**Background and expedition application.** Cole describes himself as **"Dr. Val Cole, lead experimental physicist"** applying for cryo class on the UESC Marathon; his previous project was the new Mars settlement[^5]. He characterises himself as wholly willing to accept lethal risk for the sake of discovery, expressing genuine enthusiasm for the unknowns of exoplanet colonisation and explicitly stating no concerns would stop him[^5]. Records confirm his application was accepted[^5].
+**Background and expedition application.** In his cryo-class application for the UESC Marathon, Cole introduces himself as Dr. Val Cole and gives his intended role as lead experimental physicist. His previous project was the new Mars settlement[^5]. He characterises himself as wholly willing to accept lethal risk for the sake of discovery, expressing genuine enthusiasm for the unknowns of exoplanet colonisation and explicitly stating no concerns would stop him[^5]. Records confirm his application was accepted[^5].
 
 **Role in New Cascadia governance.** Cole held a position of sufficient standing to be summoned to a New Cascadia council session alongside President Luca Caruso and General Davic Reed[^1]. He is addressed as "Dr. Cole" throughout that exchange[^1].
 
@@ -33,7 +40,7 @@ last-updated: 2026-07-05
 
 **Subterranean-radiation theory.** The paper co-authored by Cole, Dasari, and Stafford proposes that the Anomaly's origin is **"likely below the surface of the planet, a form of terrestrial radiation caused by natural substances present on Tau Ceti IV."** It notes that attempts to study the radioactive decay were **repeatedly impeded by AI malfunction**, forcing most work to be done manually[^6].
 
-**Taskforce extension request.** After President Caruso ordered all Anomaly taskforces disbanded, Cole sent a written communication to General Reed requesting an extension[^3]. The corrupted text reports: DNA samples show significant change across time; field excursions confirmed time appears to move differently within the Anomaly vicinity versus outside it (the closest known analogue being gravitational time dilation, but without the difference in gravitational potential)[^3]. Cole noted mandatory daily psychiatric evaluations with **Joy** were required for the entire team[^3]. He described potential benefits including accelerated food production and an effectively automatic laboratory, and the message ends with the line: **"Or we go around him"** — a reference to circumventing Caruso's authority[^3].
+**Taskforce extension request.** After President Caruso ordered all Anomaly taskforces disbanded, Cole sent a written communication to General Reed requesting an extension[^3]. The corrupted text reports: DNA samples show significant change across time; field excursions confirmed time appears to move differently within the Anomaly vicinity versus outside it (the closest known analogue being gravitational time dilation, but without the difference in gravitational potential)[^3]. Cole noted mandatory daily psychiatric evaluations with **Joy** were required for the entire team[^3]. He described potential benefits including accelerated food production and an effectively automatic laboratory, and suggested bypassing Caruso if Reed could not persuade him to lift the restriction. In the last surviving fragment, Cole acknowledged the risks and reaffirmed the purpose of the expedition[^3].
 
 **Recordings made inside the Anomaly.** A heavily corrupted audio report, filed as an Audio Report during the Colony Era, captures Cole's verbal log from **inside the Anomaly site**[^4]. He reports returning at 0500, no sign of Dasari, persistent temporal abnormalities, and confusion about direction[^4]. He states: **"Time passes differently here. We were right. You hear that, Caruso? I was right."**[^4] He reports finding a body in Dasari's suit — described as **"well past advanced stages of decay"** — and a recurring perception that something is present with him[^4]. The file's dating results are described as **"incomprehensible"**[^4].
 
@@ -80,13 +87,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[The Anomaly]] · [[Davic Reed]] · [[New Cascadia]] · [[Novel Contagion]] · [[Arjun Dasari]] · [[Joy (AI)]] · [[Bastion]] · [[UESC Marathon]] · [[Luca Caruso]]
+[[The Anomaly]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[New Cascadia]] · [[Novel Contagion]] · [[Arjun Dasari]] · [[Joy|Joy (AI)]] · [[Bastion]] · [[UESC Marathon]] · [[Brane/Characters/Luca Caruso|Luca Caruso]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arjun Dasari]], [[Davic Reed]], [[Luca Caruso]], [[New Cascadia]], [[The Anomaly]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Arjun Dasari|Arjun Dasari]] — Read one time discrepancy from the fieldworker’s side of the clock.
+- [[Brane/Characters/Luca Caruso|Luca Caruso]] — Read the emergency order from the president who wanted the investigation stopped.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -97,6 +105,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh-night/collectibles|dire-marsh-night · collectibles]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arjun Dasari]], [[Characters]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[New Cascadia]], [[The Anomaly]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

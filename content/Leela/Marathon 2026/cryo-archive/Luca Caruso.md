@@ -62,5 +62,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Bernhard Strauss]] · [[Luca Caruso]] · [[MIDA]] · [[New Cascadia and the Anomaly]]
+[[Bernhard Strauss]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[MIDA]] · [[New Cascadia and the Anomaly]]
 <!-- CITEDBY:END -->

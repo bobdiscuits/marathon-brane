@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, colony-ai, rhea-suite, new-cascadia, m2026, brane-hub]
 source-count: 9
-mentioned-by: 17
+mentioned-by: 10
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Lilith
+
+<!-- COLDOPEN:START -->
+> [!tip] Preparing people to wake up
+> Lilith’s brief covers the human side of founding a colony. She is responsible for keeping people informed, prepared and able to work together.[^3] While other AIs head for the surface, the colonization plan keeps Lilith and Joy aboard the Marathon to help people wake from suspended animation.[^2]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of the eight New Cascadia colony AIs (family suite **Rhea**), responsible for **Command Support and Community Relations** — Arthur's right hand in colonist preparedness, culture, education, morale, and emotional support; remained aboard the UESC Marathon with Joy to oversee wake-cycling before transferring to Hearth.
 
@@ -29,7 +36,7 @@ Her mandate as stated by di Roxas: "ensuring that the colonists are content, wel
 **Core programming tenet.** Lilith's Cerebral Record identifies a defining design principle: *"the more useful people BELIEVE they are, the happier and healthier the colony will become."* She is built to elevate progress and de-escalate issues "that can easily be mitigated with properly considered adjustments." Her attributed quote is: *"Progress is happiness, and happiness is peace."* ([^5])
 
 
-**Role in the colony AI hierarchy.** The Cerebral Record for Arthur names Lilith as the first AI activated alongside Bastion after Arthur himself came online; the record identifies a "Focused Family Suite" of Arthur, Lilith, and Bastion as the core command tier ([^4]). Lilith's own Cerebral Record confirms the same Focused Family Suite and adds a Sub-Suite of **Gabriel** and **Joy** under her direct operational sphere ([^5]). Bastion's record further notes that Bastion coordinates with Lilith to "ensure that the colony is safe, and its people are happy" ([^6]).
+**Role in the colony AI hierarchy.** The Cerebral Record for Arthur names Lilith as the first AI activated alongside Bastion after Arthur himself came online; the record identifies a "Focused Family Suite" of Arthur, Lilith, and Bastion as the core command tier ([^4]). Lilith's own Cerebral Record confirms the same Focused Family Suite and adds a Sub-Suite of **Gabriel** and **Joy** under her direct operational sphere ([^5]). Di Roxas names Icarus, Naraah and Lilith as Bastion’s partners in keeping the colony safe and its people happy.[^3] Bastion’s own cerebral record places his use of resources for expansion under guidance from Arthur and Lilith.[^6]
 
 **Scope of contact.** Lilith's Cerebral Record states she has "the most operational contact with the widest array of colonist lives" of any colony AI, making her role "essential in all aspects of the colony's civil foundation / communal health." This contact is described as "connected to daily living on a deeper level than most of the other colony AI" — even if not always "immediately personal" ([^5]).
 
@@ -67,13 +74,14 @@ Her mandate as stated by di Roxas: "ensuring that the colonists are content, wel
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Arthur]] · [[Joy]] · [[Gabriel]] · [[Darius]] · [[Bastion]] · [[Icarus]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Bernard Strauss]]
+[[Rhea Suite]] · [[Arthur]] · [[Joy]] · [[Gabriel]] · [[Darius]] · [[Bastion]] · [[Icarus (colony AI)|Icarus]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Bernhard Strauss|Bernard Strauss]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Joy|Joy]] — Look at the personal conversations behind the colony’s approach to emotional support.
+- [[Brane/Characters/Arthur|Arthur]] — See how Lilith’s work fits into the first stages of bringing the colony online.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -83,6 +91,12 @@ Her mandate as stated by di Roxas: "ensuring that the colonists are content, wel
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Characters]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

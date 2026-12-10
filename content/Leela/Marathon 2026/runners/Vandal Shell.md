@@ -66,5 +66,5 @@ COMMON SHELL SERIES: The GLITCH series was initially used as a standard by MIDA 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[MIDA]] · [[Runners]]
+[[MIDA]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

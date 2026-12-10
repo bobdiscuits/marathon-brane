@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, m2026, scientist, new-cascadia, brane-hub]
 source-count: 10
-mentioned-by: 11
+mentioned-by: 7
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Mari Hassan
+
+<!-- COLDOPEN:START -->
+> [!tip] A shared nightmare reaches the doctor’s desk
+> Before the voyage, Mari Hassan helped select the people who would serve aboard the Marathon.[^1][^2] Later, on Tau Ceti, she was asked to investigate why different colonists reported the same nightmare. Her records bring a human clinician and the outreach AI Joy into the same investigation.[^8][^9][^10]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Pre-expedition recruit and head of the UESC Marathon wellness department — a neuro-psychotherapist and foremost expert in planetary relocation disorders, skeptical of AI-centered medicine, who in the Colony Era managed Joy's anomalous behavior, resisted a coercive amnesic memory-erasure program, and struggled to script propaganda she did not believe.
 
@@ -68,13 +75,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Joy (AI)|Joy]] · [[General Davic Reed|Davic Reed]] · [[Bernard Strauss]] · [[New Cascadia]] · [[The Anomaly]] · [[UESC Marathon]] · [[Tobias Luttero]] · [[Rhea Suite]]
+[[Joy]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Bernhard Strauss|Bernard Strauss]] · [[New Cascadia]] · [[The Anomaly]] · [[UESC Marathon]] · [[Tobias Luttero]] · [[Rhea Suite]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Bernhard Strauss]], [[Davic Reed]], [[Dire Marsh]], [[Joy]], [[Luca Caruso]], [[New Cascadia and the Anomaly]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Joy|Joy]] — Compare Hassan’s observations with the AI’s own records of caring for colonists.
+- [[Brane/Characters/Davic Reed|Davic Reed]] — Meet the future security commander through the interview Hassan conducted.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -85,6 +93,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bernhard Strauss]], [[Characters]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Joy]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[New Cascadia and the Anomaly]], [[Tobias Luttero]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

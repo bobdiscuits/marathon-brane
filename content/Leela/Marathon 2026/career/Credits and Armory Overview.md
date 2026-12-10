@@ -52,5 +52,5 @@ Need to sell goods to bankroll your next run? Your local ARMORY dealer is buying
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

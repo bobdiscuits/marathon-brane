@@ -142,5 +142,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arthur]] · [[Bastion]] · [[Darius]] · [[Gabriel]] · [[Gus Moraine]] · [[Hermes Suite]] · [[Joy]] · [[Lilith]] · [[Naraah]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[NuCaloric]] · [[Tau Ceti IV]] · [[Traxus]] · [[UESC Marathon]]
+[[Arthur]] · [[Bastion]] · [[Darius]] · [[Gabriel]] · [[Gus Moraine]] · [[Hermes Suite]] · [[Joy]] · [[Lilith]] · [[Naraah]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[NuCaloric]] · [[Rhea Suite]] · [[Tau Ceti IV]] · [[Traxus]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

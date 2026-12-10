@@ -159,6 +159,22 @@ export const ObsidianFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>>
   return {
     name: "ObsidianFlavoredMarkdown",
     textTransform(_ctx, src) {
+      // Interpret terminal codes and speaker labels as text in captured records.
+      // Keep Obsidian syntax available in the editorial footer below each transcript.
+      let archivePrefix = ""
+      const frontmatter = src.match(/^---\n([\s\S]*?)\n---\n/)
+      if (frontmatter && /^type: (leela|mirror)$/m.test(frontmatter[1])) {
+        const footer = src.indexOf("\n*— everything above is 1:1 source")
+        const body = src.slice(frontmatter[0].length, footer < 0 ? undefined : footer)
+        archivePrefix =
+          frontmatter[0] +
+          body
+            .replace(/^(\s{0,3})\[(?=[^\]\n]+\]:)/gm, "$1\\[")
+            .replace(/^(#{1,6} .+)$/gm, (heading) => heading.replace(/(?<!\\)</g, "\\<"))
+            .replace(/(?<!\\)\$/g, "\\$")
+        src = footer < 0 ? "" : src.slice(footer)
+      }
+
       // do comments at text level
       if (opts.comments) {
         src = src.replace(commentRegex, "")
@@ -206,7 +222,7 @@ export const ObsidianFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>>
         })
       }
 
-      return src
+      return archivePrefix + src
     },
     markdownPlugins(ctx) {
       const plugins: PluggableList = []
@@ -389,7 +405,19 @@ export const ObsidianFlavoredMarkdown: QuartzTransformerPlugin<Partial<Options>>
               }
             })
           }
-          mdastFindReplace(tree, replacements)
+          const type = file.data.frontmatter?.type
+          if (type === "leela" || type === "mirror") {
+            // Hashtags and double brackets in a transcript belong to the game text.
+            const footer = file.toString().indexOf("\n*— everything above is 1:1 source")
+            if (footer >= 0) {
+              const children = tree.children.filter(
+                (node) => (node.position?.start.offset ?? 0) > footer,
+              )
+              mdastFindReplace({ type: "root", children }, replacements)
+            }
+          } else {
+            mdastFindReplace(tree, replacements)
+          }
         }
       })
 

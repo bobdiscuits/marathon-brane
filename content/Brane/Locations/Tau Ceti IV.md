@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [location, planet, m2026, tau-ceti, key-lore, brane-hub]
 source-count: 51
-mentioned-by: 18
+mentioned-by: 12
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Tau Ceti IV
+
+<!-- COLDOPEN:START -->
+> [!tip] Why sail to this planet?
+> Before thousands of people set out, expedition planners had to decide whether the destination could sustain a colony. Their analysis identified a planet with a breathable atmosphere and native life roughly twelve light-years from Sol.[^1][^2] Later records show what the survey could never promise.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The first extrasolar colony world settled by humanity — a terrestrial planet orbiting the G-class star Tau Ceti, 11.9 light-years from Sol, chosen for its pre-existing breathable atmosphere, liquid water, and carbon-based biosphere; now abandoned, restricted, and contested.
 
@@ -215,15 +222,9 @@ A classified pre-mission UESC memo noted an addendum referencing **likely presen
 
 ## Cross-references
 
-[[New Cascadia]] · [[UESC Marathon]] · [[The Anomaly]] · [[Dire Marsh]] · [[Marathon (2026)]] · [[Bernard Strauss]] · [[Davic Reed]] · [[Arthur]] · [[Bastion]] · [[Darius]] · [[Naraah]] · [[Tycho]] · [[CyberAcme]] · [[Traxus]]
+[[New Cascadia]] · [[UESC Marathon]] · [[The Anomaly]] · [[Dire Marsh]] · [[Marathon 2026|Marathon (2026)]] · [[Bernhard Strauss|Bernard Strauss]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Arthur]] · [[Bastion]] · [[Darius]] · [[Naraah]] · [[Tycho]] · [[CyberAcme]] · [[Traxus]]
 
 ---
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Darius]], [[Dire Marsh]], [[Leela]], [[New Cascadia]], [[Pfhor]], [[Runners]], [[Security Officer]], [[Skrac]], [[The Anomaly]], [[Tobias Luttero]], [[UESC Marathon]], [[Vulcan]]
-<!-- BACKLINKS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -263,6 +264,20 @@ A classified pre-mission UESC memo noted an addendum referencing **likely presen
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Locations/UESC Marathon|UESC Marathon]] — See how the expedition planned to cross those twelve light-years.
+- [[Brane/Locations/New Cascadia|New Cascadia]] — Read what the expedition built after arrival.
+- [[Brane/Concepts/Skrac|Skrac]] — See how the survey described one species of native wildlife.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Darius]], [[Dire Marsh]], [[Leela]], [[Locations]], [[New Cascadia]], [[Pfhor]], [[Brane/Factions/Runners|Runners]], [[Security Officer]], [[Skrac]], [[The Anomaly]], [[Tobias Luttero]], [[UESC Marathon]], [[Vulcan]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2026/dire-marsh/Our Cosmic Home|Our Cosmic Home]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.x98u3jlftuqo)
@@ -278,7 +293,7 @@ A classified pre-mission UESC memo noted an addendum referencing **likely presen
 [^11]: [[Leela/Marathon 2026/career/Shell -Death- Overview|Shell "Death" Overview]] · [src ↗](https://marathon.karnemir.com/codex/career/orientation#h.74xhn1h9e87y)
 [^12]: [[Leela/Marathon 2026/faction-traxus/UESC Report- Anomaly|UESC Report: Anomaly]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.ykjtkx2y5n8l)
 [^13]: [[Leela/Marathon 2026/dire-marsh-night/Classified- Colony Anomaly Research (xq9dwc)|Classified: Colony Anomaly Research]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.xq9dwc53n7u8)
-[^14]: [Field Observation [346.2]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx)
+[^14]: [Field Observation [346.2]](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.ofx77b2u6lrx) · [local copy](../../Leela/Marathon%202026/dire-marsh-night/Field%20Observation%20-%5B346.2-%5D.md)
 [^15]: [[Leela/Marathon 2026/dire-marsh/Post-Apocalyptic Log|Post-Apocalyptic Log]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.smcviqnj5sit)
 [^16]: [[Leela/Marathon 2026/dire-marsh/Database Query|Database Query]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh/collectibles#h.rreia214sjs0)
 [^17]: [[Leela/Marathon 2026/faction-mida/Surveillance Recording|Surveillance Recording]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.sr5zezwqc2kx)

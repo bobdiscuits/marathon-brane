@@ -70,5 +70,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Luca Caruso]] · [[New Cascadia]] · [[Tau Ceti IV]]
+[[Brane/Characters/Luca Caruso|Luca Caruso]] · [[New Cascadia]] · [[Tau Ceti IV]]
 <!-- CITEDBY:END -->

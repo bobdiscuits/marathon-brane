@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, colony-ai, rhea-suite, m2026, brane-hub]
 source-count: 11
-mentioned-by: 18
+mentioned-by: 13
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Arthur
+
+<!-- COLDOPEN:START -->
+> [!tip] Who wakes the colony?
+> Arthur was the first artificial intelligence developed for the Tau Ceti IV colony. When the Marathon arrived, he activated Lilith and Bastion and sent out the first wave of their human support crews.[^5]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The first and principal colony AI of New Cascadia's **Rhea** family suite, built by **Traxus OffWorld Industries** — responsible for **Colony Command and Operations Oversight**, with all other colony AI serving under his guidance.
 
@@ -38,7 +45,7 @@ Arthur is described as **the initial colony AI developed for the Tau Ceti IV col
 
 **Role in colony AI relationships.** Di Roxas's colony AI overview describes Arthur as working with New Cascadia's leaders to **continually assess whether the colony's resources are being utilized efficiently** and to **ensure guidelines are followed as written**[^3]. Bastion's colony expansion is conducted **with oversight from Arthur**[^5]. Gabriel's approach to health support is described as aligning with "Arthur and Lilith's 'support is the key metric in colony success/longevity'"[^8]. Bastion's infrastructure work is conducted **in coordination with colony leadership and guidance from Arthur and Lilith**[^7].
 
-**Security briefing record.** A UESC Security Briefing Transcript recovered from the New Cascadia research database carries the annotation **"rec. ARTHUR"** — a partial transcript in which participants debate evidence (or absence of evidence) connecting the Anomaly's origin to a redacted subject[^4]. The transcript is fragmentary; Arthur's role in the briefing is as recorder, not named participant.
+**Security briefing record.** A UESC Security Briefing Transcript recovered from the New Cascadia research database carries the annotation **"rec. ARTHUR"** — a partial transcript in which participants debate evidence (or absence of evidence) connecting the Anomaly's origin to a redacted subject[^4]. The fragment credits Arthur with “rec.” and leaves his precise role open.
 
 **Colony coming-online report.** Security Officer Yabara's end-of-cycle report confirms that during early colonization, **"the full suite of colony AI are coming online with guidance from Arthur and Lilith under Dr. Strauss's direction and Sci-Sec monitoring"**[^10].
 
@@ -70,13 +77,14 @@ Arthur is described as **the initial colony AI developed for the Tau Ceti IV col
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Darius]] · [[Lilith]] · [[Bastion]] · [[Gabriel]] · [[Icarus (colony AI)|Icarus]] · [[Joy]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Bernard Strauss]]
+[[Rhea Suite]] · [[Darius]] · [[Lilith]] · [[Bastion]] · [[Gabriel]] · [[Icarus (colony AI)|Icarus]] · [[Joy]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[Bernhard Strauss|Bernard Strauss]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Bastion]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Tau Ceti IV]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Bastion|Bastion]] — Follow the construction plans from Arthur’s orders to the first settlement on the surface.
+- [[Brane/Concepts/Rhea Suite|Rhea Suite]] — See how the eight colony AIs divided their work.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -87,6 +95,12 @@ Arthur is described as **the initial colony AI developed for the Tau Ceti IV col
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 - [[Mirror/intercepts/uesc/letters|uesc · letters]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bastion]], [[Characters]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Tau Ceti IV]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

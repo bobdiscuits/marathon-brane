@@ -64,5 +64,5 @@ HISTORY: REBOOT+ is a standard-issue augmentation included in the basic TRIAGE S
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

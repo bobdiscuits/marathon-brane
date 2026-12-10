@@ -1,6 +1,6 @@
 # Brane — Index
 
-The analysis side of the twin (Marathon Brane v2.0). Every claim is footnoted to the 1:1 Mirror.
+Look up a person, place or idea below. If you want a first story to follow, open [[Brane/Games/Marathon 2026|the 2026 overview]]. If you want the original words behind a claim, use the [[Guides/Source Atlas|Source Atlas]].
 
 ## Characters (35)
 - [[Arjun Dasari]]
@@ -11,7 +11,7 @@ The analysis side of the twin (Marathon Brane v2.0). Every claim is footnoted to
 - [[Cerberus]]
 - [[Clarissa Song]]
 - [[Darius]]
-- [[Davic Reed]]
+- [[Brane/Characters/Davic Reed|Davic Reed]]
 - [[Durandal]]
 - [[Gabriel]]
 - [[Gus Moraine]]
@@ -21,7 +21,7 @@ The analysis side of the twin (Marathon Brane v2.0). Every claim is footnoted to
 - [[Joy]]
 - [[Leela]]
 - [[Lilith]]
-- [[Luca Caruso]]
+- [[Brane/Characters/Luca Caruso|Luca Caruso]]
 - [[Mari Hassan]]
 - [[Naraah]]
 - [[Nona]]
@@ -65,7 +65,7 @@ The analysis side of the twin (Marathon Brane v2.0). Every claim is footnoted to
 - [[Nakh]]
 - [[NuCaloric]]
 - [[Pfhor]]
-- [[Runners]]
+- [[Brane/Factions/Runners|Runners]]
 - [[S'pht]]
 - [[S'pht'Kr]]
 - [[Sekiguchi Genetics]]

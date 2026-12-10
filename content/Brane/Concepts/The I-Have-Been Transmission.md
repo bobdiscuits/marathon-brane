@@ -10,12 +10,19 @@ canon-status: canon
 confidence: strong
 tags: [concept, trilogy, m2, security-officer, key-lore, mystery]
 source-count: 1
-mentioned-by: 8
+mentioned-by: 1
 appears-in: []
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # The I-Have-Been Transmission
+
+<!-- COLDOPEN:START -->
+> [!tip] A message without a signature
+> In a damaged terminal on the level *Kill Your Television*, a voice calls itself Roland, Beowulf, Achilles and Gilgamesh.[^1] Try reading the names in the scrambled original before deciding who might be speaking.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > An unsigned, scrambled terminal text embedded in *Marathon 2: Durandal* — invoking the names Roland, Beowulf, Achilles, and Gilgamesh — in which a first-person voice claims to have borne a hundred names across history and describes an eternal adversary who is also its only love.
 
@@ -103,12 +110,6 @@ The transmission appears once in the trilogy corpus. No other terminal quotes, r
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Security Officer]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -116,9 +117,22 @@ The transmission appears once in the trilogy corpus. No other terminal quotes, r
 - [[Mirror/archive/marathon-2/blake/kill-your-television|blake · kill-your-television]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Games/Marathon 2 - Durandal|Marathon 2 - Durandal]] — Find the level and its place in the campaign.
+- [[Brane/Characters/Security Officer|Security Officer]] — Compare what the games establish about the player with what the anonymous voice claims.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[Security Officer]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [Kill Your Television — gv0-i6tck\[24 2h26u njk==tp12t1](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty) — *Marathon 2: Durandal*, Blake; 05.10.2337
+[^1]: [Kill Your Television — gv0-i6tck\[24 2h26u njk==tp12t1](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty) — *Marathon 2: Durandal*, Blake; 05.10.2337 · [local copy](../../Leela/Marathon%202%20-%20Durandal/kill-your-television/gv0-i6tck-%5B24%202h26u%20njk==tp12t1.md)
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

@@ -106,5 +106,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Mari Hassan]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Mari Hassan]]
 <!-- CITEDBY:END -->

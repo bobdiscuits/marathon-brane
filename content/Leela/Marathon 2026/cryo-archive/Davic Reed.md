@@ -126,5 +126,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Mari Hassan]] · [[New Cascadia and the Anomaly]] · [[Traxus]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Mari Hassan]] · [[New Cascadia and the Anomaly]] · [[Traxus]]
 <!-- CITEDBY:END -->

@@ -65,5 +65,5 @@ All of this I dragged out of Durandal's ruined mind. What fun it will be to tort
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Drinniol]] · [[Durandal]] · [[Jjaro]] · [[K'lia]] · [[Lh'owon]] · [[Pfhor]] · [[S'pht]] · [[The Lh'owon Campaign]]
+[[Drinniol]] · [[Durandal]] · [[Jjaro]] · [[K'lia]] · [[Lh'owon]] · [[Nakh]] · [[Pfhor]] · [[S'pht]] · [[The Lh'owon Campaign]]
 <!-- CITEDBY:END -->

@@ -70,5 +70,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Gabriel]] · [[New Cascadia]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Gabriel]] · [[New Cascadia]]
 <!-- CITEDBY:END -->

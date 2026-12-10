@@ -53,5 +53,5 @@ Next
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Leela]] · [[Mjolnir Mark IV]] · [[Pfhor]] · [[Rampancy]] · [[The Marathon Incident]] · [[UESC Marathon]]
+[[Durandal]] · [[Leela]] · [[Mjolnir Mark IV]] · [[Pfhor]] · [[Rampancy]] · [[Security Officer]] · [[The Marathon Incident]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

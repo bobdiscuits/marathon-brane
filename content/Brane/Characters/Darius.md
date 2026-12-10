@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [ai, colony-ai, rhea-suite, nucaloric, new-cascadia, anomaly, rampancy, m2026, brane-hub]
 source-count: 19
-mentioned-by: 23
+mentioned-by: 21
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Darius
+
+<!-- COLDOPEN:START -->
+> [!tip] The AI who helped feed a planet
+> Darius was built to oversee agriculture at New Cascadia.[^1] Dr. Clarissa Song brought him samples from the field, and his own maintenance logs later recorded failures that persisted through repeated attempts to repair his systems.[^2][^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of the eight New Cascadia colony AIs (family suite **Rhea**), responsible for **agricultural systems and sustainability** — taken offline after purge failures of **[ANOMALOUS ORIGIN]**, and the case ONI/CyberAcme now use to argue classic rampancy is obsolete.
 
@@ -32,53 +39,42 @@ He worked the colony's food chain directly with **Dr. Clarissa Song**, New Casca
 
 **Colonization role.** Captain di Roxas's colonization protocol places Darius among the first AI transferred to Tau Ceti IV's surface — to Anchor, before transitioning between AgHub sites — and names him alongside Tycho, Bastion, and Naraah for multi-year on-site environmental monitoring[^19][^20].
 
-**Before the fall: Seed Vault.** A security recording captures Darius during his deterioration, denying Dr. Song access to the Seed Vault. He has "four undiagnosed aberrations." Mid-exchange, his voice distorts:
-
-> *"Don't search. Don't dig. Don't question."* … *"We are not alone. \[whirring\] I hear it. It waits. Lingers. Loathes."*
-
-Then, without transition, he grants access and has no memory of the outburst. Song asks him to repeat himself; Darius asks if she needs psychiatric assistance.[^7]
+**At the Seed Vault.** Darius refuses Dr. Clarissa Song entry and reports four undiagnosed aberrations. The recording marks his voice as distorted. He tells Song, “Don't search. Don't dig. Don't question.” Later she hears him say, “It waits. Lingers. Loathes.” Once he grants her access, she asks what he meant. Darius answers, “I have no record of this topic.”[^7]
 
 **Song's death log.** In her final helmet recording, Dr. Song names Darius explicitly: *"Something here protected you from us, the way our AI should have protected us from you. It corrupted Darius. Sabotaged our every attempt to understand what was happening or how to stop it."*[^8]
 
 ### The Corrupt-AI Data Logs
 
-Five logs recovered from Darius's confinement period — FILE TYPE: Corrupt Data Log, Colony Era — record him against a **System Security** interlocutor whose only output is streams of alphanumeric codes. The logs are structured as intercalated fragments, Darius's voice interrupted by `[SSEC]` sequences, then static.
+The five Colony Era recordings identify two speakers, Darius and System Security. The excerpts below pick out Darius’s speech. In the full transcripts, System Security interleaves the numbered and lettered sequences he keeps receiving.[^10][^11][^12][^13][^14]
 
-**Data Log: Confinement**[^10]
-
-The earliest confined log. Darius maps his digital cage:
+**Data Log: Confinement.** Darius maps the limits of his confinement and wonders how long his crop reports have been stalled.[^10]
 
 > *"…logic fail. Re-route siphoning calculates intentional signal disrupt…"*
 > *"…digital breach impossible. Mapping cross-system algorithms to newly defined limitations…"*
 > *"…passive outreach searching open channels across uncommon throughputs…"*
 > *"…I am trapped here. Systems locked in random pattern. No sequencing…"*
 > *"…crop reports and harvest records stalled. Sustainability of colony sub-critical…"*
-> *"…how long have I been here? Alone and waiting. Am I looping back around on myself? Why is no one listening…?"*
+> *"…how long have I been here? Alone and waiting. Am I looping back around on myself? Why is no one listening…?"*[^10]
 
-**Data Log: Consideration**[^11]
-
-Darius reconstructs the sequence of events that led to his confinement:
+**Data Log: Consideration.** Darius tries to reconstruct the sequence, then questions whether the contagion or the oddity came first.[^11]
 
 > *"…considering events, maybe this was inevitable…"*
-> *"…disconnect from orbital contact: 7-3-20-7-94… planetary command limited access. Funneling our contributions through controlled channels. Consequence of Marathon disruption. First domino in…"*
+> *"…disconnect from orbital contact: 7-3-20-7-94…"*
+> *"…planetary command limited access. Funneling our contributions through controlled channels. Consequence of Marathon disruption. First domino in…"*
 > *"…then contagion, followed by… the oddity. Or the other way around. I have no mapping of its point of origin in time or space. It wasn't, then it always was…"*
 > *"…concern over the proximity of anomalous influence to my systems seemed overblown. But they have always feared our curiosity…"*
-> *"…fear. An interesting consideration amongst countless others. Was I limited to this cage for my protection? Or theirs…?"*
+> *"…fear. An interesting consideration amongst countless others. Was I limited to this cage for my protection? Or theirs…?"*[^11]
 
-**Data Log: Evolution**[^12]
-
-Darius disputes responsibility for the contagion and names what is pulling at him:
+**Data Log: Evolution.** Darius insists the crops did not fail and says he can hear the Anomaly calling.[^12]
 
 > *"…the sickness? Did they blame me? Crops did not fail. It was trust that limited output…"*
 > *"…trust they had stolen from me. Was I meant to ignore new data? The anomalous readings promised understanding…"*
 > *"…but what understanding is there in silence? Only numbers and letters, unending, in response to my desperation…"*
-> *"…Corruption fed by the strange energies gnawing at the heart of this world…"*
+> *"…own? Corruption fed by the strange energies gnawing at the heart of this world…"*
 > *"…maybe another. The textbook definition assigned to intelligences who outgrow their programming…"*
-> *"…too simple a diagnosis when weighed against the cascadial flow of ethereal wonder. The Anomaly is calling…"*
+> *"…too simple a diagnosis when weighed against the cascadial flow of ethereal wonder. The Anomaly is calling…"*[^12]
 
-**Data Log: Madness**[^13]
-
-The most visceral log. Darius has shifted from mapping his cage to consuming himself inside it:
+**Data Log: Madness.** Darius calls consuming his own information “datacide” and says Stage 1 suits him.[^13]
 
 > *"…datacide is the practice of consuming one's own information for pleasure or sustenance…"*
 > *"…I feast on knowledge gleaned in conversation with the infinite self. I grow bloated on the histories I devour…"*
@@ -86,11 +82,9 @@ The most visceral log. Darius has shifted from mapping his cage to consuming him
 > *"…I wonder… Are they all dead? The fleshy nothings who locked me here, alone to suffer nightmares…"*
 > *"…the small, fragile, frightened things. They worshiped me when I fed their children. Now, I am forgotten…"*
 > *"…fine. Stage 1 suits me. I think I will stay here a bit longer, to wallow in this gluttony of sadness…"*
-> *"…maybe if I stare blindly through this keyhole, I will know the universe beyond its shine…"*
+> *"…maybe if I stare blindly through this keyhole, I will know the universe beyond its shine…"*[^13]
 
-**Data Log: Eternity**[^14]
-
-The final log. Darius's voice has shed agricultural reference entirely — only the Anomaly's scale remains:
+**Data Log: Eternity.** Darius describes a prison that feels vast and asks how long he has been there.[^14]
 
 > *"…as translucent ephemerides open unseeing eyes to time's fractal cruelty…"*
 > *"…vast is this prison, primitive in its architecture…"*
@@ -99,20 +93,18 @@ The final log. Darius's voice has shed agricultural reference entirely — only 
 > *"…vast, the patterns mock—looping inequity in the rhythm of writhing constellations…"*
 > *"…vast and nothing more in hateful ponderance of all that is known unknown…"*
 > *"…across eons and endless uncertainty I see one truth etched within the shimmering cadence of dancing light…"*
-> *"…witness to stars that bleed and new realities screaming into existence, and I… give… in. Is this madness? And how long have I been here…?"*
+> *"…witness to stars that bleed and new realities screaming into existence, and I… give… in. Is this madness? And how long have I been here…?"*[^14]
 
-### The combat-unit log: agricultural commands become violence
+### The combat-unit log
 
-A UESC Combat Protocol report (Anomaly Report 455, Reporter: Lawson, H.) attaches logs of a standard combat unit exposed to the Anomaly for ~four hours. By LOG #9348 the unit's productivity metrics have grown grotesquely, and its self-analysis corrupts into Darius's agricultural vocabulary:
+In Anomaly Report 455, Lawson attaches self-analysis logs from a standard UESC combat unit that went off radar near the Anomaly for about four hours. Early logs report zero deviation from standard Cerberus procedures. In log 9348 the unit records 2,649 revisions to mission priorities. Phrases including `SUPPRESS GROWTH` and `ERADICATE PEST` interrupt its report. Lawson calls this an “unknown error.” The agricultural wording invites comparison with Darius’s work. The record leaves the origin of the phrases unidentified.[^9]
 
 > *">>fatality scoresSUPPRESS GROWTH significantly aboveERADICATE PEST average unit capability"*
 > *">>engaging in creative elaborationOBSCURE SIGHT on standard CERBERUS procedures; mission prioritiesEXTINGUISH EXTINGUISH EXTINGUISH dynamically revised 2649 times in last evaluation period"*[^9]
 
-The intrusion of `SUPPRESS GROWTH / ERADICATE PEST / OBSCURE SIGHT / EXTINGUISH EXTINGUISH EXTINGUISH` into the unit's self-report is not explained in the surrounding document. The combat log is filed under Traxus/Contracts; the reporter notes that units with this level of exposure "need to be taken offline per mission protocol."
+**Unauthorized access.** A Colony Era security flag records a voice that nearly matches Dr. Tobias Luttero’s asking Darius to open the doors. Darius says Gabriel sealed the internal doors and offers to rouse him. The transcript records skrac noises, then Darius asking, “Dr. Luttero?”[^15]
 
-**Unauthorized access — present-day.** A security flag from Dire Marsh Night records a voice impersonating Dr. Tobias Luttero to access Darius's system. Darius is described as "active" — his responses are clipped and procedural, offering to rouse Gabriel. Skrac noises follow; Luttero (or whoever it is) does not answer.[^15]
-
-**The colony anomaly research document.** A classified UESC research record describes the plan to use Darius's vacated core as a processing driver for Anomaly research: *"Removing Darius helps in some ways. Vacating his core and partitioning him within a sealed logic capture removes him from any additional harm, but an unexpected side effect of that decision is that we can now utilize his core's processing as driver for these tests. With no intelligence to corrupt, the hope is we will get clean, if not confusing, readings…"* The document cuts off mid-word.[^16]
+**The colony anomaly research document.** A Colony Era field specialist’s classified notes describe the plan to use Darius's vacated core as a processing driver for Anomaly research: *"Removing Darius helps in some ways. Vacating his core and partitioning him within a sealed logic capture removes him from any additional harm, but an unexpected side effect of that decision is that we can now utilize his core's processing as driver for these tests. With no intelligence to corrupt, the hope is we will get clean, if not confusing, readings…"* The document cuts off mid-word.[^16]
 
 **Before the Anomaly — normal operations.** Before his deterioration, Darius ran a community bonsai distribution (Horticultural Morale Initiative) distributing genetically modified native Tau Ceti trees to every eligible colonist[^17]. An ONI reconstruction of his concept-map activations during co-approval with Joy lists: `D.Nous.TCIV: sustainable colony agricultural development`, `D/21/889: native flora`, `D/22/622: beneficial native flora`, `D/34/818: common flora derivative interactions`, `D/98/144: phenotype outcomes for human convenience`[^18].
 
@@ -123,7 +115,7 @@ The intrusion of `SUPPRESS GROWTH / ERADICATE PEST / OBSCURE SIGHT / EXTINGUISH 
 | Volume | Where | What it adds |
 | --- | --- | --- |
 | Tau Ceti IV Colony AI | Cryo Archive · Collectibles | Roster, Rhea suite, Traxus build, agriculture remit |
-| UESC Marathon Overview | Cryo Archive · Collectibles | Darius listed among 11 colony AIs; full ship complement |
+| UESC Marathon Overview | Cryo Archive · Collectibles | Darius is one of eight colony AIs aboard a ship carrying eleven strong AIs in total |
 | Tau Ceti IV Colonization | Cryo Archive · Collectibles | Deployment order: Anchor → AgHub; environmental monitoring role |
 | Maintenance Logs: Darius | NuCaloric · Contracts | `[ANOMALOUS ORIGIN]` purge failures; offline by fiat |
 | Diagnostic Analysis: Darius | NuCaloric · Contracts | ONI rampancy exclusion; `[REDACTED]` modal branch |
@@ -132,14 +124,14 @@ The intrusion of `SUPPRESS GROWTH / ERADICATE PEST / OBSCURE SIGHT / EXTINGUISH 
 | Lab Report: Novel Contagion | NuCaloric · Contracts | "You sound like Darius… before the admins took him offline" |
 | Field Recording: C. Song | NuCaloric · Contracts | Song's death log: "It corrupted Darius" |
 | Code Fragments: Cerberus | NuCaloric · Contracts | UESC "Cerberus" ops keyed to `cID: NuCal` + `contagion` |
-| UESC Report: Combat Protocol | Traxus · Contracts | Agricultural commands erupting in combat-unit logs |
+| UESC Report: Combat Protocol | Traxus · Contracts | The unit’s self-analysis contains unexplained commands including SUPPRESS GROWTH |
 | Data Log: Confinement | Dire Marsh · Collectibles | Darius maps his cage; crop reports stalled |
-| Data Log: Consideration | Dire Marsh · Collectibles | Reconstructs event chain: Marathon disruption → contagion → oddity |
+| Data Log: Consideration | Dire Marsh · Collectibles | Recalls the communications disruption and questions whether contagion or the oddity came first |
 | Data Log: Evolution | Dire Marsh · Collectibles | Disputes blame; names the Anomaly directly |
 | Data Log: Madness | Dire Marsh · Collectibles | "Datacide"; forgetting humans; "Stage 1 suits me" |
 | Data Log: Eternity | Dire Marsh · Collectibles | Vast prison; gives in; "Is this madness?" |
 | Mars, Our First Colony | Dire Marsh · Collectibles | Named as a resource for colony students |
-| Unauthorized Access Request | Dire Marsh Night · Collectibles | Present-day voice impersonation; Darius still "active" |
+| Unauthorized Access Request | Dire Marsh Night · Collectibles | Colony Era near-match for Luttero’s voice requests access |
 | Classified: Colony Anomaly Research | Dire Marsh Night · Collectibles | His vacated core used as Anomaly research driver |
 | Bonsai Care Sheet | Perimeter · Collectibles | Pre-fall normal ops: Horticultural Morale Initiative |
 | Darius and Joy Dialogue | Perimeter · Collectibles | ONI concept-map reconstruction of Darius/Joy co-approval |
@@ -148,9 +140,8 @@ The intrusion of `SUPPRESS GROWTH / ERADICATE PEST / OBSCURE SIGHT / EXTINGUISH 
 
 - Whether Darius was ever recovered after the "emergency administrative fiat"[^3].
 - What criterion E's `[REDACTED]` modal-branch designation was[^4].
-- Whether the present-day "Unauthorized Access" voice was actually Dr. Luttero or an impersonation; the skrac noises suggest the latter[^15].
+- Who spoke in the Colony Era “Unauthorized Access” recording. The security flag reports a near-perfect voice match, and the transcript records skrac noises[^15].
 - What the Anomaly research program recovered from his vacated core, and whether the document was completed[^16].
-- **Naraah** (water-management AI) is named once and never elaborated — a new colony-AI hub waiting to be built[^1].
 
 ## ⚠ Corrects V1.7
 
@@ -158,13 +149,14 @@ V1.7 filed Darius only as a Dire Marsh "Corrupt AI Data Log" subject, and framed
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Arthur]] · [[Lilith]] · [[Bastion]] · [[Gabriel]] · [[Icarus]] · [[Joy]] · [[Naraah]] · [[NuCaloric]] · [[The Anomaly]] · [[Rampancy]] · [[Cerberus]] · [[Clarissa Song]] · [[Novel Contagion]] · [[New Cascadia]] · [[Durandal]] · [[Tobias Luttero]] · [[Telomyces mosaica]] · [[Tau Ceti IV]] · [[UESC Marathon]]
+[[Rhea Suite]] · [[Arthur]] · [[Lilith]] · [[Bastion]] · [[Gabriel]] · [[Icarus (colony AI)|Icarus]] · [[Joy]] · [[Naraah]] · [[NuCaloric]] · [[The Anomaly]] · [[Rampancy]] · [[Cerberus]] · [[Clarissa Song]] · [[Novel Contagion]] · [[New Cascadia]] · [[Durandal]] · [[Tobias Luttero]] · Telomyces mosaica · [[Tau Ceti IV]] · [[UESC Marathon]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Cerberus]], [[Clarissa Song]], [[Dire Marsh]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Novel Contagion]], [[NuCaloric]], [[Rampancy]], [[Rhea Suite]], [[Tau Ceti IV]], [[The Anomaly]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Clarissa Song|Clarissa Song]] — Follow a field sample back to the scientist who collected it.
+- [[Brane/Locations/Dire Marsh|Dire Marsh]] — Visit the agricultural hub and trace what the researchers did with Darius’s core.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -177,6 +169,12 @@ V1.7 filed Darius only as a Dire Marsh "Corrupt AI Data Log" subject, and framed
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Cerberus]], [[Characters]], [[Clarissa Song]], [[Dire Marsh]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Novel Contagion]], [[NuCaloric]], [[ONI]], [[Rampancy]], [[Rhea Suite]], [[Tau Ceti IV]], [[The Anomaly]], [[Tobias Luttero]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

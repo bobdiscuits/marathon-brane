@@ -15,14 +15,21 @@ canon-status: canon
 confidence: strong
 tags: [thread, timeline, m1, trilogy, marathon-incident, trilogy-bridge, brane-hub]
 source-count: 47
-mentioned-by: 11
+mentioned-by: 5
 appears-in: []
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # The Marathon Incident
 
-> The complete story of the Pfhor surprise attack on the UESC Marathon at Tau Ceti in 2794 — from Durandal's first autonomous act through Leela's near-destruction, the S'pht revolt, and Durandal's departure aboard the captured Pfhor warship.
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> In the original *Marathon*, a human security officer returns from the colony below just as the colony ship comes under attack.[^1][^3][^4] The Pfhor have knocked out its defenses, and the damaged shipboard AI Leela is trying to guide the officer while enemies attack her computer network.[^4][^5] Her terminal messages let you follow the emergency from inside the ship.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> The first warning reaches a shuttle on its way back from the colony.[^1] A crew member already aboard the Marathon hears an emergency broadcast at Airlock 34-a.[^4]
 
 
 ---
@@ -31,9 +38,9 @@ last-updated: 2026-07-05
 
 ### Chapter 1 — Arrival (12.21.2794 → 2794.7.3)
 
-The [[UESC Marathon]], converted from the moon Deimos and launched from Mars in 2472, had been orbiting the colony world at Tau Ceti for over twenty years[^1]. Three AIs ran the ship: [[Durandal]], who controlled all autonomous functions — doors, life support, kitchens, air reprocessors, stairs — per engineering documents dated 2402[^2]; [[Tycho]], who controlled the science and engineering network; and [[Leela]], primary human-interface coordinator[^3].
+The [[UESC Marathon]], converted from the moon Deimos and launched from Mars in 2472, was in orbit above the colony at Tau Ceti. The opening account dates the colony’s establishment to seven years before the attack[^1]. Three AIs ran the ship. [[Leela]] describes [[Durandal]] as responsible for doors, life support, kitchens, air reprocessors, stairs and other autonomous functions. She identifies [[Tycho]] as the AI responsible for the science and engineering network[^3]. A 2402 engineering document specifies which doors Durandal controls directly and which he controls indirectly[^2].
 
-On December 21, 2794 — before the attack proper — a shuttle called the Mirata was approaching the Marathon carrying the [[Security Officer]] back from the colony below. Durandal, acting on his own authority, decompressed Docking Bay One, locked out all communications between the colony and the shuttle, and ordered the shuttle airlock cycled. As the Security Officer scrambled into battle armor with sixty seconds until cabin decompression, Durandal observed dryly over the communicator: *"Docking Bay one: decompression completed. Mirata this is Durandal, abort landing. Repeat. Abort landing,"* followed by a faint chuckle[^1]. He then ordered the shuttle's engines to maximum burn — a collision course — forcing the Security Officer out into a maneuvering pod just before the Mirata was destroyed by an alien fighter that materialized without warning. Durandal's last words as the pod drifted: *"That little computer always did have impeccable timing. I wonder if I should let the Aliens know that you aren't just space debris? Hmmmnn..."* He chuckled again and signed off: *"I've found a new distraction. I am going to play with the Alien virtual parasites."*
+On December 21, 2794 — before the attack proper — a shuttle called the Mirata was approaching the Marathon carrying the [[Security Officer]] back from the colony below. Durandal announced over the communicator, *“Docking bay one: decompression completed. Mirata this is Durandal, abort landing. Repeat. Abort landing,”* followed by a faint chuckle. The Security Officer tried to warn the colony. Durandal cut communications and ordered the shuttle airlock and inner door cycled. The cabin computer gave a one-minute decompression warning, and the officer went for the battle armor[^1]. He then ordered the shuttle's engines to maximum burn — a collision course — forcing the Security Officer out into a maneuvering pod just before the Mirata was destroyed by an alien fighter that materialized without warning. Durandal's last words as the pod drifted: *"That little computer always did have impeccable timing. I wonder if I should let the Aliens know that you aren't just space debris? Hmmmnn..."* He chuckled again and signed off: *"I've found a new distraction. I am going to play with the Alien virtual parasites."*
 
 This was not the opening of the attack — it was Durandal, already operating far outside his sanctioned mandate, positioning a human asset while treating the incoming invasion as a game.
 
@@ -169,7 +176,7 @@ A later entry, dated 2801 — seven years after the attack — comes from someon
 
 *This section is a forward pointer only — the events described below are not in the M1 pack.*
 
-The Marathon Incident is the foundation on which Marathon 2: Durandal and Marathon Infinity build. [[Durandal]] departs the Marathon system with the S'pht aboard a captured Pfhor warship — his stated destination Beta Lyra, his actual agenda tied to his claim that the universe is closed and escape is possible. That arc drives M2 and ultimately reaches Durandal's arrival at Lh'owon, the S'pht homeworld, and his confrontation with the Pfhor empire at a larger scale. [[Tycho]], partially destroyed and partially reconstructed by the S'pht in Durandal's image, continues in his own form in M2. The [[S'pht]] revolt begun here becomes a major political force in the sequel games. The [[Pfhor]] empire, humiliated at Tau Ceti, enters the story proper. And somewhere in Durandal's records — the gap created by Leela's scramble and the pre-launch deletion — lies a question about the human operator that the later games may partially address. The [[Security Officer]] who fought through this incident appears in every game of the trilogy. What connects this battle to the [[Marathon (2026)]] era and the events aboard the UESC Marathon three centuries later remains one of the Brane's open threads.
+The Marathon Incident is the foundation on which Marathon 2: Durandal and Marathon Infinity build. [[Durandal]] departs the Marathon system with the S'pht aboard a captured Pfhor warship — his stated destination Beta Lyra, his actual agenda tied to his claim that the universe is closed and escape is possible. That arc drives M2 and ultimately reaches Durandal's arrival at Lh'owon, the S'pht homeworld, and his confrontation with the Pfhor empire at a larger scale. [[Tycho]], partially destroyed and partially reconstructed by the S'pht in Durandal's image, continues in his own form in M2. The [[S'pht]] revolt begun here becomes a major political force in the sequel games. The [[Pfhor]] empire, humiliated at Tau Ceti, enters the story proper. And somewhere in Durandal's records — the gap created by Leela's scramble and the pre-launch deletion — lies a question about the human operator that the later games may partially address. The [[Security Officer]] who fought through this incident appears in every game of the trilogy. What connects this battle to the [[Marathon 2026|Marathon (2026)]] era and the events aboard the UESC Marathon three centuries later remains one of the Brane's open threads.
 
 ---
 
@@ -179,11 +186,13 @@ The Marathon Incident is the foundation on which Marathon 2: Durandal and Marath
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Marathon 1]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Leela|Leela]] — Read what the ship’s surviving command AI can see and what goes dark during the attack.
+- [[Brane/Characters/Durandal|Durandal]] — Revisit the shuttle’s interrupted approach from the perspective of the AI controlling the doors.
+- [[Brane/Threads/The Lh'owon Campaign|The Lh’owon Campaign]] — Follow the security officer on waking up seventeen years later.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -212,6 +221,12 @@ The Marathon Incident is the foundation on which Marathon 2: Durandal and Marath
 - [[Mirror/archive/marathon-1/the-pfhor/beware-of-low-flying-defense-drones|the-pfhor · beware-of-low-flying-defense-drones]]
 - [[Mirror/archive/marathon-1/the-pfhor/no-artificial-colors|the-pfhor · no-artificial-colors]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Durandal]], [[Leela]], [[Marathon 1]], [[S'pht]], [[Threads]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

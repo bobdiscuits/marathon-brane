@@ -56,5 +56,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Luca Caruso]]
+[[Brane/Characters/Luca Caruso|Luca Caruso]]
 <!-- CITEDBY:END -->

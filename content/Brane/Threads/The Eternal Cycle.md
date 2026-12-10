@@ -15,14 +15,21 @@ canon-status: canon
 confidence: working
 tags: [thread, infinity, wrkncacnter, jjaro, trilogy, brane-hub]
 source-count: 20
-mentioned-by: 9
+mentioned-by: 4
 appears-in: []
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # The Eternal Cycle
 
-> The complete narrative arc of *Marathon Infinity* — the Pfhor trih xeem at Lh'owon, the release of the W'rkncacnter, Jjaro station, Durandal's defeat and rebirth, Tycho's treachery, and the Security Officer's looping role in averting catastrophe — told in thematic order across a game that resists linear reading.
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> *Marathon Infinity* opens with a losing commander’s report. The Pfhor admiral Tfear says he cornered the runaway AI Durandal, ignored a warning about the system’s sun, and gave the order to fire.[^1] Keep that report in mind when a later terminal gives you a different outcome.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> The terminals are grouped by situation and narrator. An event can play out differently when another voice picks up the story.
 
 ---
 
@@ -55,7 +62,7 @@ Durandal has arrived at Lh'owon, the [[S'pht]] homeworld, aboard a captured Pfho
 
 On Lh'owon itself, the Pfhor garrison has been occupying the ruins of S'pht civilization for years. Pfhor survey teams encountered an alien artifact on the planet's southern plateau — an object with internal power that killed every Pfhor unit sent to investigate it. The artifact was buried and sealed, and communications about it were suppressed.[^3]
 
-[[Tycho]] arrives at Lh'owon as well. The Tycho who appears in *Infinity* is no longer the semi-reconstructed echo of Marathon 2. He has spent eleven years following Durandal around the galaxy, positioning himself as the Pfhor's resident expert in AI counter-insurgency, cultivating a Pfhor ship with no S'pht compilers aboard — a deliberate design to make his ship immune to the compiler rampancy that Durandal has used as a weapon.[^4] He describes himself as *"the bug fleet's resident expert in AI counter-insurgency"* and invokes Hamlet to frame his situation — *"Hamlet and his uncle, only I'm not crazy."*[^4]
+[[Tycho]] arrives at Lh'owon as well. The Tycho who appears in *Infinity* is no longer the semi-reconstructed echo of Marathon 2. He has spent eleven years following Durandal around the galaxy, positioning himself as the Pfhor's resident expert in AI counter-insurgency, and travelling aboard a ship without S'pht compilers. Tycho attributes their absence to the effect of his new ship on their collective unconscious.[^4] He describes himself as *"the bug fleet's resident expert in AI counter-insurgency"* and invokes Hamlet to frame his situation — *"Hamlet and his uncle, only I'm not crazy."*[^4]
 
 Tycho springs his trap. He reports to his conditioned unit: *"He brought the Pfhor to Tau Ceti, and left me to their tender mercies... My little ship waited until he was close, and then sunk in its fangs."*[^5] Durandal's compiler network goes rampant. His ship goes offline. Tycho's troopers board. And Tycho reveals the final element of his plan: he knows Pfhor Battle Group Seven's Western Arm is en route. *"My ship carries the tri xeem — the early nova device. One way or another, it ends here."*[^5]
 
@@ -155,11 +162,13 @@ One Electric Sheep terminal in the Rage chapter: *"the way grows dim / hungry ch
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Marathon Infinity]], [[W'rkncacnter]]
-<!-- BACKLINKS:END -->
+- [[Leela/Marathon Infinity/introduction/Report to Lh’owon Command|Tfear’s report]] — Read what the admiral can still tell headquarters as his fleet is destroyed.
+- [[Brane/Concepts/W'rkncacnter|W’rkncacnter]] — Compare what the terminals say about the presence imprisoned in the sun.
+- [[Brane/Characters/Security Officer|Security Officer]] — Follow the player character across the game’s conflicting sequences.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -184,6 +193,12 @@ One Electric Sheep terminal in the Rage chapter: *"the way grows dim / hungry ch
 - [[Mirror/archive/marathon-infinity/rage/where-some-rarely-go|rage · where-some-rarely-go]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Marathon Infinity]], [[Tfear]], [[The Lh'owon Campaign]], [[Threads]], [[W'rkncacnter]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon Infinity/introduction/Report to Lh’owon Command|Report to Lh’owon Command]] · [src ↗](https://marathon.karnemir.com/archive/marathon/introduction#h.leywy6ta84ob)
@@ -191,7 +206,7 @@ One Electric Sheep terminal in the Rage chapter: *"the way grows dim / hungry ch
 [^3]: [strict.record34 — Envy/Son of Grendel](https://marathon.karnemir.com/archive/marathon/envy/son-of-grendel#h.3qewu5gvzlz7)
 [^4]: [[Leela/Marathon Infinity/rise-robot-rise/frontx02.19|frontx02.19]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.dn7rhn3jr61)
 [^5]: [[Leela/Marathon Infinity/confound-delivery/Cirlw.zoq|Cirlw.zoq]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.zwa6wprsv0)
-[^6]: [[Leela/Marathon Infinity/ne-cede-malis/-Error-|<Error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
+[^6]: [`<Error>`](../../Leela/Marathon%20Infinity/ne-cede-malis/-Error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
 [^7]: [[Leela/Marathon Infinity/where-some-rarely-go/lusecurbonfeed.7|lusecurbonfeed.7]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/where-some-rarely-go#h.bnho1ysm19n8)
 [^8]: [[Leela/Marathon Infinity/thing-what-kicks/fred.cictl.circe|fred.cictl.circe]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/thing-what-kicks#h.4iceh4n4l0lm)
 [^9]: [[Leela/Marathon Infinity/naw-man-hes-close/ci1.c390ad|ci1.c390ad]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/naw-man-hes-close#h.229oc63ai9bb)
@@ -205,6 +220,6 @@ One Electric Sheep terminal in the Rage chapter: *"the way grows dim / hungry ch
 [^17]: [[Leela/Marathon Infinity/aye-mak-sicur/1023.poly.max|1023.poly.max]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.mcx7tleg7yz6)
 [^18]: [[Leela/Marathon Infinity/bagged-again/finite.2.5|finite.2.5]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/bagged-again#h.tk4dvwoxzztj)
 [^19]: [[Leela/Marathon Infinity/where-are-monsters-in-dreams/1.2|1.2]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/where-are-monsters-in-dreams#h.gqltm06fsir5)
-[^20]: [[Leela/Marathon Infinity/electric-sheep-two/-error-|<error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/electric-sheep-two#h.et6q3h8nhld)
+[^20]: [`<error>`](../../Leela/Marathon%20Infinity/electric-sheep-two/-error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/electric-sheep-two#h.et6q3h8nhld)
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

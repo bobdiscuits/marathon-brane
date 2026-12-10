@@ -45,5 +45,5 @@ The grid needs the yrro(farcast) pattern chips to function.  The Pfhor have rec
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Jjaro]] · [[Pfhor]] · [[Trih Xeem]] · [[Yrro]]
+[[Jjaro]] · [[Marathon Infinity]] · [[Pfhor]] · [[Trih Xeem]] · [[Yrro]]
 <!-- CITEDBY:END -->

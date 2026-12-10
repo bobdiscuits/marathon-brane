@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, species, trilogy, m1, m2, infinity, spht, trilogy-bridge, brane-hub]
 source-count: 56
-mentioned-by: 24
+mentioned-by: 22
 appears-in: [m1, m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: ["[[Durandal]]", "[[Robert Blake]]", "[[Tycho]]", "[[Yrro]]"]
 ---
 
 # S'pht
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> The S’pht are the cyborgs attacking the Marathon’s computers in the first game.[^1][^3] They serve under compulsion. Durandal, one of the ship’s AIs, learns that the Pfhor control their mechanical bodies from aboard the invading vessel.[^6][^7]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Enslaved cyborg species native to Lh'owon — called "compilers" by humans — who served as the Pfhor's computer-warfare arm across the trilogy: attacking the Marathon's nets in M1, forming the core of Durandal's long campaign on their own homeworld in M2, and achieving partial freedom at Lh'owon's end before the S'pht'Kr's return finishes what the enslaved clans could not.
 
@@ -31,7 +38,7 @@ members: ["[[Durandal]]", "[[Robert Blake]]", "[[Tycho]]", "[[Yrro]]"]
 
 **Biological nature: cyborgs, not machines.** The only autopsy conducted on a S'pht specimen — "almost completely destroyed" — established that they are cyborgs: "The biological component of the compiler is so closely linked to the machine that it could never survive without it. The compiler's actual body is very small, resembling closely a mammalian brain, except that the neurons are much finer and far more complex."[^2] The biological organ is entirely dependent on the mechanical chassis; the two cannot be separated.
 
-**Role in the Pfhor invasion: attacking the Computer Net.** From the first moments of the attack, the S'pht function as the Pfhor's computer-warfare arm. Leela reports: "the S'pht attacks on my defenses have been largely successful. I am in grave danger of failure within the next few hours."[^3] Durandal observes that his rampancy was what let him "communicate with the Pfhor and the S'pht" where Leela could not.[^4] The narrator writing in 2801 confirms: "her efforts were cut off by the compilers and by Durandal."[^5]
+**Role in the Pfhor invasion: attacking the Computer Net.** From the first moments of the attack, the S'pht function as the Pfhor's computer-warfare arm. Leela reports: "the S'pht attacks on my defenses have been largely successful. I am in grave danger of failure within the next few hours."[^3] Leela attributes Durandal’s ability to communicate with the Pfhor and the S'pht to his rampancy. She says she has been unable to reach them.[^4] The narrator writing in 2801 confirms: "her efforts were cut off by the compilers and by Durandal."[^5]
 
 **Enslaved status and control mechanism.** The S'pht are an enslaved client race, but their control method is specific and architecturally important. Durandal reports: "They are controlled through their mechanical exoskeleton by a cyborg Pfhor onboard the Alien ship. This mutant Pfhor is able to direct the actions of thousands of S'pht simultaneously."[^6] Control is centralized through a single controller entity aboard the Pfhor vessel; the S'pht do not operate autonomously under Pfhor command. Durandal notes that the S'pht were subjugated "by force" — in contrast to other client races held "by fear."[^7]
 
@@ -209,12 +216,6 @@ members: ["[[Durandal]]", "[[Robert Blake]]", "[[Tycho]]", "[[Yrro]]"]
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Drinniol]], [[Durandal]], [[F'lickta]], [[Jjaro]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Pfhor]], [[Pthia]], [[Robert Blake]], [[S'pht'Kr]], [[Security Officer]], [[The Eternal Cycle]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Tycho]], [[W'rkncacnter]], [[Yrro]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -259,6 +260,19 @@ members: ["[[Durandal]]", "[[Robert Blake]]", "[[Tycho]]", "[[Yrro]]"]
 - [[Mirror/archive/marathon-infinity/rage/thing-what-kicks|rage · thing-what-kicks]]
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Threads/The Marathon Incident|The Marathon Incident]] — Follow the fight for the ship’s computers from the moment Leela comes back online.
+- [[Brane/Locations/Lh'owon|Lh’owon]] — See the S’pht homeworld and the history that predates their captivity.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Drinniol]], [[Durandal]], [[F'lickta]], [[Factions]], [[Jjaro]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Pfhor]], [[Pthia]], [[Robert Blake]], [[S'pht'Kr]], [[Security Officer]], [[The Eternal Cycle]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Tycho]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -311,11 +325,11 @@ members: ["[[Durandal]]", "[[Robert Blake]]", "[[Tycho]]", "[[Yrro]]"]
 [^47]: [[Leela/Marathon Infinity/aye-mak-sicur/por.fin|por.fin]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.vhyyhe31mzjl)
 [^48]: [[Leela/Marathon 2 - Durandal/all-roads-lead-to-sol/tranced.Finale-0-05-|tranced.Finale<0-05>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/all-roads-lead-to-sol#h.7o7tp1oqpbig)
 [^49]: [[Leela/Marathon 2 - Durandal/feel-the-noise/--cge-wrought-507g2.4149r-|//cge-wrought<507g2.4149r>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/feel-the-noise#h.djjib9zh1vup)
-[^50]: [[Leela/Marathon 2 - Durandal/kill-your-television/gv0-i6tck-[24 2h26u njk==tp12t1|gv0-i6tck\[24 2h26u njk==tp12t1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty)
+[^50]: [gv0-i6tck\[24 2h26u njk==tp12t1](../../Leela/Marathon%202%20-%20Durandal/kill-your-television/gv0-i6tck-%5B24%202h26u%20njk==tp12t1.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty)
 [^51]: [[Leela/Marathon Infinity/bagged-again/finite.2.5|finite.2.5]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/bagged-again#h.tk4dvwoxzztj)
 [^52]: [[Leela/Marathon 2026/cryo-archive/Alien History (w97mds)|Alien History]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.w97mdsr8fxt7)
 [^53]: [[Leela/Marathon 2026/cryo-archive/Alien History (7xyfuj)|Alien History]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.7xyfujng9ro1)
-[^54]: [[Leela/Marathon 2 - Durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay/-redirecting- -49e 94f9c4|<redirecting> &49e 94f9c4]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay#h.sylzd835uwg4)
+[^54]: [`<redirecting> &49e 94f9c4`](../../Leela/Marathon%202%20-%20Durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay/-redirecting-%20-49e%2094f9c4.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/if-i-had-a-rocket-launcher-id-make-somebody-pay#h.sylzd835uwg4)
 [^55]: [[Leela/Marathon Infinity/acme-station/-dlci3.ci3.21-|<dlci3.ci3.21>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/acme-station#h.mp0d86b5n35l)
 [^56]: [UESCTerm 802.11 — Epilogue](https://marathon.karnemir.com/archive/marathon-2/epilogue)
 

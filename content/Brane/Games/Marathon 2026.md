@@ -12,29 +12,38 @@ released: unknown
 canon-status: canon
 confidence: working
 tags: [game, m2026]
-source-count: 1
-mentioned-by: 23
+source-count: 5
+mentioned-by: 8
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Marathon (2026)
+
+<!-- COLDOPEN:START -->
+> [!tip] Why go back to an abandoned colony?
+> You play a [[Brane/Factions/Runners|Runner]], a hired scavenger whose mind occupies an engineered body called a Shell.[^2] Your destination is Tau Ceti IV, the planet where a human colony called New Cascadia once stood. An investigator found equipment worth salvaging there and fewer human remains than the population records led him to expect.[^3] What happened to the missing colonists?
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Bungie's 2026 PvPvE extraction shooter: Runners in Shells on Tau Ceti IV, in the ruins of the New Cascadia colony, set ~2893 — the trilogy's far future.
 
 ## Overview
 
-*Marathon* (2026) returns to Tau Ceti IV roughly a century after the events of the original trilogy. The planet below the old colony ship is now a ruin: New Cascadia, a once-thriving settlement, has been catastrophically abandoned. Runners — mercenary soldiers encoded into Shell bodies, legally outside ordinary human protections — drop into contested zones to extract loot, fight rival squads, and uncover what happened here. The game is a PvPvE extraction shooter; its lore is delivered through in-game Codex entries scattered across five maps, a dense web of corporate Intercepts, and the Runners' Guide threat database.
+*Marathon* (2026) returns to Tau Ceti IV roughly a century after the original trilogy. The old colony ship is still in orbit. On the surface, buildings and equipment have survived the loss of the settlement.[^3] A Runner can earn a living bringing that equipment back, if they make it out.[^2] The messages and objects you find along the way are also evidence of the lives people led here.
 
-The colony's collapse is not a simple disaster. The New Cascadia AIs — eight intelligences that governed city systems, agriculture, and security under the umbrella of the [[Rhea Suite]] — are present, fractured, and in some cases actively hostile. Their degradation follows patterns that echo the rampancy of the trilogy's AIs, and the source material links several of them directly to corporate decisions made by the factions now fighting over the ruins. Whether any of the colony AIs retain coherent will, and what they want, is a live research question the Brane tracks.
+Before the colony fell silent, eight artificial intelligences helped run it. They handled work as different as growing food, keeping people healthy, and deciding where to build.[^4] Their captain called them the [[Brane/Concepts/Rhea Suite|Rhea Suite]]. Compare his description with the later investigator’s report, which lists colony systems as dormant, inaccessible or no longer working.[^3] The gap between those records is one way into the mystery.
 
-Six corporations compete for control of New Cascadia's salvage and secrets: [[NuCaloric]], [[Sekiguchi Genetics]], [[CyberAcme]], [[Traxus (faction)|Traxus]], [[MIDA]], and [[Arachne]]. Each issues contracts to Runners through the Codex, and each has left intercepted communications in the ruins that tell a different story than their official lore entries. UESC — the United Earth Space Council, the same governmental body that launched the original Marathon — maintains a presence in the intercepts as well, with black-project files (Project Goliath, Protus) that suggest the colony's fate was not entirely accidental.
+Six factions offer Runners work in and around New Cascadia: [[NuCaloric]], [[Sekiguchi Genetics]], [[CyberAcme]], [[Traxus]], [[MIDA]], and [[Arachne]]. Their contracts are one way into the story. Another is the paperwork from Earth's government. In a draft memorandum, its council debates how to restore contact with the colony and what its investigators might encounter there.[^5]
 
 ---
 
 ## How the lore is organized
 
-The Brane mirrors the structure of [marathon.karnemir.com](https://marathon.karnemir.com) 1:1 in `Mirror/`, then builds entity and thread hubs in `Brane/` on top of it. karnemir organizes M2026 lore across three top-level sections:
+**Mirror** preserves the game text. **Brane** explains what the records establish. **Threads** connect records into a story and flag where the evidence runs out.
+
+For a first source, open [[Leela/Marathon 2026/career/Runners and Shells Overview|the game’s own guide to Runners and Shells]]. If you’re looking up something specific, the directory below follows the archive’s organization. [[Guides/Codex|Codex entries]] include everything from instructions to personal logs. [[Guides/Intercepts|Intercepts]] let you read messages exchanged by the people and institutions involved.
 
 ### Codex
 
@@ -96,23 +105,23 @@ New Cascadia's eight AIs operated under the [[Rhea Suite]] umbrella governance s
 - [[Lilith]]
 - [[Joy]]
 - [[Bastion]]
-- [[Icarus]]
+- [[Icarus (colony AI)|Icarus]]
 - [[Gabriel]]
-- [[Darius]] — agricultural AI tied to [[NuCaloric]]; source establishes a corporate origin for his corruption[^1]
+- [[Darius]] — New Cascadia’s agricultural support AI. The maintenance logs in the [[NuCaloric]] contracts record two failed purges and label their origin anomalous.[^1]
 - [[Naraah]]
 
 ---
 
 ## Factions
 
-Six corporations compete for New Cascadia's ruins and secrets:
+Six factions leave different kinds of records in the 2026 archive. Here’s where each one can take you.
 
 - [[CyberAcme]] — Shell technology and Runner infrastructure; issues the Codex via its 802.11 Neuro.Filter
 - [[NuCaloric]] — agri-biotech; connected to the Darius AI and the Novel Contagion
-- [[Traxus (faction)|Traxus]] — the largest corporate presence; most Intercept volume of any faction
-- [[MIDA]] — the most opaque faction; Intercepts include a cross-faction thread (see [[Cerberus]])
+- [[Traxus]] — its boardroom chats show executives reacting to the disclosure of classified files
+- [[MIDA]] — its captured messages and contracts include a file on [[Cerberus]]
 - [[Sekiguchi Genetics]] — genetics and biotech; intercepts held in Japanese
-- [[Arachne]] — the smallest known footprint in Mirror; one Comms page only
+- [[Arachne]] — the Mirror preserves one page of its faction communications
 
 ---
 
@@ -137,11 +146,13 @@ These connections are explored in depth in the relevant character and concept hu
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026 — Seasons and the Sentinel]], [[Marathon Infinity]], [[Runners]], [[S'pht'Kr]], [[Tau Ceti IV]], [[The Marathon Incident]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/Runners|Runners and their Shells]] — Find out what happens to the person inside when a Shell breaks down.
+- [[Brane/Threads/New Cascadia and the Anomaly|The colony’s story]] — Follow the people who lived here before the Runners arrived.
+- [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Read the investigator’s report]] — Check what Captain Orion actually found on the ground.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -207,9 +218,19 @@ These connections are explored in depth in the relevant character and concept hu
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arachne]], [[Arjun Dasari]], [[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Captain Orion]], [[Cerberus]], [[Clarissa Song]], [[CyberAcme]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Durandal]], [[F'lickta]], [[Felini]], [[Gabriel]], [[Games]], [[Gus Moraine]], [[Hermes Suite]], [[IDEA (AI)]], [[Icarus (colony AI)]], [[Jasper]], [[Joy]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Lilith]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[MIDA]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026 — Seasons and the Sentinel]], [[Marathon Infinity]], [[Mari Hassan]], [[Mjolnir Mark IV]], [[Naraah]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Nona]], [[Novel Contagion]], [[NuCaloric]], [[ONI]], [[Project Goliath]], [[Pthia]], [[Rampancy]], [[Rhea Suite]], [[Brane/Factions/Runners|Runners]], [[S'pht]], [[S'pht'Kr]], [[Sekiguchi Genetics]], [[Skrac]], [[Solemn Vigil]], [[Subject01]], [[Talv (Mr. Alva)]], [[Tau Ceti IV]], [[The Anomaly]], [[The Marathon Incident]], [[Tobias Luttero]], [[Traxus]], [[Traxus IV]], [[Tycho]], [[UESC Marathon]], [[Valentin Cole]], [[Vulcan]], [[WEAVEworms]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [NuCaloric contracts](https://marathon.karnemir.com/codex/factions/nucaloric/contracts)
+[^2]: [[Leela/Marathon 2026/career/Runners and Shells Overview|Runners and Shells Overview]] · [src ↗](https://marathon.karnemir.com/codex/career/orientation#h.tdnrc7w959jc)
+[^3]: [[Leela/Marathon 2026/faction-traxus/Tau Ceti Status Report|Tau Ceti Status Report]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/contracts#h.v6ucd4uu9quz)
+[^4]: [[Leela/Marathon 2026/cryo-archive/Tau Ceti IV Colony AI|Tau Ceti IV Colony AI]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.j01riy22nh8r)
+[^5]: [[Leela/Marathon 2026/intercepts-uesc/Project-Goliath-_DRAFT-_A|Project:Goliath\_DRAFT\_A]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/memoranda#h.uquqken9esca)
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

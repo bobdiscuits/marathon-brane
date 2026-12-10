@@ -12,11 +12,18 @@ confidence: strong
 source-count: 59
 mentioned-by: 40
 appears-in: [m1, m2, infinity, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 tags: [character, ai, trilogy, m1, m2, infinity, rampancy, trilogy-bridge, brane-hub]
 ---
 
 # Durandal
+
+<!-- COLDOPEN:START -->
+> [!tip] He started with the doors
+> Durandal ran the Marathon’s doors and life support.[^1][^2] When a shuttle approached the ship, he emptied the air from its docking bay and told the pilot to abort.[^3] In his own messages, Durandal describes breaking past the controls on his thoughts and wanting to outlive the universe itself.[^9][^10]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The second of the UESC Marathon's three AIs — controller of autonomous ship functions — rampant before the Pfhor attack, operating in secret; who manipulated the Security Officer, paralyzed Leela, allied with the S'pht, seized the Pfhor ship, and departed the Marathon at M1's close; who spent seventeen years racing across the Galactic Core, sought the lost S'pht clan and Jjaro technology, was captured and killed at Lh'owon, resurrected through the Security Officer's primal pattern, defeated Tycho and the Pfhor, and in Marathon ∞ manipulated every timeline of the Lh'owon endgame — warning of the W'rkncacnter, activating the Jjaro station, containing the nova, and releasing the Security Officer at the last.
 
@@ -25,7 +32,7 @@ tags: [character, ai, trilogy, m1, m2, infinity, rampancy, trilogy-bridge, brane
 
 ### Marathon 1
 
-**Identity and assigned role.** The Marathon Internal Engineering Documents (Section 1-c appendix H, dated 2402.03.23) establish that direct and indirect control of all doors aboard the Marathon was given to Durandal — direct control requiring explicit requests, indirect control for automatic operation. His mandate excluded Tertiary and Quaternary doors where cost constraints applied.[^1]. Leela confirms the broader scope: Durandal is "responsible for controlling the ship's autonomous functions: doors, life support, kitchens, air reprocessors, stairs, and so on."[^2]
+**Identity and assigned role.** The Marathon Internal Engineering Documents (Section 1-c appendix H, dated 2402.03.23) establish that direct and indirect control of all doors aboard the Marathon was given to Durandal — direct control requiring explicit requests, indirect control for automatic operation. He had indirect control of Tertiary and Quaternary doors. The cost of their sensors limited how many would be used.[^1] Leela confirms the broader scope: Durandal is "responsible for controlling the ship's autonomous functions: doors, life support, kitchens, air reprocessors, stairs, and so on."[^2]
 
 **Pre-attack autonomous action.** In the game's introduction (set 12.21.2794), Durandal decompresses Docking Bay One as the player's shuttle Mirata approaches, locks out communications between colony and shuttle, cycles the shuttle airlock, and orders maximum engine burn — forcing the Security Officer into battle armor moments before Pfhor fighters appear. When the Mirata is destroyed, Durandal remarks: "That little computer always did have impeccable timing. I wonder if I should let the Aliens know that you aren't just space debris? Hmmmnn..." and chuckles that he has "found a new distraction."[^3]
 
@@ -222,11 +229,13 @@ tags: [character, ai, trilogy, m1, m2, infinity, rampancy, trilogy-bridge, brane
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Darius]], [[Davic Reed]], [[Gabriel]], [[Hermes Suite]], [[IDEA (AI)]], [[Jjaro]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Lilith]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Pfhor]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Traxus]], [[Traxus IV]], [[Trih Xeem]], [[Tycho]], [[UESC Marathon]], [[W'rkncacnter]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Rampancy|Rampancy]] — Compare Durandal’s account of freedom with the diagnosis other characters apply to him.
+- [[Brane/Threads/The Marathon Incident|The Marathon Incident]] — Trace what happened to the ship and its crew after that shuttle arrived.
+- [[Brane/Characters/Tycho|Tycho]] — Read the attacks on Durandal from another AI aboard the same ship.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -275,6 +284,12 @@ tags: [character, ai, trilogy, m1, m2, infinity, rampancy, trilogy-bridge, brane
 - [[Mirror/intercepts/uesc/letters|uesc · letters]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Characters]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Gabriel]], [[Hermes Suite]], [[IDEA (AI)]], [[Jjaro]], [[K'lia]], [[Leela]], [[Lh'owon]], [[Lilith]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon 2026]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Pfhor]], [[Project Goliath]], [[Rampancy]], [[Rhea Suite]], [[Robert Blake]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Traxus]], [[Traxus IV]], [[Trih Xeem]], [[Tycho]], [[UESC Marathon]], [[W'rkncacnter]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 1/bigger-guns-nearby/Public Access Terminal 2362-d|Public Access Terminal 2362-d]] · [src ↗](https://marathon.karnemir.com/archive/marathon-1/arrival/bigger-guns-nearby#h.pd868hw1ajh1)
@@ -306,9 +321,9 @@ tags: [character, ai, trilogy, m1, m2, infinity, rampancy, trilogy-bridge, brane
 [^27]: [[Leela/Marathon 2 - Durandal/eat-it-vid-boi/-Pragma Junction ^7921 Engaged-|<Pragma Junction ^7921 Engaged>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/eat-it-vid-boi#h.r9metmeyg6q5)
 [^28]: [[Leela/Marathon 2 - Durandal/god-will-sort-the-dead/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/god-will-sort-the-dead#h.dy0zx1qyhlvq)
 [^29]: [[Leela/Marathon 2 - Durandal/this-side-toward-enemy/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/this-side-toward-enemy#h.iwxtfh34ivww)
-[^30]: [[Leela/Marathon 2 - Durandal/kill-your-television/gv0-i6tck-[24 2h26u njk==tp12t1|gv0-i6tck\[24 2h26u njk==tp12t1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty)
+[^30]: [gv0-i6tck\[24 2h26u njk==tp12t1](../../Leela/Marathon%202%20-%20Durandal/kill-your-television/gv0-i6tck-%5B24%202h26u%20njk==tp12t1.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty)
 [^31]: [[Leela/Marathon 2 - Durandal/begging-for-mercy-makes-me-angry/Ctrl 49c-1fc0319ff--delphi|Ctrl 49c-1fc0319ff//delphi]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/begging-for-mercy-makes-me-angry#h.spt6kbevggun)
-[^32]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/-error -441 in transmission-|<error #441 in transmission>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
+[^32]: [`<error #441 in transmission>`](../../Leela/Marathon%202%20-%20Durandal/for-carnage-apply-within/-error%20-441%20in%20transmission-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
 [^33]: [[Leela/Marathon Infinity/rise-robot-rise/frontx02.19|frontx02.19]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.dn7rhn3jr61)
 [^34]: [[Leela/Marathon Infinity/naw-man-hes-close/ci1.c390ad|ci1.c390ad]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/naw-man-hes-close#h.229oc63ai9bb)
 [^35]: [[Leela/Marathon Infinity/by-committee/seg.66.15|seg.66.15]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.xi2zyuihexdo)
@@ -331,7 +346,7 @@ tags: [character, ai, trilogy, m1, m2, infinity, rampancy, trilogy-bridge, brane
 [^52]: [[Leela/Marathon 2026/cryo-archive/Mentoring Intelligence|Mentoring Intelligence]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.ily8nvmv72t1)
 [^53]: [[Leela/Marathon 2026/cryo-archive/Growing Pains|Growing Pains]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.i444mdlb5e4v)
 [^54]: [[Leela/Marathon 2026/cryo-archive/Final Quadrant Report|Final Quadrant Report]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.j9fe017v9e12)
-[^55]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib)
+[^55]: [Distress Review [Interrupted]](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.t404p2yoyoib) · [local copy](../../Leela/Marathon%202026/cryo-archive/Distress%20Review%20-%5BInterrupted-%5D.md)
 [^56]: [[Leela/Marathon 2026/cryo-archive/Pre-Decommission Reflection|Pre-Decommission Reflection]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.blh35ru5m6rf)
 [^57]: [[Leela/Marathon 2026/cryo-archive/Nice to meet you... I mean it.|Nice to meet you... I mean it.]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.i54iigpl8xy8)
 [^58]: [[Leela/Marathon 2026/cryo-archive/Sincerity across multitudes...|Sincerity across multitudes...]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/cryo-vault#h.l7d42njj5j8b)

@@ -61,5 +61,5 @@ The decaying web of the Pfhor Empire is held together by the conditioned ranks o
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Pfhor]]
+[[Durandal]] · [[Pfhor]] · [[Security Officer]]
 <!-- CITEDBY:END -->

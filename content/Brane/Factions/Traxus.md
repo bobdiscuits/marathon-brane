@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, corporation, traxus, m2026, trilogy]
 source-count: 44
-mentioned-by: 18
+mentioned-by: 15
 appears-in: [m1, codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: ["[[Vulcan]]"]
 ---
 
 # Traxus OffWorld Industries
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> Traxus began as a maker of intelligent machines and expanded into Martian mining.[^28][^29] By the time humanity built the colony ship Marathon, Traxus engineers were laying its hull alongside government crews.[^7] The company also has a voice in the 2026 game through its AI representative, Vulcan.[^4]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The most powerful private corporation in human history — industrial megacorp, AI manufacturer, and space-mining titan — that built the UESC Marathon's propulsion and hull systems, manufactured the Hermes and Rhea AI suites, and in M2026's present day pursues aggressive salvage and technology claims on Tau Ceti IV using hired Runners and strategic UESC leverage.
 
@@ -32,7 +39,7 @@ members: ["[[Vulcan]]"]
 **Famine response and Sol-wide presence.** Colony-era curriculum teaches that during the mid-2360s famine, "corporations like NuCaloric and Traxus refused to sit by and do nothing," positioning Traxus alongside NuCaloric as humanitarian actors in the crisis.[^6]
 
 
-**Role in the Marathon mission.** Traxus played a central role in the UESC Marathon's construction. Colony-era school curriculum states that "In 2408, UESC and Traxus engineers laid the first hull segments of the UESC Marathon," with Traxus Offworld Industries providing "many of the raw materials, work force, and engineering skills to build the Marathon itself."[^7] The ship's propulsion and sensor systems bear Traxus model designations: **3 x Traxus C2M ACRA Fusion Thrusters**, **2 x Traxus K1S fusion reactors**, and two radar units designated **TOI/VLR-22F** and **TOI/VLR-26C(L)**.[^8] Traxus is named alongside NuCaloric and CyberAcme as one of the three principal corporate partners in a UESC draft welcome document for the Marathon mission.[^22]
+**Role in the Marathon mission.** Traxus played a central role in the UESC Marathon's construction. Colony-era school curriculum states that "In 2408, UESC and Traxus engineers laid the first hull segments of the UESC Marathon," with Traxus Offworld Industries providing "many of the raw materials, work force, and engineering skills to build the Marathon itself."[^7] The ship's propulsion and sensor systems bear Traxus model designations: **3 x Traxus C2M ACRA Fusion Thrusters**, **2 x Traxus K1S fusion reactors**, and two radar units designated **TOI/VLR-22F** and **TOI/VLR-26C(L)**.[^8] A UESC draft welcome document for the Marathon mission names Traxus OffWorld Industries, CyberAcme Systems and NuCaloric Agricultural among the project’s partners.[^22]
 
 **Manufacture of the Hermes suite (ship AI).** The three ship-based AIs — Leela, Tycho, and Durandal — were manufactured by Traxus OffWorld Industries. Their specifications as recorded by Captain di Roxas: Type: Strong; Logic Core size: 64 RB; Manufacturer: Traxus OffWorld Industries; Inception date: 2409; Series: Traxus IX-A; Family suite: Hermes.[^9] Di Roxas described them as "the strongest Artificial Intelligences ever produced by Traxus OffWorld Industries" at the time of the Marathon's construction.[^9]
 
@@ -145,13 +152,7 @@ members: ["[[Vulcan]]"]
 
 ## Cross-references
 
-[[Vulcan]] · [[Traxus IV]] · [[Rhea Suite]] · [[Hermes Suite]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[CyberAcme]] · [[NuCaloric]] · [[Sekiguchi Genetics]] · [[The Anomaly]] · [[New Cascadia]] · [[Bahar Saman]] · [[Euclides Carron]] · [[Davic Reed]] · [[Dr. Bernard Strauss]] · [[Domonkos Szarka]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Bastion]], [[CyberAcme]], [[Hermes Suite]], [[MIDA]], [[Marathon 2026]], [[New Cascadia]], [[Nona]], [[NuCaloric]], [[Project Goliath]], [[Rhea Suite]], [[Runners]], [[Sekiguchi Genetics]], [[Tau Ceti IV]], [[Traxus IV]], [[Vulcan]]
-<!-- BACKLINKS:END -->
+[[Vulcan]] · [[Traxus IV]] · [[Rhea Suite]] · [[Hermes Suite]] · [[UESC Marathon]] · [[Leela]] · [[Tycho]] · [[Durandal]] · [[CyberAcme]] · [[NuCaloric]] · [[Sekiguchi Genetics]] · [[The Anomaly]] · [[New Cascadia]] · Bahar Saman · Euclides Carron · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Bernhard Strauss|Dr. Bernard Strauss]] · Domonkos Szarka
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -174,6 +175,19 @@ members: ["[[Vulcan]]"]
 - [[Mirror/intercepts/uesc/memoranda|uesc · memoranda]]
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Vulcan|Vulcan]] — Meet the AI that speaks for the company when it deals with Runners.
+- [[Brane/Locations/UESC Marathon|UESC Marathon]] — Follow the engineers’ work from the first hull segments to a ship capable of carrying a colony.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Bastion]], [[CyberAcme]], [[Factions]], [[Hermes Suite]], [[MIDA]], [[Marathon 2026]], [[New Cascadia]], [[Nona]], [[NuCaloric]], [[Project Goliath]], [[Rhea Suite]], [[Brane/Factions/Runners|Runners]], [[Sekiguchi Genetics]], [[Tau Ceti IV]], [[Traxus IV]], [[Vulcan]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -202,7 +216,7 @@ members: ["[[Vulcan]]"]
 [^23]: [[Leela/Marathon 2026/cryo-archive/Tau Ceti IV Colonization|Tau Ceti IV Colonization]] · [src ↗](https://marathon.karnemir.com/codex/world/cryo-archive/collectibles#h.lxyohgajlec)
 [^24]: [[Leela/Marathon 2026/faction-traxus/Market Disruption|Market Disruption]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/limited-contracts#h.98sjgcbomtmr)
 [^25]: [[Leela/Marathon 2026/faction-traxus/Concept Validation|Concept Validation]] · [src ↗](https://marathon.karnemir.com/codex/factions/traxus/limited-contracts#h.fyt2gf5ih6v5)
-[^26]: [[Leela/Marathon 2026/faction-mida/Work Order -135239|Work Order #135239]] · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.buzu186ohym2)
+[^26]: [`Work Order #135239`](../../Leela/Marathon%202026/faction-mida/Work%20Order%20-135239.md) · [src ↗](https://marathon.karnemir.com/codex/factions/mida/contracts#h.buzu186ohym2)
 [^27]: [[Leela/Marathon 2026/perimeter/Radio Comms Transcript|Radio Comms Transcript]] · [src ↗](https://marathon.karnemir.com/codex/world/perimeter/collectibles#h.31qg3f1c8e1c)
 [^28]: [[Leela/Marathon 2026/intercepts-traxus/THE GENESIS (FOUNDING)|THE GENESIS (FOUNDING)]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/index#h.a63zld8r5v0g)
 [^29]: [[Leela/Marathon 2026/intercepts-traxus/THE HARVEST (EARLY YEARS)|THE HARVEST (EARLY YEARS)]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/index#h.j6xw1tmi9v7e)

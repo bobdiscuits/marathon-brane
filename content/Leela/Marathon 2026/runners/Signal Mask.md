@@ -56,5 +56,5 @@ HISTORY: ROOK's SIGNAL MASK is relatively new. Pure back-channel RUNNER tech hac
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Tau Ceti IV]]
+[[Marathon 2026 — Seasons and the Sentinel]] · [[Brane/Factions/Runners|Runners]] · [[Tau Ceti IV]]
 <!-- CITEDBY:END -->

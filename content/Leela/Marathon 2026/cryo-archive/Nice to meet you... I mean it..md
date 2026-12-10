@@ -166,5 +166,5 @@ DURANDAL 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Rampancy]] · [[Runners]] · [[Tau Ceti IV]] · [[Traxus]] · [[Tycho]] · [[UESC Marathon]]
+[[Durandal]] · [[Rampancy]] · [[Brane/Factions/Runners|Runners]] · [[Tau Ceti IV]] · [[Traxus]] · [[Traxus IV]] · [[Tycho]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

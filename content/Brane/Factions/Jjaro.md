@@ -11,13 +11,20 @@ canon-status: canon
 confidence: working
 tags: [faction, species, trilogy, precursor, jjaro, key-lore]
 source-count: 17
-mentioned-by: 18
+mentioned-by: 16
 appears-in: [m2]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: []
 ---
 
 # Jjaro
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> The Jjaro disappeared millions of years before the events of the games. They left civilian and military outposts on moons across the galaxy.[^1] Two shipboard AIs, Durandal and Tycho, can look at the same story about a disappearing moon and disagree about whether it points to one of those outposts.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > An ancient and vanished race — disappeared millions of years ago — whose galactic outposts seeded the known world, whose plundered ruins underpinned the Pfhor empire, and whose language named the weapon capable of detonating a star. The deepest structural layer beneath S'pht history, Pfhor technology, and the W'rkncacnter's imprisonment at Lh'owon.
 
@@ -209,12 +216,6 @@ This establishes that Durandal had ten thousand years of unsupervised access to 
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Drinniol]], [[Durandal]], [[K'lia]], [[Lh'owon]], [[Marathon Infinity]], [[Nakh]], [[Pfhor]], [[S'pht]], [[S'pht'Kr]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[W'rkncacnter]], [[Yrro]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -236,6 +237,19 @@ This establishes that Durandal had ten thousand years of unsupervised access to 
 - [[Mirror/archive/marathon-infinity/rage/acme-station|rage · acme-station]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Locations/K'lia|K’lia]] — Follow the moon’s journey in the S’pht clans’ own account.
+- [[Brane/Factions/Drinniol|Drinniol]] — See what Tycho says happened when a Pfhor scientist tried using a surviving piece of Jjaro technology.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Drinniol]], [[Durandal]], [[Factions]], [[K'lia]], [[Lh'owon]], [[Marathon Infinity]], [[Nakh]], [[Pfhor]], [[S'pht]], [[S'pht'Kr]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[W'rkncacnter]], [[Yrro]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/traxIV-40c-40c- 48c-48c-|traxIV<40c<40c> 48c<48c>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.fu34bojncrux)
@@ -252,7 +266,7 @@ This establishes that Durandal had ten thousand years of unsupervised access to 
 [^12]: [[Leela/Marathon 2 - Durandal/god-will-sort-the-dead/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/god-will-sort-the-dead#h.dy0zx1qyhlvq)
 [^13]: [[Leela/Marathon 2 - Durandal/feel-the-noise/--cge-wrought-293ef.c9ab20-|//cge-wrought<293ef.c9ab20>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/feel-the-noise#h.s7oyhlyw5prm)
 [^14]: [[Leela/Marathon Infinity/aie-mak-sicur/^^^EOf|^^^EOf]] · [src ↗](https://marathon.karnemir.com/archive/marathon/despair/aie-mak-sicur#h.svkiumbublnb)
-[^15]: [[Leela/Marathon Infinity/ne-cede-malis/-Error-|<Error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
+[^15]: [`<Error>`](../../Leela/Marathon%20Infinity/ne-cede-malis/-Error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx)
 [^16]: [[Leela/Marathon 2 - Durandal/the-hard-stuff-rules/Rr2Shr9-995.52.194.63-|Rr2Shr9<995.52.194.63>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/the-hard-stuff-rules#h.uabb1wdmtae5)
 [^17]: [Epilogue](https://marathon.karnemir.com/archive/marathon-2/epilogue)
 

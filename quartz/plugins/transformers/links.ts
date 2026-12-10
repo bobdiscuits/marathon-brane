@@ -5,6 +5,7 @@ import {
   SimpleSlug,
   TransformOptions,
   stripSlashes,
+  pathToRoot,
   simplifySlug,
   splitAnchor,
   transformLink,
@@ -56,6 +57,12 @@ export const CrawlLinks: QuartzTransformerPlugin<Partial<Options>> = (userOpts) 
                 typeof node.properties.href === "string"
               ) {
                 let dest = node.properties.href as RelativeURL
+                // Keep links to our downloadable assets on the current site or local preview.
+                const staticPrefix = `https://${ctx.cfg.configuration.baseUrl}/static/`
+                if (ctx.cfg.configuration.baseUrl && dest.startsWith(staticPrefix)) {
+                  node.properties.href = pathToRoot(file.data.slug!) + "/static/" + dest.slice(staticPrefix.length)
+                  return
+                }
                 const classes = (node.properties.className ?? []) as string[]
                 const isExternal = isAbsoluteUrl(dest)
                 classes.push(isExternal ? "external" : "internal")

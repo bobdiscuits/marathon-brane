@@ -129,5 +129,5 @@ Next
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Jjaro]] · [[Lh'owon]] · [[Pfhor]] · [[S'pht]] · [[The Eternal Cycle]] · [[Trih Xeem]] · [[Tycho]]
+[[Durandal]] · [[Jjaro]] · [[Lh'owon]] · [[Marathon Infinity]] · [[Pfhor]] · [[S'pht]] · [[Security Officer]] · [[The Eternal Cycle]] · [[Trih Xeem]] · [[Tycho]]
 <!-- CITEDBY:END -->

@@ -160,5 +160,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arthur]] · [[Bernhard Strauss]] · [[Darius]] · [[Davic Reed]] · [[Gabriel]] · [[Hermes Suite]] · [[Icarus (colony AI)]] · [[Joy]] · [[Lilith]] · [[MIDA]] · [[New Cascadia and the Anomaly]] · [[Rhea Suite]] · [[Traxus]] · [[UESC Marathon]]
+[[Arthur]] · [[Bernhard Strauss]] · [[Darius]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Gabriel]] · [[Hermes Suite]] · [[Icarus (colony AI)]] · [[Joy]] · [[Lilith]] · [[MIDA]] · [[New Cascadia and the Anomaly]] · [[Rhea Suite]] · [[Traxus]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

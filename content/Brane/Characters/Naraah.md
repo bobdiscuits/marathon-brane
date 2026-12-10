@@ -11,12 +11,19 @@ canon-status: canon
 confidence: low
 tags: [character, ai, colony-ai, rhea-suite, m2026, brane-hub]
 source-count: 5
-mentioned-by: 15
+mentioned-by: 12
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Naraah
+
+<!-- COLDOPEN:START -->
+> [!tip] Where will the water come from?
+> Naraah’s job is to keep track of how much water the colony has, how clean it is and how much it can store.[^1] Captain di Roxas assigns her to the surface zone called Abyss, and a school lesson later sends children to interview her about how Tau Ceti differs from Mars.[^2][^5]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of the eight New Cascadia colony AIs (family suite **Rhea**), responsible for **Aquatics and Water Management** — one of the most sparsely documented members of the suite; no cerebral record, maintenance log, or post-colony incident report has been captured.
 
@@ -26,9 +33,9 @@ Naraah is one of **eight "Strong" colony support intelligences** built by **Trax
 
 **Operational mandate.** Naraah works "very closely with Bastion and Darius to establish sustainable waterway maintenance and waste management protocols." Her standing brief: maintain and monitor water quality, amount, and storage capacity for the colony, and "handle any duress placed on the system"[^1].
 
-**Deployment sequence.** Captain di Roxas's colonization plan specifies that Naraah is the third colony AI relocated to the surface, assigned to the zone **Abyss**. Bastion goes first (to Javelin), then Darius (to Anchor), then Naraah (to Abyss)[^2]. The colonization protocol also notes that on arrival Tycho coordinates with Bastion, Naraah, and Darius to initiate "multi-year on-site monitoring of the planet's environment," and that the three together (with Tycho) "establish and monitor environmental standards on the planet." A parenthetical in di Roxas's notes flags water as her specific domain: "come back to this, Naraah manages the water"[^2].
+**Deployment sequence.** Captain di Roxas's colonization plan sends Bastion to Javelin first. It names Darius and Naraah next, assigning Darius to Anchor and Naraah to **Abyss**[^2]. The colonization protocol also notes that on arrival Tycho coordinates with Bastion, Naraah, and Darius to initiate "multi-year on-site monitoring of the planet's environment," and that the three together (with Tycho) "establish and monitor environmental standards on the planet." A parenthetical in di Roxas's notes flags water as her specific domain: "come back to this, Naraah manages the water"[^2].
 
-**Suite position.** In Arthur's cerebral record Naraah appears in the **main family suite** (all eight) and in **Bastion's sub-suite**, reflecting her close operational coupling with colony infrastructure[^3]. Bastion's own record confirms she aided both central habitable living zone identification and ideal agricultural development environs[^4].
+**Suite position.** Arthur's cerebral record lists Naraah among the eight members of the **main family suite**[^3]. Bastion's record names Icarus and Naraah as members of **his sub-suite**[^4]. Bastion's own record confirms she aided both central habitable living zone identification and ideal agricultural development environs[^4].
 
 **Educational presence.** A school-age curriculum lesson directed at New Cascadia's young colonists lists Naraah (alongside Darius and Bastion) as one of three AIs students should interview "about the differences between Mars and Tau Ceti's environments"[^5].
 
@@ -54,11 +61,12 @@ Naraah is one of **eight "Strong" colony support intelligences** built by **Trax
 
 [[Rhea Suite]] · [[Bastion]] · [[Darius]] · [[The Anomaly]] · [[New Cascadia]] · [[Arthur]] · [[Tycho]] · [[NuCaloric]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Tau Ceti IV]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Bastion|Bastion]] — See how Naraah helped the construction AI choose places to live and farm.
+- [[Brane/Concepts/Rhea Suite|Rhea Suite]] — Find the other AIs assigned to the colony’s essential services.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -67,6 +75,12 @@ Naraah is one of **eight "Strong" colony support intelligences** built by **Trax
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Characters]], [[Darius]], [[Gabriel]], [[Icarus (colony AI)]], [[Joy]], [[Lilith]], [[Marathon 2026]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Tau Ceti IV]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

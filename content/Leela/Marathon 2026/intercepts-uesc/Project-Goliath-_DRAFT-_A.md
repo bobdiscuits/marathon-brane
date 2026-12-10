@@ -95,5 +95,5 @@ UESC DIR 6
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Bernhard Strauss]] · [[New Cascadia]] · [[Project Goliath]] · [[Rampancy]] · [[Tau Ceti IV]] · [[Traxus]]
+[[Bernhard Strauss]] · [[Marathon 2026]] · [[New Cascadia]] · [[Project Goliath]] · [[Rampancy]] · [[Tau Ceti IV]] · [[Traxus]] · [[Traxus IV]]
 <!-- CITEDBY:END -->

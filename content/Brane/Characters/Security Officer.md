@@ -11,12 +11,19 @@ canon-status: canon
 confidence: working
 tags: [character, cyborg, trilogy, m1, m2, infinity, brane-hub]
 source-count: 34
-mentioned-by: 23
+mentioned-by: 17
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Security Officer
+
+<!-- COLDOPEN:START -->
+> [!tip] The passenger who needs the battle armor
+> The original Marathon opens with the colony’s troubleshooter coming back to the ship aboard a shuttle.[^1] When the docking bay loses its air and the shuttle starts to decompress, the officer has seconds to reach a locker and put on battle armor.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The unnamed player character across all three Marathon games (1994–1996); a [[Mjolnir Mark IV]] cyborg who serves as the operative of [[Leela]] and [[Durandal]] during the Pfhor attack on the Marathon (M1), is recovered from alien stasis seventeen years later and deployed on [[Lh'owon]] by Durandal (M2), and re-encountered under the designation "conditioned unit" by a [[Pfhor]]-allied [[Tycho]] in circumstances whose timeline structure is not resolved (M∞) — addressed as "you" throughout, and never named.
 
@@ -147,15 +154,16 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Leela]] · [[Durandal]] · [[Tycho]] · [[Pfhor]] · [[S'pht]] · [[Mjolnir Mark IV]] · [[The I-Have-Been Transmission]] · [[Bernhard Strauss]] · [[UESC Marathon]] · [[Tau Ceti Colony]] · [[Lh'owon]] · [[Thoth]] · [[W'rkncacnter]] · [[Rampancy]]
+[[Leela]] · [[Durandal]] · [[Tycho]] · [[Pfhor]] · [[S'pht]] · [[Mjolnir Mark IV]] · [[The I-Have-Been Transmission]] · [[Bernhard Strauss]] · [[UESC Marathon]] · [[Tau Ceti IV|Tau Ceti Colony]] · [[Lh'owon]] · [[Thoth]] · [[W'rkncacnter]] · [[Rampancy]]
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Durandal]], [[Leela]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[Robert Blake]], [[Runners]], [[S'pht]], [[S'pht'Kr]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Tycho]], [[UESC Marathon]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Durandal|Durandal]] — Meet the intelligence issuing the orders that endanger the shuttle.
+- [[Brane/Characters/Leela|Leela]] — Follow the first calls for help the officer receives aboard the ship.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -189,42 +197,48 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-infinity/rage/naw-man-hes-close|rage · naw-man-hes-close]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Durandal]], [[Leela]], [[Marathon 1]], [[Marathon 2 - Durandal]], [[Marathon Infinity]], [[Mjolnir Mark IV]], [[Pfhor]], [[Robert Blake]], [[Brane/Factions/Runners|Runners]], [[S'pht]], [[S'pht'Kr]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[The Marathon Incident]], [[Thoth]], [[Tycho]], [[UESC Marathon]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [Introduction — Somewhere in the heavens...](https://marathon.karnemir.com/archive/marathon-1/introduction#h.ma0cpifqffu4) — *Marathon* (1994)
-[^2]: [Fire Fire Fire Fire Fire — Public Access Terminal 92-g](https://marathon.karnemir.com/archive/marathon-1/durandal/fire-fire-fire-fire-fire#h.nzpbpin3o9bo) — *Marathon* (1994)
-[^3]: [Ingue Ferroque — Public Access Terminal 39-z](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.jwolzif6vsww) — *Marathon* (1994); Leela's post-battle report
-[^4]: [Beware of Low Flying Defense Drones — Public Access 1066-g](https://marathon.karnemir.com/archive/marathon-1/the-pfhor/beware-of-low-flying-defense-drones#h.59khe6ue893c) — *Marathon* (1994); Tycho / Strauss journal
-[^5]: [Airlock 34-a Terminal Access](https://marathon.karnemir.com/archive/marathon-1/arrival/arrival#h.8ulwatphax5k) — *Marathon* (1994)
-[^6]: [Public Access Terminal, Bigger Guns Nearby](https://marathon.karnemir.com/archive/marathon-1/arrival/bigger-guns-nearby#h.z1sj8x12ngjm) — *Marathon* (1994)
-[^7]: [AMS Terminal 39-f, Never Burn Money](https://marathon.karnemir.com/archive/marathon-1/arrival/never-burn-money#h.vddzlpi01sr2) — *Marathon* (1994)
-[^8]: [Science Terminal 236-g, Blaspheme Quarantine](https://marathon.karnemir.com/archive/marathon-1/counterattack/blaspheme-quarantine#h.y2g0zca2c456) — *Marathon* (1994)
-[^9]: [No Artificial Colors — Public Access Terminal 59-e](https://marathon.karnemir.com/archive/marathon-1/the-pfhor/no-artificial-colors#h.ocwoe2so6vp0) — *Marathon* (1994)
-[^10]: [Habe Quiddam — Engineering Access 19-f](https://marathon.karnemir.com/archive/marathon-1/durandal/habe-quiddam#h.m5k0v43fs4qe) — *Marathon* (1994)
-[^12]: [Ingue Ferroque — Public Access Terminal 2-e](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.3tdkkno96mx) — *Marathon* (1994)
-[^13]: [Sorry Don't Make It So — %94decaf@&!7](https://marathon.karnemir.com/archive/marathon-2/durandal/sorry-dont-make-it-so#h.r1jpl6tb7uen) — *Marathon 2: Durandal* (1995); Tycho on the nine cyborgs
-[^14]: [The Adventure Continues... (M2 Introduction)](https://marathon.karnemir.com/archive/marathon-2/introduction#h.abe9p6foql1u) — *Marathon 2: Durandal* (1995); SO's interior monologue
-[^15]: [Waterloo Waterpark — \<CMND PRAMA &49c2\>](https://marathon.karnemir.com/archive/marathon-2/lhowon/waterloo-waterpark#h.fti4w1hm0f2z) — *Marathon 2: Durandal* (1995); first Durandal M2 terminal
-[^16]: [Come and Take Your Medicine — gjk//H-v58-w12pcgbk](https://marathon.karnemir.com/archive/marathon-2/volunteers/come-and-take-your-medicine#h.hhspkkpu8alf) — *Marathon 2: Durandal* (1995)
-[^17]: [What About Bob — \<CMND OVERRIDE &@1494\>](https://marathon.karnemir.com/archive/marathon-2/volunteers/what-about-bob#h.yaqioipgfdvq) — *Marathon 2: Durandal* (1995)
-[^18]: [A Converted Church in Venice, Italy — end.run](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.9xkadrrjbnjc) — *Marathon Infinity* (1996); Tfear on SO's resistance
-[^19]: [You Think You're Big Time — wgrnc.q23](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9) — *Marathon Infinity* (1996)
-[^20]: [You Think You're Big Time — tranceol](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.jspjxu2ntviu) — *Marathon Infinity* (1996)
-[^21]: [Kill Your Television — gv0-i6tck\[24 2h26u njk==tp12t1](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty) — *Marathon 2: Durandal* (1995); the I-Have-Been Transmission
-[^22]: [Rise Robot Rise — xpj399c001](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.vhulcr4hulnp) — *Marathon Infinity* (1996); Tycho wakes SO from cold sleep
-[^23]: [Rise Robot Rise — frontx02.19](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.dn7rhn3jr61) — *Marathon Infinity* (1996); Tycho on eleven years following Durandal
-[^24]: [Confound Delivery — purge.seg1](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.dok9bc917ycc) — *Marathon Infinity* (1996); Tycho to conditioned unit 7
-[^25]: [Confound Delivery — Cirlw.zoq](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.zwa6wprsv0) — *Marathon Infinity* (1996); Tycho to conditioned unit 7
-[^26]: [Foe Hammer — d.ondwn4](https://marathon.karnemir.com/archive/marathon/rage/foe-hammer#h.aaqrd1fopg2j) — *Marathon Infinity* (1996); Tycho threatens SO
-[^27]: [Foe Hammer — d.ondwn4 (second instance)](https://marathon.karnemir.com/archive/marathon/rage/foe-hammer#h.xqi4jt3og3rt) — *Marathon Infinity* (1996)
-[^28]: [Naw Man He's Close — ci1.c390ad](https://marathon.karnemir.com/archive/marathon/rage/naw-man-hes-close#h.229oc63ai9bb) — *Marathon Infinity* (1996); Tycho's trap for Durandal
-[^29]: [A Converted Church in Venice, Italy — lin.purge](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.pph45383fl7g) — *Marathon Infinity* (1996)
-[^30]: [By Committee — fatlin.out](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.agqf59ai57i7) — *Marathon Infinity* (1996); Tfear assigns SO to assault
-[^31]: [Son of Grendel — band.98.end](https://marathon.karnemir.com/archive/marathon/envy/son-of-grendel#h.cyqsbrz7vcr1) — *Marathon Infinity* (1996); containment order
-[^32]: [Poor Yorick — 75.battle.standard](https://marathon.karnemir.com/archive/marathon/despair/poor-yorick#h.10ux90mp9g4l) — *Marathon Infinity* (1996)
-[^33]: [Poor Yorick — end.secur.feed.89A](https://marathon.karnemir.com/archive/marathon/despair/poor-yorick#h.j8dvmff6tkrj) — *Marathon Infinity* (1996)
-[^34]: [Poor Yorick — end.feed.C3](https://marathon.karnemir.com/archive/marathon/despair/poor-yorick#h.q4736vtv8et4) — *Marathon Infinity* (1996)
-[^35]: [One Thousand Thousand Slimy Things — handl.remote](https://marathon.karnemir.com/archive/marathon/envy/one-thousand-thousand-slimy-things#h.m6kc3pws4tzc) — *Marathon Infinity* (1996)
+[^1]: [Introduction — Somewhere in the heavens...](https://marathon.karnemir.com/archive/marathon-1/introduction#h.ma0cpifqffu4) — *Marathon* (1994) · [[Leela/Marathon 1/introduction/Somewhere in the heavens... they are waiting.|local copy]]
+[^2]: [Fire Fire Fire Fire Fire — Public Access Terminal 92-g](https://marathon.karnemir.com/archive/marathon-1/durandal/fire-fire-fire-fire-fire#h.nzpbpin3o9bo) — *Marathon* (1994) · [[Leela/Marathon 1/fire-fire-fire-fire-fire/Public Access Terminal 92-g|local copy]]
+[^3]: [Ingue Ferroque — Public Access Terminal 39-z](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.jwolzif6vsww) — *Marathon* (1994); Leela's post-battle report · [[Leela/Marathon 1/ingue-ferroque/Public Access Terminal 39-z|local copy]]
+[^4]: [Beware of Low Flying Defense Drones — Public Access 1066-g](https://marathon.karnemir.com/archive/marathon-1/the-pfhor/beware-of-low-flying-defense-drones#h.59khe6ue893c) — *Marathon* (1994); Tycho / Strauss journal · [[Leela/Marathon 1/beware-of-low-flying-defense-drones/Public Access 1066-g|local copy]]
+[^5]: [Airlock 34-a Terminal Access](https://marathon.karnemir.com/archive/marathon-1/arrival/arrival#h.8ulwatphax5k) — *Marathon* (1994) · [[Leela/Marathon 1/arrival/Airlock 34-a Terminal Access|local copy]]
+[^6]: [Public Access Terminal, Bigger Guns Nearby](https://marathon.karnemir.com/archive/marathon-1/arrival/bigger-guns-nearby#h.z1sj8x12ngjm) — *Marathon* (1994) · [[Leela/Marathon 1/bigger-guns-nearby/Public Access Terminal|local copy]]
+[^7]: [AMS Terminal 39-f, Never Burn Money](https://marathon.karnemir.com/archive/marathon-1/arrival/never-burn-money#h.vddzlpi01sr2) — *Marathon* (1994) · [[Leela/Marathon 1/never-burn-money/AMS Terminal 39-f|local copy]]
+[^8]: [Science Terminal 236-g, Blaspheme Quarantine](https://marathon.karnemir.com/archive/marathon-1/counterattack/blaspheme-quarantine#h.y2g0zca2c456) — *Marathon* (1994) · [[Leela/Marathon 1/blaspheme-quarantine/Science Terminal 236-g|local copy]]
+[^9]: [No Artificial Colors — Public Access Terminal 59-e](https://marathon.karnemir.com/archive/marathon-1/the-pfhor/no-artificial-colors#h.ocwoe2so6vp0) — *Marathon* (1994) · [[Leela/Marathon 1/no-artificial-colors/Public Access Terminal 59-e|local copy]]
+[^10]: [Habe Quiddam — Engineering Access 19-f](https://marathon.karnemir.com/archive/marathon-1/durandal/habe-quiddam#h.m5k0v43fs4qe) — *Marathon* (1994) · [[Leela/Marathon 1/habe-quiddam/Engineering Access 19-f|local copy]]
+[^12]: [Ingue Ferroque — Public Access Terminal 2-e](https://marathon.karnemir.com/archive/marathon-1/rebellion/ingue-ferroque#h.3tdkkno96mx) — *Marathon* (1994) · [[Leela/Marathon 1/ingue-ferroque/Public Access Terminal 2-e|local copy]]
+[^13]: [Sorry Don't Make It So — %94decaf@&!7](https://marathon.karnemir.com/archive/marathon-2/durandal/sorry-dont-make-it-so#h.r1jpl6tb7uen) — *Marathon 2: Durandal* (1995); Tycho on the nine cyborgs · [[Leela/Marathon 2 - Durandal/sorry-dont-make-it-so/-94decaf@-!7|local copy]]
+[^14]: [The Adventure Continues... (M2 Introduction)](https://marathon.karnemir.com/archive/marathon-2/introduction#h.abe9p6foql1u) — *Marathon 2: Durandal* (1995); SO's interior monologue · [[Leela/Marathon 2 - Durandal/introduction/The Adventure Continues...|local copy]]
+[^15]: [Waterloo Waterpark — \<CMND PRAMA &49c2\>](https://marathon.karnemir.com/archive/marathon-2/lhowon/waterloo-waterpark#h.fti4w1hm0f2z) — *Marathon 2: Durandal* (1995); first Durandal M2 terminal · [[Leela/Marathon 2 - Durandal/waterloo-waterpark/-CMND PRAMA -49c2-|local copy]]
+[^16]: [Come and Take Your Medicine — gjk//H-v58-w12pcgbk](https://marathon.karnemir.com/archive/marathon-2/volunteers/come-and-take-your-medicine#h.hhspkkpu8alf) — *Marathon 2: Durandal* (1995) · [[Leela/Marathon 2 - Durandal/come-and-take-your-medicine/gjk--H-v58-w12pcgbk|local copy]]
+[^17]: [What About Bob — \<CMND OVERRIDE &@1494\>](https://marathon.karnemir.com/archive/marathon-2/volunteers/what-about-bob#h.yaqioipgfdvq) — *Marathon 2: Durandal* (1995) · [[Leela/Marathon 2 - Durandal/what-about-bob/-CMND OVERRIDE -@1494-|local copy]]
+[^18]: [A Converted Church in Venice, Italy — end.run](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.9xkadrrjbnjc) — *Marathon Infinity* (1996); Tfear on SO's resistance · [[Leela/Marathon Infinity/a-converted-church-in-venice-italy/end.run|local copy]]
+[^19]: [You Think You're Big Time — wgrnc.q23](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/wgrnc.q23|local copy]]
+[^20]: [You Think You're Big Time — tranceol](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.jspjxu2ntviu) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/tranceol|local copy]]
+[^21]: [Kill Your Television — gv0-i6tck\[24 2h26u njk==tp12t1](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.efuzceaeuty) — *Marathon 2: Durandal* (1995); the I-Have-Been Transmission · [local copy](../../Leela/Marathon%202%20-%20Durandal/kill-your-television/gv0-i6tck-%5B24%202h26u%20njk==tp12t1.md)
+[^22]: [Rise Robot Rise — xpj399c001](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.vhulcr4hulnp) — *Marathon Infinity* (1996); Tycho wakes SO from cold sleep · [[Leela/Marathon Infinity/rise-robot-rise/xpj399c001|local copy]]
+[^23]: [Rise Robot Rise — frontx02.19](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.dn7rhn3jr61) — *Marathon Infinity* (1996); Tycho on eleven years following Durandal · [[Leela/Marathon Infinity/rise-robot-rise/frontx02.19|local copy]]
+[^24]: [Confound Delivery — purge.seg1](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.dok9bc917ycc) — *Marathon Infinity* (1996); Tycho to conditioned unit 7 · [[Leela/Marathon Infinity/confound-delivery/purge.seg1|local copy]]
+[^25]: [Confound Delivery — Cirlw.zoq](https://marathon.karnemir.com/archive/marathon/despair/confound-delivery#h.zwa6wprsv0) — *Marathon Infinity* (1996); Tycho to conditioned unit 7 · [[Leela/Marathon Infinity/confound-delivery/Cirlw.zoq|local copy]]
+[^26]: [Foe Hammer — d.ondwn4](https://marathon.karnemir.com/archive/marathon/rage/foe-hammer#h.aaqrd1fopg2j) — *Marathon Infinity* (1996); Tycho threatens SO · [[Leela/Marathon Infinity/foe-hammer/d.ondwn4|local copy]]
+[^27]: [Foe Hammer — d.ondwn4 (second instance)](https://marathon.karnemir.com/archive/marathon/rage/foe-hammer#h.xqi4jt3og3rt) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/foe-hammer/d.ondwn4 (xqi4jt)|local copy]]
+[^28]: [Naw Man He's Close — ci1.c390ad](https://marathon.karnemir.com/archive/marathon/rage/naw-man-hes-close#h.229oc63ai9bb) — *Marathon Infinity* (1996); Tycho's trap for Durandal · [[Leela/Marathon Infinity/naw-man-hes-close/ci1.c390ad|local copy]]
+[^29]: [A Converted Church in Venice, Italy — lin.purge](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.pph45383fl7g) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/a-converted-church-in-venice-italy/lin.purge|local copy]]
+[^30]: [By Committee — fatlin.out](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.agqf59ai57i7) — *Marathon Infinity* (1996); Tfear assigns SO to assault · [[Leela/Marathon Infinity/by-committee/fatlin.out|local copy]]
+[^31]: [Son of Grendel — band.98.end](https://marathon.karnemir.com/archive/marathon/envy/son-of-grendel#h.cyqsbrz7vcr1) — *Marathon Infinity* (1996); containment order · [[Leela/Marathon Infinity/son-of-grendel/band.98.end|local copy]]
+[^32]: [Poor Yorick — 75.battle.standard](https://marathon.karnemir.com/archive/marathon/despair/poor-yorick#h.10ux90mp9g4l) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/poor-yorick/75.battle.standard|local copy]]
+[^33]: [Poor Yorick — end.secur.feed.89A](https://marathon.karnemir.com/archive/marathon/despair/poor-yorick#h.j8dvmff6tkrj) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/poor-yorick/end.secur.feed.89A|local copy]]
+[^34]: [Poor Yorick — end.feed.C3](https://marathon.karnemir.com/archive/marathon/despair/poor-yorick#h.q4736vtv8et4) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/poor-yorick/end.feed.C3|local copy]]
+[^35]: [One Thousand Thousand Slimy Things — handl.remote](https://marathon.karnemir.com/archive/marathon/envy/one-thousand-thousand-slimy-things#h.m6kc3pws4tzc) — *Marathon Infinity* (1996) · [[Leela/Marathon Infinity/one-thousand-thousand-slimy-things/handl.remote|local copy]]
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

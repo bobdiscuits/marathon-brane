@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, m2026, anomaly, new-cascadia, brane-hub]
 source-count: 2
-mentioned-by: 5
+mentioned-by: 1
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Talv (Mr. Alva)
+
+<!-- COLDOPEN:START -->
+> [!tip] The coworker nobody can find
+> Talv remembers working with Hide Atagi in the colony’s algae operations. When he asks where his missing coworker is, the outreach AI Joy says no one by that name is on record.[^1] An interrogation preserves what Talv tells a security officer about the discrepancy and what the officer decides to do with him.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A New Cascadian civilian and algaculture worker, involuntarily committed to quarantine by UESC authorities after questioning the official account of the Anomaly event — and asking after a colleague whose name Joy has no record of.
 
@@ -30,7 +37,7 @@ last-updated: 2026-07-05
 
 **Trauma rehabilitation non-compliance.** The UESC officer notes that, according to [[Joy]], Talv's attendance at **trauma rehabilitation sessions** is down.[^1] Talv expresses open disdain for the sessions ("Ugh, I can't stand those").[^1] The officer describes the sessions' purpose as processing trauma caused by "the contact event" — the official UESC framing of the Anomaly encounter.[^1]
 
-**The Hide Atagi matter.** Talv asks after a colleague: **Hide Atagi**, who "worked with me in algaculture" and whom Talv has not seen since "the event."[^1] When Talv raised the matter with [[Joy]], she replied that there is **no one with that name on record**.[^1] Talv, who says he worked with Hide Atagi for years, characterizes the absence of any record as evidence that his superiors are lying.[^1] The UESC officer does not confirm or deny Hide Atagi's existence, suggesting Talv may have the name wrong.[^1]
+**The Hide Atagi matter.** Talv asks after a colleague: **Hide Atagi**, who "worked with me in algaculture" and whom Talv has not seen since "the event."[^1] When Talv raised the matter with [[Joy]], she replied that there is **no one with that name on record**.[^1] Talv tells the interrogating UESC officer that he worked with Hide for years and accuses the officer’s superiors of lying to the officer.[^1] The UESC officer does not confirm or deny Hide Atagi's existence, suggesting Talv may have the name wrong.[^1]
 
 **Commitment to quarantine.** The UESC officer (JHAR) orders Talv processed for quarantine, characterizing his behavior as "paranoia, delusions" and "aggressive and defiant behavior."[^1] Talv protests that he has no symptoms and is calm.[^1] [[Gabriel]] intervenes and instructs Talv to stay calm, informing him he will be transferred to **"a quarantine unit for observation."**[^1] Gabriel's stated rationale is that quarantine will confirm whether Talv is well, with a brief and comfortable stay, followed by release to his hab unit if he is healthy.[^1] The transcript ends before any further response from Talv.[^1]
 
@@ -60,13 +67,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Gabriel]] · [[The Anomaly]] · [[Joy]] · [[New Cascadia]] · [[Dire Marsh]] · [[Outpost]]
+[[Gabriel]] · [[The Anomaly]] · [[Joy]] · [[New Cascadia]] · [[Dire Marsh]] · [[Leela/Marathon 2026/outpost/outpost|Outpost]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Gabriel]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Joy|Joy]] — Learn what the colony expected its outreach AI to remember about residents.
+- [[Brane/Concepts/The Anomaly|The Anomaly]] — Compare Talv’s belief that something is communicating with other testimony from the colony.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -75,6 +83,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Gabriel]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

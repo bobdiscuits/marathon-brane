@@ -12,10 +12,17 @@ tags: [concept, trilogy, infinity, wrkncacnter, jjaro, key-lore]
 source-count: 4
 mentioned-by: 18
 appears-in: [m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # W'rkncacnter
+
+<!-- COLDOPEN:START -->
+> [!tip] What lives inside a star?
+> An unidentified voice in *Marathon Infinity* passes on a legend about beings that create chaos around them.[^1] A translated S'pht account tells of Yrro casting the W'rkncacnter into the sun.[^2] Read both and notice whose story you are hearing.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Ancient, plural cosmic entities that live in chaos and create it around them — present at the beginning of the universe, imprisoned in Lh'owon's sun by Yrro after they killed Pthia, and on the verge of release if the Pfhor use the trih xeem.
 
@@ -27,7 +34,7 @@ The W'rkncacnter are described through galactic legend as **"those things that l
 
 They are plural: the terminal consistently uses the name as a collective noun, and the S'pht creation account distinguishes "the W'rkncacnter" from individual encounters.[^2]
 
-Their mythos has **survived throughout the galaxy for over sixty million years** — noted as extraordinary even by Durandal, who observes that even Tfear would be loath to release something "so destructive that its mythos has survived throughout the galaxy for over sixty million years."[^1]
+The terminal lists its origin as “unknown.” Its speaker says even Tfear would hesitate to release something whose **mythos has survived throughout the galaxy for over sixty million years**.[^1]
 
 ### Habitat — stars, storms, black holes
 
@@ -47,13 +54,13 @@ When the W'rkncacnter came to Lh'owon, **Pthia was killed.** Yrro, in anger, **"
 
 By 2337, the W'rkncacnter imprisoned in Lh'owon's sun remain there. The Pfhor weapon known as the **trih xeem** (early nova device) poses the specific threat of releasing them: detonating the nova would shatter the gravity prison.[^1][^3]
 
-Durandal's terminal states: **"S'bhuth knows only legends about the W'rkncacnter, imprisoned in Lh'owon's sun. If the Pfhor are allowed to use the trih xeem, the W'rkncacnter will escape from its gravity prison."**[^1]
+The same unidentified speaker warns, **"S'bhuth knows only legends about the W'rkncacnter, imprisoned in Lh'owon's sun. If the Pfhor are allowed to use the trih xeem, the W'rkncacnter will escape from its gravity prison."**[^1]
 
 A second terminal confirms the urgency at the moment of Pfhor deployment: **"The Pfhor fleet is in disarray, and Tfear has deployed the trih xeem, moving his flagship to board the Yrro station. You've got to help the S'pht'kr activate their ancient weapon, before the Pfhor use their early nova and unleash the W'rkncacnter on us all."**[^3]
 
 ### The Yrro station as countermeasure
 
-Durandal identifies a specific **ancient station that Yrro used eons ago to trap the W'rkncacnter.** Activating it, he states, will crush the Pfhor fleet before destruction occurs.[^1] The station is therefore both a trap and a weapon — the mechanism by which the original imprisonment was achieved is also a military asset that can be re-triggered.
+The speaker identifies a specific **ancient station that Yrro used eons ago to trap the W'rkncacnter.** Activating it, the speaker says, will crush the Pfhor fleet before destruction occurs.[^1] The station is therefore both a trap and a weapon — the mechanism by which the original imprisonment was achieved is also a military asset that can be re-triggered.
 
 ### The Pfhor's ignorance
 
@@ -90,7 +97,7 @@ In the S'pht account, the W'rkncacnter are not merely an external threat but are
 - **What "primordial space" means in the S'pht cosmology** — the creation-myth framing is legendary, not scientific. Whether "timeless creatures" refers exclusively to W'rkncacnter or to a broader category is not stated.
 - **The relationship between the W'rkncacnter and the Jjaro** — the pack mentions Yrro as the agent of imprisonment but does not connect W'rkncacnter to Jjaro cosmology beyond that act. Any broader Jjaro-W'rkncacnter relationship is source-silent here.
 - **The connection, if any, to Marathon (2026)** — this pack covers trilogy sources only. Whether M2026 references the W'rkncacnter directly is outside this pack's scope.
-- **S'bhuth's full account of the legend** — Durandal notes S'bhuth "knows only legends"; what specific legends S'bhuth holds is not quoted in the pack.
+- **S'bhuth's full account of the legend** — The terminal says S'bhuth "knows only legends"; what specific legends S'bhuth holds is not quoted in the pack.
 
 ---
 
@@ -99,12 +106,6 @@ In the S'pht account, the W'rkncacnter are not merely an external threat but are
 [[Jjaro]] · [[Yrro]] · [[Pthia]] · [[S'pht]] · [[S'pht'Kr]] · [[Lh'owon]] · [[The Eternal Cycle]] · [[Pfhor]] · [[Durandal]] · [[Trih Xeem]]
 
 ---
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Durandal]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon Infinity]], [[Pfhor]], [[Pthia]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[Yrro]]
-<!-- BACKLINKS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -115,12 +116,26 @@ In the S'pht account, the W'rkncacnter are not merely an external threat but are
 - [[Mirror/archive/marathon-infinity/prologue/ne-cede-malis|prologue · ne-cede-malis]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Characters/Yrro|Yrro]] — Read the figure at the center of the S'pht account of the imprisonment.
+- [[Brane/Concepts/Trih Xeem|Trih Xeem]] — See why a device that forces a star into nova changes the stakes of the legend.
+- [[Brane/Threads/The Eternal Cycle|The Eternal Cycle]] — Follow the different outcomes recorded in Infinity’s terminals.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Concepts]], [[Durandal]], [[Jjaro]], [[K'lia]], [[Lh'owon]], [[Marathon Infinity]], [[Pfhor]], [[Pthia]], [[S'pht]], [[S'pht'Kr]], [[Security Officer]], [[Tfear]], [[The Eternal Cycle]], [[The I-Have-Been Transmission]], [[The Lh'owon Campaign]], [[Thoth]], [[Trih Xeem]], [[Tycho]], [[Yrro]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [You Think You're Big Time, You're Gonna Die Big Time (dciel1cb1)](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2) — *Marathon Infinity*, Envy
-[^2]: [Six Thousand Feet Under (ax1-40^23)](https://marathon.karnemir.com/archive/marathon-2/citadel/six-thousand-feet-under#h.ejjoheeabg3g) — *Marathon 2: Durandal*, Citadel
-[^3]: [You Think You're Big Time, You're Gonna Die Big Time (wgrnc.q23)](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9) — *Marathon Infinity*, Envy
-[^4]: [Ne Cede Malis (\<Error\>)](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx) — *Marathon Infinity*, Prologue
+[^1]: [You Think You're Big Time, You're Gonna Die Big Time (dciel1cb1)](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2) — *Marathon Infinity*, Envy · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/dciel1cb1|local copy]]
+[^2]: [Six Thousand Feet Under (ax1-40^23)](https://marathon.karnemir.com/archive/marathon-2/citadel/six-thousand-feet-under#h.ejjoheeabg3g) — *Marathon 2: Durandal*, Citadel · [[Leela/Marathon 2 - Durandal/six-thousand-feet-under/ax1-40^23-094.95.28.85-|local copy]]
+[^3]: [You Think You're Big Time, You're Gonna Die Big Time (wgrnc.q23)](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9) — *Marathon Infinity*, Envy · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/wgrnc.q23|local copy]]
+[^4]: [Ne Cede Malis (\<Error\>)](https://marathon.karnemir.com/archive/marathon/prologue/ne-cede-malis#h.fztbbv2r7xsx) — *Marathon Infinity*, Prologue · [[Leela/Marathon Infinity/ne-cede-malis/-Error-|local copy]]
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

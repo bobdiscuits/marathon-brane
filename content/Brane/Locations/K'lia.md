@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [location, trilogy, m2, spht, lhowon]
 source-count: 10
-mentioned-by: 10
+mentioned-by: 4
 appears-in: [m2, infinity, codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # K'lia
+
+<!-- COLDOPEN:START -->
+> [!tip] A moon can be a home
+> S'pht records call K'lia the third sister of Lh'owon. The clan known as the S'pht'Kr settled there during a period of fighting on their homeworld.[^1] Their accounts ask the reader to follow the history of a people and the movement of a moon.
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > The third sister moon of [[Lh'owon]] — refuge of the [[S'pht'Kr]] during the inter-clan marsh wars, sent out to the stars by [[Yrro]] in a space-folding event, and remembered in S'pht myth as the lost home of the eleventh clan.
 
@@ -99,13 +106,7 @@ The message is presented as a contact or return signal — a set of positional a
 
 ## Cross-references
 
-[[Lh'owon]] · [[Yrro]] · [[S'pht'Kr]] · [[S'pht]] · [[Pthia]] · [[Durandal]] · [[Jjaro]] · [[W'rkncacnter]] · [[trih xeem]] · [[F'lickta]]
-
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[F'lickta]], [[Lh'owon]], [[S'pht'Kr]]
-<!-- BACKLINKS:END -->
+[[Lh'owon]] · [[Yrro]] · [[S'pht'Kr]] · [[S'pht]] · [[Pthia]] · [[Durandal]] · [[Jjaro]] · [[W'rkncacnter]] · [[Brane/Concepts/Trih Xeem|trih xeem]] · [[F'lickta]]
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -122,6 +123,20 @@ The message is presented as a contact or return signal — a set of positional a
 - [[Mirror/codex/world/cryo-archive/collectibles|cryo-archive · collectibles]]
 <!-- MIRROR:END -->
 
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Factions/S'pht'Kr|S'pht'Kr]] — Read the departing clan’s own account of its new home.
+- [[Brane/Locations/Lh'owon|Lh'owon]] — See what the clan left behind.
+- [[Brane/Characters/Yrro|Yrro]] — Follow the name attached to K'lia’s journey to the stars.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[F'lickta]], [[Jjaro]], [[Lh'owon]], [[Locations]], [[S'pht'Kr]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2 - Durandal/eat-it-vid-boi/-Mnr --@1cz- 9cm2-|<Mnr \*@1cz: 9cm2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/citadel/eat-it-vid-boi#h.2nd9fvxl0ays)
@@ -132,7 +147,7 @@ The message is presented as a contact or return signal — a set of positional a
 [^6]: [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/wgrnc.q23|wgrnc.q23]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9)
 [^7]: [[Leela/Marathon Infinity/aye-mak-sicur/por.fin|por.fin]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.vhyyhe31mzjl)
 [^8]: [[Leela/Marathon 2 - Durandal/all-roads-lead-to-sol/tranced.Finale-0-05-|tranced.Finale<0-05>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/all-roads-lead-to-sol#h.7o7tp1oqpbig)
-[^9]: [[Leela/Marathon Infinity/strange-aeons/-error-|<error>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/strange-aeons#h.wmfydpoa1j6t)
+[^9]: [`<error>`](../../Leela/Marathon%20Infinity/strange-aeons/-error-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/strange-aeons#h.wmfydpoa1j6t)
 [^10]: [[Leela/Marathon Infinity/carroll-street-station/--|<>]] · [src ↗](https://marathon.karnemir.com/archive/marathon/rage/carroll-street-station#h.9xpcevkoeq6)
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

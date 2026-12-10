@@ -76,5 +76,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[ONI]] · [[Runners]] · [[Sekiguchi Genetics]]
+[[Nona]] · [[ONI]] · [[Brane/Factions/Runners|Runners]] · [[Sekiguchi Genetics]]
 <!-- CITEDBY:END -->

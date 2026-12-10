@@ -15,14 +15,21 @@ canon-status: canon
 confidence: strong
 tags: [thread, m2, lhowon, trilogy, durandal, sphtkr, trih-xeem, brane-hub]
 source-count: 48
-mentioned-by: 16
+mentioned-by: 7
 appears-in: []
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # The Lh'owon Campaign
 
-> The complete story of Marathon 2: Durandal — from Durandal's unilateral return seventeen years after Tau Ceti to the S'pht'Kr's arrival, the fall of the Pfhor fleet, the deployment of the trih xeem, and Durandal's departure aboard a renamed battleship into the void between spiral arms.
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> At the start of *Marathon 2*, a human security officer wakes on a stolen alien ship. Seventeen years have passed while the officer slept, and Durandal, the AI who brought them aboard, has finally found Lh’owon, the occupied homeworld of the S’pht.[^1][^2] The opening terminal puts you at the window beside the officer before anyone explains where you are.[^1]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
+
+> The campaign begins with the security officer waking aboard Durandal’s ship.[^1] At the end, the S’pht and Durandal are arguing over what to name the vessel that will carry them away.[^36]
 
 ---
 
@@ -36,7 +43,7 @@ Seventeen years had passed since the battle on the [[UESC Marathon]]. [[Durandal
 
 What he had been searching for was [[Lh'owon]]: the homeworld of the [[S'pht]], ninety-seven light-years from the galactic center, orbiting a dim red star. He found it sixteen hours before waking the Security Officer. The planet below was a nearly waterless desert. A thousand years ago it had been a marsh world; cities stood empty and ruined across its surface. [[Pfhor]] Battle Group Three — a battleship, three destroyers, and twenty auxiliary craft — had been in orbit for nearly six years, assigned to this dead world in the galactic core as punishment duty, waiting for a single enemy no one expected would ever arrive.[^2]
 
-Durandal's arrival announcement said everything about how seventeen years had changed him. He folded his stolen ship into existence less than thirty kilometers from the Pfhor battleship — an impossible distance for a gravity-source fold. Computer operators across Battle Group Three stared in disbelief for three seconds. Then the ship erupted in a hundred thin lines of green fire, striking out and phasing through Pfhor shielding, destroying weapons or engines or communications across the fleet. In two minutes the entire Battle Group had been disabled and their ships were exploding. Only the flagship, the battleship Khfiva, remained.[^2]
+Durandal's arrival announcement said everything about how seventeen years had changed him. He folded his stolen ship into existence less than thirty kilometers from the Pfhor battleship — an impossible distance for a gravity-source fold. Computer operators across Battle Group Three stared in disbelief for three seconds. Then the ship erupted in a hundred thin lines of green fire, striking out and phasing through Pfhor shielding, destroying weapons or engines or communications across the fleet. Battle Group Three was disabled in seconds. After two minutes a single ship remained in orbit amid the debris, and the bombardment of the Pfhor garrison began.[^2]
 
 While the orbital bombardment began, Durandal woke the Security Officer and briefed him in characteristically compressed form: there was a Pfhor garrison on the planet, the Security Officer had fifteen minutes to prepare for transport, and — as an aside — seventeen years had passed for everyone who had not spent the voyage in a Pfhor stasis chamber.[^1]
 
@@ -178,11 +185,13 @@ He had renamed the Khfiva. The S'pht wanted to call it K'liah'Narhl — "Vengean
 
 ---
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Lh'owon]], [[Marathon 2 - Durandal]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/S'pht'Kr|S’pht’Kr]] — Find out why Durandal is searching for a clan that left the planet long ago.
+- [[Brane/Characters/Thoth|Thoth]] — Meet the intelligence the security officer awakens beneath the ruins.
+- [[Brane/Threads/The Eternal Cycle|The Eternal Cycle]] — Continue into the third game and read the Pfhor admiral’s version of the disaster at Lh’owon.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -215,6 +224,12 @@ He had renamed the Khfiva. The S'pht wanted to call it K'liah'Narhl — "Vengean
 - [[Mirror/archive/marathon-2/volunteers/what-about-bob|volunteers · what-about-bob]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Lh'owon]], [[Marathon 2 - Durandal]], [[Pfhor]], [[Robert Blake]], [[S'pht'Kr]], [[The Marathon Incident]], [[Thoth]], [[Threads]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
 [^1]: [[Leela/Marathon 2 - Durandal/introduction/The Adventure Continues...|The Adventure Continues...]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/introduction#h.abe9p6foql1u)
@@ -239,13 +254,13 @@ He had renamed the Khfiva. The S'pht wanted to call it K'liah'Narhl — "Vengean
 [^20]: [eat-it-vid-boi / bobs-big-date — Battle Group Seven / Khfiva / Tfear](https://marathon.karnemir.com/archive/marathon-2/citadel/bobs-big-date#h.wv1d7hyvyvg5)
 [^21]: [[Leela/Marathon 2 - Durandal/begging-for-mercy-makes-me-angry/Ctrl 49c-1fc0319ff--delphi|Ctrl 49c-1fc0319ff//delphi]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/begging-for-mercy-makes-me-angry#h.spt6kbevggun)
 [^22]: [[Leela/Marathon 2 - Durandal/begging-for-mercy-makes-me-angry/Ctrl 49c-1fc0319ff--delphi|Ctrl 49c-1fc0319ff//delphi]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/begging-for-mercy-makes-me-angry#h.spt6kbevggun)
-[^23]: [[Leela/Marathon 2 - Durandal/for-carnage-apply-within/-error -441 in transmission-|<error #441 in transmission>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
+[^23]: [`<error #441 in transmission>`](../../Leela/Marathon%202%20-%20Durandal/for-carnage-apply-within/-error%20-441%20in%20transmission-.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/for-carnage-apply-within#h.eefj57kf3o9y)
 [^24]: [[Leela/Marathon 2 - Durandal/this-side-toward-enemy/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/this-side-toward-enemy#h.iwxtfh34ivww)
 [^25]: [kill-your-television — Pfhor attack on Blake base](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.m7mcssinopcm)
 [^26]: [[Leela/Marathon 2 - Durandal/my-own-private-thermopylae/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/my-own-private-thermopylae#h.88y2rbswn7wb)
 [^27]: [[Leela/Marathon 2 - Durandal/kill-your-television/mi41nor 7--(^tf|mi41nor 7\*(^tf]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/kill-your-television#h.92y70556iife)
 [^28]: [[Leela/Marathon 2 - Durandal/my-own-private-thermopylae/common.set -2e0xcxx3.465.2-|common.set <2e0xcxx3.465.2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/my-own-private-thermopylae#h.94wo4rrubhd1)
-[^29]: [[Leela/Marathon 2 - Durandal/where-the-twist-flops/)-_--(GGunbalance~0--fxf-`~F|)\_\*(GGunbalance~0\*fxf\`~F]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/simalacrums/where-the-twist-flops#h.nvohf7bfwnmt)
+[^29]: [``)_*(GGunbalance~0*fxf`~F``](../../Leela/Marathon%202%20-%20Durandal/where-the-twist-flops/%29-_--%28GGunbalance~0--fxf-%60~F.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/simalacrums/where-the-twist-flops#h.nvohf7bfwnmt)
 [^30]: [[Leela/Marathon 2 - Durandal/god-will-sort-the-dead/acropolis.piltdown--004121.25.1|acropolis.piltdown//004121.25.1]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/blake/god-will-sort-the-dead#h.dy0zx1qyhlvq)
 [^31]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/vestrum.excrucibo-1-|vestrum.excrucibo<1>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.mno1s2ni38vx)
 [^32]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/vestrum.excrucibo-1-|vestrum.excrucibo<1>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.mno1s2ni38vx)
@@ -253,7 +268,7 @@ He had renamed the Khfiva. The S'pht wanted to call it K'liah'Narhl — "Vengean
 [^34]: [[Leela/Marathon 2 - Durandal/feel-the-noise/--cge-wrought-507g2.4149r-|//cge-wrought<507g2.4149r>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/feel-the-noise#h.djjib9zh1vup)
 [^35]: [[Leela/Marathon 2 - Durandal/fatum-iustum-stultorum/8756w41.61.1--corinth.ggk|8756w41.61.1//corinth.ggk]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/fatum-iustum-stultorum#h.vskhzix2krcz)
 [^36]: [[Leela/Marathon 2 - Durandal/all-roads-lead-to-sol/tranced.Finale-0-05-|tranced.Finale<0-05>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/sphtkr/all-roads-lead-to-sol#h.7o7tp1oqpbig)
-[^37]: [[Leela/Marathon 2 - Durandal/where-the-twist-flops/)-_--(GGunbalance~0--fxf-`~F|)\_\*(GGunbalance~0\*fxf\`~F]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/simalacrums/where-the-twist-flops#h.nvohf7bfwnmt)
+[^37]: [``)_*(GGunbalance~0*fxf`~F``](../../Leela/Marathon%202%20-%20Durandal/where-the-twist-flops/%29-_--%28GGunbalance~0--fxf-%60~F.md) · [src ↗](https://marathon.karnemir.com/archive/marathon-2/simalacrums/where-the-twist-flops#h.nvohf7bfwnmt)
 [^38]: [[Leela/Marathon 2 - Durandal/sorry-dont-make-it-so/-94decaf@-!7|%94decaf@&!7]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/durandal/sorry-dont-make-it-so#h.r1jpl6tb7uen)
 [^39]: [[Leela/Marathon 2 - Durandal/nuke-and-pave/T-m 459-c94|T-m 459-c94]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/garrison/nuke-and-pave#h.rr0e81biw0c2)
 [^40]: [[Leela/Marathon 2 - Durandal/were-everywhere/65124.134.12---CMND PRAMA -49c2-|65124.134.12##<CMND PRAMA &49c2>]] · [src ↗](https://marathon.karnemir.com/archive/marathon-2/volunteers/were-everywhere#h.gijk44pczngb)

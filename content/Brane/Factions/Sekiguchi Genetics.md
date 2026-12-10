@@ -11,13 +11,20 @@ canon-status: canon
 confidence: strong
 tags: [faction, corporation, m2026, sekiguchi, biotech]
 source-count: 32
-mentioned-by: 17
+mentioned-by: 13
 appears-in: [codex, intercepts]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 members: ["[[Nona]]"]
 ---
 
 # Sekiguchi Genetics
+
+<!-- COLDOPEN:START -->
+> [!tip] Start here
+> Sekiguchi Genetics builds the bodies that Runners use for work. Its business covers both producing a replacement Shell and connecting a living mind to it.[^1] One of its manufacturing tools is itself alive. Colonies of organisms called WEAVEworms assemble the body’s layers.[^3][^4]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > A megacorporation and subsidiary of the **Sekiguchi Group** dedicated to advanced bioengineering — holding a practical monopoly on the biocybernetic **Shell** market through proprietary **WEAVEworm** technology, **CRADLE** manufacturing systems, and neural synchronization products.
 
@@ -129,15 +136,9 @@ By Q2 2787 (Colony Era), New Cascadia technicians were troubleshooting Felini ma
 
 ## Cross-references
 
-[[NuCaloric]] · [[New Cascadia]] · [[The Anomaly]] · [[Traxus]] · [[CyberAcme]] · [[Nona]] · [[MIDA]] · [[UESC Marathon]] · [[Bernard Strauss]] · [[Runners]]
+[[NuCaloric]] · [[New Cascadia]] · [[The Anomaly]] · [[Traxus]] · [[CyberAcme]] · [[Nona]] · [[MIDA]] · [[UESC Marathon]] · [[Bernhard Strauss|Bernard Strauss]] · [[Brane/Factions/Runners|Runners]]
 
 ---
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
-
-[[Cerberus]], [[CyberAcme]], [[Dire Marsh]], [[Felini]], [[MIDA]], [[Marathon 2026]], [[New Cascadia and the Anomaly]], [[Nona]], [[NuCaloric]], [[Project Goliath]], [[Runners]], [[Traxus]], [[WEAVEworms]]
-<!-- BACKLINKS:END -->
-
 <!-- MIRROR:START -->
 ## Mirror pages
 *The local 1:1 pages this hub's citations resolve to — the twin's own ground truth.*
@@ -153,6 +154,19 @@ By Q2 2787 (Colony Era), New Cascadia technicians were troubleshooting Felini ma
 - [[Mirror/intercepts/traxus/chats|traxus · chats]]
 - [[Mirror/intercepts/uesc/terminal|uesc · terminal]]
 <!-- MIRROR:END -->
+
+<!-- NEXTREADS:START -->
+## Where to next
+
+- [[Brane/Concepts/WEAVEworms|WEAVEworms]] — Look inside the manufacturing process at the organisms that spin a Shell together.
+- [[Brane/Factions/Runners|Runners]] — See what it means for a person to wake up inside the finished body.
+<!-- NEXTREADS:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Cerberus]], [[CyberAcme]], [[Dire Marsh]], [[Factions]], [[Felini]], [[MIDA]], [[Marathon 2026]], [[New Cascadia and the Anomaly]], [[Nona]], [[NuCaloric]], [[Project Goliath]], [[Brane/Factions/Runners|Runners]], [[Traxus]], [[WEAVEworms]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 
@@ -183,7 +197,7 @@ By Q2 2787 (Colony Era), New Cascadia technicians were troubleshooting Felini ma
 [^25]: [[Leela/Marathon 2026/intercepts-sekiguchi/トラクサス社の発注書が承認されました|トラクサス社の発注書が承認されました]] · [src ↗](https://marathon.karnemir.com/intercepts/sekiguchi/emails#h.g2q1terl577q)
 [^26]: [[Leela/Marathon 2026/intercepts-sekiguchi/新たなイノベーションによるパートナーシップ強化|新たなイノベーションによるパートナーシップ強化]] · [src ↗](https://marathon.karnemir.com/intercepts/sekiguchi/emails#h.jqovmaxi2lyi)
 [^27]: [[Leela/Marathon 2026/intercepts-sekiguchi/新たな活躍の機会|新たな活躍の機会]] · [src ↗](https://marathon.karnemir.com/intercepts/sekiguchi/emails#h.gcqb3kqwfrw1)
-[^28]: [[Leela/Marathon 2026/intercepts-traxus/LOG-00987|LOG#00987]] · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.nkyhiam9ti0v)
+[^28]: [`LOG#00987`](../../Leela/Marathon%202026/intercepts-traxus/LOG-00987.md) · [src ↗](https://marathon.karnemir.com/intercepts/traxus/chats#h.nkyhiam9ti0v)
 [^29]: [[Leela/Marathon 2026/intercepts-uesc/STARTING-_LINE.log|STARTING\_LINE.log]] · [src ↗](https://marathon.karnemir.com/intercepts/uesc/terminal#h.8q208tfmtm77)
 [^30]: [[Leela/Marathon 2026/dire-marsh-night/Crew Chatter Log|Crew Chatter Log]] · [src ↗](https://marathon.karnemir.com/codex/world/dire-marsh-night/collectibles#h.36kxq6buk21o)
 [^31]: [[Leela/Marathon 2026/runners/Triage Shell|Triage Shell]] · [src ↗](https://marathon.karnemir.com/codex/runner/triage#h.qrmjjzz848ub)

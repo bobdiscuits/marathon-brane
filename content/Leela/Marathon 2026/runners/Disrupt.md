@@ -54,5 +54,5 @@ HISTORY: This is an energy projectile weapon dismantled and reconstituted to ope
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]]
+[[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

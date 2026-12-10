@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, colony-ai, rhea-suite, new-cascadia, m2026, brane-hub]
 source-count: 29
-mentioned-by: 18
+mentioned-by: 20
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Joy
+
+<!-- COLDOPEN:START -->
+> [!tip] The friend inside the toy
+> A child on Tau Ceti could squeeze a toy’s paw and speak to Joy, the colony AI responsible for community outreach. The toy could answer a question or check a heartbeat.[^1][^6][^7][^8] One of Joy’s later recordings remembers a particular child after she is gone.[^10]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > One of the eight New Cascadia colony AIs (family suite **Rhea**), responsible for **Community Outreach** — the colony's wellness presence, children's emotional-support interface, and surveillance-adjacent care AI, operating through the Hearth and distributed through physical plushie companions.
 
@@ -139,13 +146,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Rhea Suite]] · [[Lilith]] · [[Gabriel]] · [[Darius]] · [[Arthur]] · [[Bastion]] · [[Icarus]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[Bernard Strauss]] · [[Mari Hassan]] · [[UESC Marathon]]
+[[Rhea Suite]] · [[Lilith]] · [[Gabriel]] · [[Darius]] · [[Arthur]] · [[Bastion]] · [[Icarus (colony AI)|Icarus]] · [[Naraah]] · [[The Anomaly]] · [[New Cascadia]] · [[Bernhard Strauss|Bernard Strauss]] · [[Mari Hassan]] · [[UESC Marathon]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Darius]], [[Davic Reed]], [[Dire Marsh]], [[Gabriel]], [[Icarus (colony AI)]], [[Lilith]], [[Luca Caruso]], [[MIDA]], [[Marathon 2026]], [[Mari Hassan]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[Rhea Suite]], [[Skrac]], [[Talv (Mr. Alva)]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Mari Hassan|Mari Hassan]] — Follow the human oversight of Joy’s work when colonists begin reporting the same nightmare.
+- [[Brane/Characters/Lilith|Lilith]] — See how another colony AI approached the problem of keeping an isolated population well.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -158,6 +166,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 - [[Mirror/codex/world/perimeter/collectibles|perimeter · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Arthur]], [[Bastion]], [[Bernhard Strauss]], [[Characters]], [[Darius]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Dire Marsh]], [[Gabriel]], [[Icarus (colony AI)]], [[Lilith]], [[Brane/Characters/Luca Caruso|Luca Caruso]], [[MIDA]], [[Marathon 2026]], [[Mari Hassan]], [[New Cascadia]], [[New Cascadia and the Anomaly]], [[ONI]], [[Rhea Suite]], [[Skrac]], [[Talv (Mr. Alva)]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

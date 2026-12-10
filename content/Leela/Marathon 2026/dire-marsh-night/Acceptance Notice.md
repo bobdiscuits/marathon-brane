@@ -98,5 +98,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[CyberAcme]] · [[NuCaloric]] · [[ONI]] · [[Runners]] · [[WEAVEworms]]
+[[CyberAcme]] · [[NuCaloric]] · [[ONI]] · [[Brane/Factions/Runners|Runners]] · [[WEAVEworms]]
 <!-- CITEDBY:END -->

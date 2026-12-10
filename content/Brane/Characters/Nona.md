@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, ai, sekiguchi, m2026, storyteller, key-lore, brane-hub]
 source-count: 5
-mentioned-by: 8
+mentioned-by: 1
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Nona
+
+<!-- COLDOPEN:START -->
+> [!tip] A personal introduction from a corporation
+> Nona represents Sekiguchi Genetics in its dealings with the independent operatives called Runners.[^1] In a recorded conversation, she gathers the scientists and engineers behind a job so they can thank the Runner who helped them.[^5]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Sekiguchi Genetics' AI voice to Runners — the corporation's warm, literary, maternal presence at Tau Ceti, peer of [[ONI]] ([[CyberAcme]]) and [[Vulcan]] ([[Traxus]]) — distinguished by a tender register, allegorical storytelling, and an explicit refusal to leave Runners emotionally adrift among the stars.
 
@@ -74,13 +81,14 @@ The kingdom, terrified, sends the warriors away without reward: *"they were sent
 
 ## Cross-references
 
-[[Sekiguchi Genetics]] · [[ONI]] · [[Vulcan]] · [[Runners]] · [[WEAVEworms]] · [[The Anomaly]] · [[CyberAcme]] · [[Traxus]] · [[SIMbiont]]
+[[Sekiguchi Genetics]] · [[ONI]] · [[Vulcan]] · [[Brane/Factions/Runners|Runners]] · [[WEAVEworms]] · [[The Anomaly]] · [[CyberAcme]] · [[Traxus]] · [[Leela/Marathon 2026/faction-sekiguchi/Code Fragments- SIMbiont|SIMbiont]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Sekiguchi Genetics]]
-<!-- BACKLINKS:END -->
+- [[Brane/Factions/Sekiguchi Genetics|Sekiguchi Genetics]] — Meet the corporation whose researchers Nona introduces.
+- [[Brane/Factions/Runners|Runners]] — See who carries out the work that earns those personal messages.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -90,13 +98,19 @@ The kingdom, terrified, sends the warriors away without reward: *"they were sent
 - [[Mirror/codex/factions/sekiguchi/contracts|sekiguchi · contracts]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Sekiguchi Genetics]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [SekGen Overview](https://marathon.karnemir.com/codex/factions/sekiguchi/comms#h.11qt8hzojdl) — Runners' Guide faction entry; lists `AGENT: Nona`.
-[^2]: [Death and the Strange Woman](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.7gz298b56kc7) — Nona's self-description; literary identity; original reed-man allegory; TEXT + AUDIO.
-[^3]: [The War and the Weaver](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.d4vvcm8keqkk) — Nona addresses Runner as "dear one" / "child"; patchwork-warrior allegory; TEXT + AUDIO.
-[^4]: [Metabolic Readout](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.y9w7korwwjzw) — SIMbiont metabolic data forwarded by Nona; CyberAcme scrub noted; ONI addendum.
-[^5]: [Inter-Corp Transmission](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.jd4qd0y8mtzx) — Nona assembles biosynth team; emotional resonance mission statement; motivational close.
+[^1]: [SekGen Overview](https://marathon.karnemir.com/codex/factions/sekiguchi/comms#h.11qt8hzojdl) — Runners' Guide faction entry; lists `AGENT: Nona`. · [[Leela/Marathon 2026/faction-sekiguchi/SekGen Overview|local copy]]
+[^2]: [Death and the Strange Woman](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.7gz298b56kc7) — Nona's self-description; literary identity; original reed-man allegory; TEXT + AUDIO. · [[Leela/Marathon 2026/faction-sekiguchi/Death and the Strange Woman|local copy]]
+[^3]: [The War and the Weaver](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.d4vvcm8keqkk) — Nona addresses Runner as "dear one" / "child"; patchwork-warrior allegory; TEXT + AUDIO. · [[Leela/Marathon 2026/faction-sekiguchi/The War and the Weaver|local copy]]
+[^4]: [Metabolic Readout](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.y9w7korwwjzw) — SIMbiont metabolic data forwarded by Nona; CyberAcme scrub noted; ONI addendum. · [[Leela/Marathon 2026/faction-sekiguchi/Metabolic Readout|local copy]]
+[^5]: [Inter-Corp Transmission](https://marathon.karnemir.com/codex/factions/sekiguchi/contracts#h.jd4qd0y8mtzx) — Nona assembles biosynth team; emotional resonance mission statement; motivational close. · [[Leela/Marathon 2026/faction-sekiguchi/Inter-Corp Transmission|local copy]]
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*

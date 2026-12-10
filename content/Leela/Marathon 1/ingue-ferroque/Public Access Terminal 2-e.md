@@ -53,5 +53,5 @@ Durandal
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Leela]] · [[Pfhor]] · [[S'pht]] · [[The Marathon Incident]]
+[[Durandal]] · [[Leela]] · [[Pfhor]] · [[S'pht]] · [[Security Officer]] · [[The Marathon Incident]]
 <!-- CITEDBY:END -->

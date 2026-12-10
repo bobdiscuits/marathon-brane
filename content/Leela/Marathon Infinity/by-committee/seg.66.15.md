@@ -97,5 +97,5 @@ You will be cutting the power for the entire complex, and the Pfhor will likely 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Durandal]] · [[Pfhor]] · [[The Eternal Cycle]]
+[[Durandal]] · [[Pfhor]] · [[Tfear]] · [[The Eternal Cycle]]
 <!-- CITEDBY:END -->

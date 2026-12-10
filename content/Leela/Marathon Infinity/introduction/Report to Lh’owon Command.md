@@ -87,5 +87,5 @@ Next
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Drinniol]] · [[Durandal]] · [[Jjaro]] · [[Pfhor]] · [[Tau Ceti IV]] · [[The Eternal Cycle]] · [[Trih Xeem]]
+[[Drinniol]] · [[Durandal]] · [[Jjaro]] · [[Marathon Infinity]] · [[Pfhor]] · [[Tau Ceti IV]] · [[Tfear]] · [[The Eternal Cycle]] · [[Trih Xeem]]
 <!-- CITEDBY:END -->

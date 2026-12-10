@@ -92,5 +92,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arjun Dasari]] · [[Arthur]] · [[Dire Marsh]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Tau Ceti IV]] · [[Valentin Cole]]
+[[Arjun Dasari]] · [[Arthur]] · [[Dire Marsh]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Tau Ceti IV]] · [[The Anomaly]] · [[Valentin Cole]]
 <!-- CITEDBY:END -->

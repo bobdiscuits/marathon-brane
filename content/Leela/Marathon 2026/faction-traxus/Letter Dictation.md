@@ -90,5 +90,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Davic Reed]] · [[Luca Caruso]] · [[Novel Contagion]] · [[The Anomaly]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[Novel Contagion]] · [[The Anomaly]]
 <!-- CITEDBY:END -->

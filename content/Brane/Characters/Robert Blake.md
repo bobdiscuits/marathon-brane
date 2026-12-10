@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, trilogy, m2, blake]
 source-count: 7
-mentioned-by: 9
+mentioned-by: 3
 appears-in: [m2, infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Robert Blake
+
+<!-- COLDOPEN:START -->
+> [!tip] A mechanical engineer takes command
+> Robert Blake introduces himself as a mechanical engineer from Tau Ceti. When the Security Officer hears from him on Lh’owon, he has somehow ended up in command of the surviving humans.[^3] Blake fills in something the officer has lost track of. It has been nearly a month since the Pfhor took them prisoner.[^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Former mechanical engineer from the Tau Ceti colony who emerged as the de facto commander of the surviving human and S'pht forces on [[Lh'owon]] during the events of *[[Marathon 2 - Durandal|Marathon 2: Durandal]]*.
 
@@ -34,7 +41,7 @@ last-updated: 2026-07-05
 
 **Operational updates during the Blake chapter.** As the Security Officer progresses through the activation of the dormant AI's personality cells, Blake sends several follow-up messages: confirming partial activation and Pfhor awareness[^3]; reporting that **Pfhor androids disguised as humans and packed with explosives have infiltrated the human base**, and tasking the Security Officer with exterminating the simulacrums[^3]; and noting that heavy ordnance replacement may take hours[^3].
 
-**Earlier mention — Marathon 1, "Rage" chapter.** In a terminal dated 05.10.2337, [[Durandal]] — speaking from his own situation — refers to **"the leader of the humans, Robert Blake"** having **made it to the surface with all but a few hundred troops** who are cut off at Durandal's core[^1]. This establishes Blake as already holding a leadership role during the events of *[[Marathon (1994)|Marathon 1]]*, before the action of *Marathon 2*.
+**Earlier mention — Marathon 1, "Rage" chapter.** In a terminal dated 05.10.2337, [[Durandal]] — speaking from his own situation — refers to **"the leader of the humans, Robert Blake"** having **made it to the surface with all but a few hundred troops** who are cut off at Durandal's core[^1]. This establishes Blake as already holding a leadership role during the events of *[[Marathon 1]]*, before the action of *Marathon 2*.
 
 **CPO Arther Frain's distress call.** A separate terminal from the same time period records **Chief Petty Officer Arther Frain calling for "Cmdr. Robert Blake"** by name among USEC personnel in a hull-breach emergency, alongside Security Chief Jones[^2]. This is the only terminal to assign Blake a rank or title ("Cmdr."), though the terminal is a distress broadcast and not an official record.
 
@@ -72,11 +79,12 @@ last-updated: 2026-07-05
 
 [[Lh'owon]] · [[Durandal]] · [[Security Officer]] · [[Pfhor]] · [[S'pht]] · [[UESC Marathon]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Lh'owon]], [[Pfhor]], [[The Lh'owon Campaign]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Security Officer|Security Officer]] — Follow the escape from the perspective of the person Blake contacts.
+- [[Brane/Threads/The Lh'owon Campaign|The Lh'owon Campaign]] — Put Blake’s survivors on the map of the wider conflict.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -90,6 +98,12 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-infinity/rage/foe-hammer|rage · foe-hammer]]
 - [[Mirror/archive/marathon-infinity/rage/youre-wormfood-dude|rage · youre-wormfood-dude]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Lh'owon]], [[Pfhor]], [[S'pht]], [[The Lh'owon Campaign]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

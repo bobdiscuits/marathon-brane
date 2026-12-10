@@ -56,5 +56,5 @@ HISTORY: MED-DRONES are companion tech, first engineered by TRAXUS for use with 
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Runners]] · [[Traxus]]
+[[Brane/Factions/Runners|Runners]] · [[Traxus]]
 <!-- CITEDBY:END -->

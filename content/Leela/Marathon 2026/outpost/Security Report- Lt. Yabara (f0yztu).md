@@ -74,5 +74,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Arthur]] · [[Bernhard Strauss]] · [[Davic Reed]] · [[Lilith]] · [[New Cascadia]] · [[UESC Marathon]]
+[[Arthur]] · [[Bernhard Strauss]] · [[Brane/Characters/Davic Reed|Davic Reed]] · [[Lilith]] · [[New Cascadia]] · [[UESC Marathon]]
 <!-- CITEDBY:END -->

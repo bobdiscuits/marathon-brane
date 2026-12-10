@@ -94,5 +94,5 @@ TYPE: TEXT [X]; AUDIO [X]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Dire Marsh]] · [[Jasper]] · [[Luca Caruso]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Novel Contagion]] · [[Tau Ceti IV]]
+[[Dire Marsh]] · [[Jasper]] · [[Brane/Characters/Luca Caruso|Luca Caruso]] · [[New Cascadia]] · [[New Cascadia and the Anomaly]] · [[Novel Contagion]] · [[Tau Ceti IV]]
 <!-- CITEDBY:END -->

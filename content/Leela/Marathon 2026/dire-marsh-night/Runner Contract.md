@@ -84,5 +84,5 @@ TYPE: TEXT [X]; AUDIO [  ]
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[CyberAcme]] · [[New Cascadia and the Anomaly]] · [[Runners]]
+[[CyberAcme]] · [[New Cascadia and the Anomaly]] · [[Brane/Factions/Runners|Runners]]
 <!-- CITEDBY:END -->

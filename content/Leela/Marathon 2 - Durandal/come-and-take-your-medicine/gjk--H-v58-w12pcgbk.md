@@ -77,5 +77,5 @@ You will assist them.
 
 <!-- CITEDBY:START -->
 ### Cited by
-[[Rampancy]] · [[S'pht]] · [[The Lh'owon Campaign]]
+[[Rampancy]] · [[S'pht]] · [[Security Officer]] · [[The Lh'owon Campaign]]
 <!-- CITEDBY:END -->

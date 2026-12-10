@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, m2026, new-cascadia]
 source-count: 10
-mentioned-by: 9
+mentioned-by: 4
 appears-in: [codex]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Luca Caruso
+
+<!-- COLDOPEN:START -->
+> [!tip] From background work to emergency broadcasts
+> When he applied to join the Marathon, Luca Caruso described his place in politics as being in the background.[^8] His later voice survives in colony-wide broadcasts as president of New Cascadia, addressing a contagion and declaring an emergency over the Anomaly.[^2][^4]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > New Cascadia colonist who joined the UESC Marathon mission as a political operator and self-described "background" administrator; rose to President of New Cascadia following the deaths of Galea and her successors during the colony's collapse.
 
@@ -71,13 +78,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Davic Reed]] · [[New Cascadia]] · [[The Anomaly]] · [[Valentin Cole]] · [[Galea]] · [[Bernard Strauss]] · [[Joy (AI)]] · [[Mari Hassan]] · [[UESC Marathon]] · [[MIDA]]
+[[Brane/Characters/Davic Reed|Davic Reed]] · [[New Cascadia]] · [[The Anomaly]] · [[Valentin Cole]] · Galea · [[Bernhard Strauss|Bernard Strauss]] · [[Joy|Joy (AI)]] · [[Mari Hassan]] · [[UESC Marathon]] · [[MIDA]]
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Davic Reed]], [[New Cascadia]], [[Valentin Cole]]
-<!-- BACKLINKS:END -->
+- [[Brane/Characters/Davic Reed|Davic Reed]] — Compare Caruso’s public decisions with the security commander’s private account.
+- [[Brane/Characters/Valentin Cole|Valentin Cole]] — See why a researcher wanted Caruso’s restrictions lifted.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -90,6 +98,12 @@ last-updated: 2026-07-05
 - [[Mirror/codex/world/dire-marsh/collectibles|dire-marsh · collectibles]]
 - [[Mirror/codex/world/outpost/collectibles|outpost · collectibles]]
 <!-- MIRROR:END -->
+
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Brane/Characters/Davic Reed|Davic Reed]], [[Jasper]], [[New Cascadia]], [[Valentin Cole]]
+<!-- BACKLINKS:END -->
 
 ## Sources
 

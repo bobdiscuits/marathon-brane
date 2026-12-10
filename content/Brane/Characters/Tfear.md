@@ -11,12 +11,19 @@ canon-status: canon
 confidence: strong
 tags: [character, pfhor, military, trilogy, m2, infinity]
 source-count: 18
-mentioned-by: 8
+mentioned-by: 3
 appears-in: [m2, infinity]
-last-updated: 2026-07-05
+last-updated: 2026-12-09
 ---
 
 # Tfear
+
+<!-- COLDOPEN:START -->
+> [!tip] An admiral’s report on a star
+> Tfear is the Pfhor admiral who reports what happened when his forces trapped Durandal at Lh’owon.[^3] He ordered a weapon fired at the system’s sun. His own report records the gap between what his officers expected to happen and what their instruments saw.[^3]
+<!-- COLDOPEN:END -->
+
+[[#Where to next|Recommended next reads ↓]]
 
 > Pfhor Great Admiral and supreme Lh'owon theater commander — the oldest active admiral in the Pfhor fleet, who ordered the trih xeem deployment against Durandal and inadvertently released the W'rkncacnter, writing the after-action transmission that announces the destruction of the Western Arm of Battle Group Seven.
 
@@ -30,7 +37,7 @@ last-updated: 2026-07-05
 
 **The trap for Durandal.** In his after-action report, Tfear details the Pfhor strategy: they hid in the outer Lh'owon system while appearing weeks away, waited while Durandal destroyed the garrison fleet's picket ships, used that battle data to study modifications Durandal had made to a captured Pfhor scoutship, then **sprung the trap** — surrounding and disabling Durandal's ship with acceptable losses and forcing his retreat to a station in an asteroid field on the fringe of the Lh'owon system. Officers implicated in the security breach were **"notified and executed"** per protocol.[^3]
 
-**Durandal's assessment of Tfear.** Durandal states that Tfear had **"a special unit of compilers running containment simulations for the last nine years, expecting that someday I would betray him"** — framing Tfear as the most capable and the most dangerous member of Pfhor High Command.[^10]
+**The captive's assessment of Tfear.** Writing from the pen13 garrison after Durandal’s death, the captive says Tfear had kept compilers running containment simulations for nine years in anticipation of the writer’s betrayal. The captive calls Tfear “the most capable of Pfhor High Command.”[^10]
 
 **Ordering the trih xeem.** With Durandal trapped but not destroyed, Tfear **ordered the deployment of the trih xeem** — forcing Lh'owon's sun into early nova — to end "the collective dream of the S'pht" and eliminate the threat of Tau Ceti once and for all.[^3] Durandal immediately began transmitting "ridiculous warnings" about an ancient chaotic being trapped in Lh'owon's sun, which Tfear dismissed: "at this point mercy was unacceptable."[^3] Other sources confirm the S'pht'Kr arrival pressed the Pfhor to deploy the trih xeem[^9], and that Tfear personally moved his flagship to board the ancient Yrro station as the weapon was deployed.[^11]
 
@@ -55,7 +62,7 @@ last-updated: 2026-07-05
 | `archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time` — `dciel1cb1` | Marathon Infinity · Envy | S'pht'Kr arrival will press Pfhor to use trih xeem; W'rkncacnter imprisoned in Lh'owon's sun |
 | `archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time` — `tranceol` | Marathon Infinity · Envy | Spectation protocol variant |
 | `archive/marathon/envy/aye-mak-sicur` — `1023.poly.max` | Marathon Infinity · Envy | Tfear's elite spiral guards hold a relay on the ancient Yrro station |
-| `archive/marathon/envy/by-committee` — `seg.66.15` | Marathon Infinity · Envy | Durandal: Tfear most capable of Pfhor High Command; 9 years of compiler containment simulations |
+| `archive/marathon/envy/by-committee` — `seg.66.15` | Marathon Infinity · Envy | Captive at pen13: Tfear most capable of Pfhor High Command; 9 years of compiler containment simulations |
 | `archive/marathon/envy/by-committee` — `fatlin.out` | Marathon Infinity · Envy | Tfear addresses conditioned unit; Enforcer interrogation; humans tracked to volcano; assault order |
 | `archive/marathon/envy/a-converted-church-in-venice-italy` — `end.run` | Marathon Infinity · Envy | Tfear: human captives count; leniency framing; Gr'ndl Prime conditioning threat |
 | `archive/marathon/envy/a-converted-church-in-venice-italy` — `lin.purge` | Marathon Infinity · Envy | Tfear: lava flooding order; conditional assistance offer |
@@ -80,13 +87,14 @@ last-updated: 2026-07-05
 
 ## Cross-references
 
-[[Pfhor]] · [[Trih Xeem]] · [[W'rkncacnter]] · [[Durandal]] · [[S'pht'Kr]] · [[Lh'owon]] · [[Tycho]] · [[Battle Group Seven]] · [[Hindmost Creche]]
+[[Pfhor]] · [[Trih Xeem]] · [[W'rkncacnter]] · [[Durandal]] · [[S'pht'Kr]] · [[Lh'owon]] · [[Tycho]] · Battle Group Seven · Hindmost Creche
 
-<!-- BACKLINKS:START -->
-## Where it appears in the vault
+<!-- NEXTREADS:START -->
+## Where to next
 
-[[Jjaro]], [[Pfhor]], [[Trih Xeem]]
-<!-- BACKLINKS:END -->
+- [[Brane/Concepts/Trih Xeem|Trih Xeem]] — Read about the weapon named in the admiral’s report.
+- [[Brane/Threads/The Eternal Cycle|The Eternal Cycle]] — Track how the fate of that sun changes across Marathon Infinity’s timelines.
+<!-- NEXTREADS:END -->
 
 <!-- MIRROR:START -->
 ## Mirror pages
@@ -106,26 +114,32 @@ last-updated: 2026-07-05
 - [[Mirror/archive/marathon-infinity/rage/hang-brain|rage · hang-brain]]
 <!-- MIRROR:END -->
 
+<!-- BACKLINKS:START -->
+## Where it appears in the vault
+
+[[Characters]], [[Jjaro]], [[Pfhor]], [[Trih Xeem]]
+<!-- BACKLINKS:END -->
+
 ## Sources
 
-[^1]: [Despair — aie-mak-sicur (`^^^EOf`)](https://marathon.karnemir.com/archive/marathon/despair/aie-mak-sicur#h.svkiumbublnb) — Tfear's two terminus transmissions from dying vessel
-[^2]: Multiple pack volumes using header "High Admiral Tfear"
-[^3]: [Introduction — Report to Lh'owon Command](https://marathon.karnemir.com/archive/marathon/introduction#h.leywy6ta84ob) — Full after-action report to Pfhor High Command
-[^4]: [Marathon 2 — Citadel — bobs-big-date (`virtus<30.4969.692.3>`)](https://marathon.karnemir.com/archive/marathon-2/citadel/bobs-big-date#h.2icj0kjleq16) — Durandal on Tfear; flagship Khfiva; Battle Group Seven
-[^5]: [Rage — hang-brain (`end.burst`)](https://marathon.karnemir.com/archive/marathon/rage/hang-brain#h.t4jqs19i4qwp) — Tycho: flagship Sepfh'r; Durandal's barge captured
-[^6]: [Despair — rise-robot-rise (`111.commandoversight`)](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.7pp0bsz0fn0x) — Execute R'chzne; fluids to Tycho; willful rank order
-[^7]: [Despair — robot-world-arena (`111.commandoversight`)](https://marathon.karnemir.com/archive/marathon/despair/robot-world-arena#h.m6a5aoc9o26r) — Mercenaries ordered to desist
-[^8]: Multiple Envy-theater transmissions origin: "High Admiral Tfear (Command)"
-[^9]: [Envy — you-think-youre-big-time — `dciel1cb1`](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2) — S'pht'Kr arrival; W'rkncacnter in Lh'owon's sun; trih xeem pressure
-[^10]: [Envy — by-committee (`seg.66.15`)](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.xi2zyuihexdo) — Durandal: Tfear most capable; 9-year containment simulation
-[^11]: [Envy — you-think-youre-big-time — `wgrnc.q23`](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9) — Tfear deploys trih xeem; flagship moves to Yrro station; spectation protocol
-[^12]: [Envy — by-committee (`fatlin.out`)](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.agqf59ai57i7) — Tfear addresses conditioned unit; Enforcers; volcano assault
-[^13]: [Envy — a-converted-church-in-venice-italy (`lin.purge`)](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.pph45383fl7g) — Lava flooding order; conditional assistance
-[^14]: [Envy — a-converted-church-in-venice-italy (`end.run`)](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.9xkadrrjbnjc) — Leniency; human captive count; Gr'ndl Prime
-[^15]: [Envy — one-thousand-thousand-slimy-things (`handl.remote`)](https://marathon.karnemir.com/archive/marathon/envy/one-thousand-thousand-slimy-things#h.m6kc3pws4tzc) — Imperial philosophy; Hindmost Creche; Commanding Rank
-[^16]: [Envy — bagged-again (`finite.2.5`)](https://marathon.karnemir.com/archive/marathon/envy/bagged-again#h.tk4dvwoxzztj) — Tycho: Tfear's personal guards
-[^17]: [Envy — aye-mak-sicur (`1023.poly.max`)](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.mcx7tleg7yz6) — Elite spiral guards at Yrro station relay
-[^18]: [Envy — you-think-youre-big-time — `tranceol`](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.jspjxu2ntviu) — Spectation protocol variant
+[^1]: [Despair — aie-mak-sicur (`^^^EOf`)](https://marathon.karnemir.com/archive/marathon/despair/aie-mak-sicur#h.svkiumbublnb) — Tfear's two terminus transmissions from dying vessel · [[Leela/Marathon Infinity/aie-mak-sicur/^^^EOf|local copy]]
+[^2]: [[Leela/Marathon Infinity/by-committee/fatlin.out|fatlin.out]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.agqf59ai57i7)
+[^3]: [Introduction — Report to Lh'owon Command](https://marathon.karnemir.com/archive/marathon/introduction#h.leywy6ta84ob) — Full after-action report to Pfhor High Command · [[Leela/Marathon Infinity/introduction/Report to Lh’owon Command|local copy]]
+[^4]: [Marathon 2 — Citadel — bobs-big-date (`virtus<30.4969.692.3>`)](https://marathon.karnemir.com/archive/marathon-2/citadel/bobs-big-date#h.2icj0kjleq16) — Durandal on Tfear; flagship Khfiva; Battle Group Seven · [[Leela/Marathon 2 - Durandal/bobs-big-date/virtus-30.4969.692.3-|local copy]]
+[^5]: [Rage — hang-brain (`end.burst`)](https://marathon.karnemir.com/archive/marathon/rage/hang-brain#h.t4jqs19i4qwp) — Tycho: flagship Sepfh'r; Durandal's barge captured · [[Leela/Marathon Infinity/hang-brain/end.burst|local copy]]
+[^6]: [Despair — rise-robot-rise (`111.commandoversight`)](https://marathon.karnemir.com/archive/marathon/despair/rise-robot-rise#h.7pp0bsz0fn0x) — Execute R'chzne; fluids to Tycho; willful rank order · [[Leela/Marathon Infinity/rise-robot-rise/111.commandoversight|local copy]]
+[^7]: [Despair — robot-world-arena (`111.commandoversight`)](https://marathon.karnemir.com/archive/marathon/despair/robot-world-arena#h.m6a5aoc9o26r) — Mercenaries ordered to desist · [[Leela/Marathon Infinity/robot-world-arena/111.commandoversight|local copy]]
+[^8]: [[Leela/Marathon Infinity/a-converted-church-in-venice-italy/lin.purge|lin.purge]] · [src ↗](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.pph45383fl7g)
+[^9]: [Envy — you-think-youre-big-time — `dciel1cb1`](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.j97jd8ge6gd2) — S'pht'Kr arrival; W'rkncacnter in Lh'owon's sun; trih xeem pressure · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/dciel1cb1|local copy]]
+[^10]: [Envy — by-committee (`seg.66.15`)](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.xi2zyuihexdo) — Captive at pen13: Tfear most capable; 9-year containment simulation · [[Leela/Marathon Infinity/by-committee/seg.66.15|local copy]]
+[^11]: [Envy — you-think-youre-big-time — `wgrnc.q23`](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.rpxgkdbnhqw9) — Tfear deploys trih xeem; flagship moves to Yrro station; spectation protocol · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/wgrnc.q23|local copy]]
+[^12]: [Envy — by-committee (`fatlin.out`)](https://marathon.karnemir.com/archive/marathon/envy/by-committee#h.agqf59ai57i7) — Tfear addresses conditioned unit; Enforcers; volcano assault · [[Leela/Marathon Infinity/by-committee/fatlin.out|local copy]]
+[^13]: [Envy — a-converted-church-in-venice-italy (`lin.purge`)](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.pph45383fl7g) — Lava flooding order; conditional assistance · [[Leela/Marathon Infinity/a-converted-church-in-venice-italy/lin.purge|local copy]]
+[^14]: [Envy — a-converted-church-in-venice-italy (`end.run`)](https://marathon.karnemir.com/archive/marathon/envy/a-converted-church-in-venice-italy#h.9xkadrrjbnjc) — Leniency; human captive count; Gr'ndl Prime · [[Leela/Marathon Infinity/a-converted-church-in-venice-italy/end.run|local copy]]
+[^15]: [Envy — one-thousand-thousand-slimy-things (`handl.remote`)](https://marathon.karnemir.com/archive/marathon/envy/one-thousand-thousand-slimy-things#h.m6kc3pws4tzc) — Imperial philosophy; Hindmost Creche; Commanding Rank · [[Leela/Marathon Infinity/one-thousand-thousand-slimy-things/handl.remote|local copy]]
+[^16]: [Envy — bagged-again (`finite.2.5`)](https://marathon.karnemir.com/archive/marathon/envy/bagged-again#h.tk4dvwoxzztj) — Tycho: Tfear's personal guards · [[Leela/Marathon Infinity/bagged-again/finite.2.5|local copy]]
+[^17]: [Envy — aye-mak-sicur (`1023.poly.max`)](https://marathon.karnemir.com/archive/marathon/envy/aye-mak-sicur#h.mcx7tleg7yz6) — Elite spiral guards at Yrro station relay · [[Leela/Marathon Infinity/aye-mak-sicur/1023.poly.max|local copy]]
+[^18]: [Envy — you-think-youre-big-time — `tranceol`](https://marathon.karnemir.com/archive/marathon/envy/you-think-youre-big-time-youre-gonna-die-big-time#h.jspjxu2ntviu) — Spectation protocol variant · [[Leela/Marathon Infinity/you-think-youre-big-time-youre-gonna-die-big-time/tranceol|local copy]]
 
 ---
 *Every factual claim above is cited to primary Marathon source material — see Sources below. Cross-corpus connections and interpretation are the vault's own; where the games are silent, this page says so.*
